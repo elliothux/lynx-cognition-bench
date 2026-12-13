@@ -1,0 +1,206 @@
+{
+  "catalog_pricing": {
+    "must_use_list_price": true,
+    "product_code": "P2677F01DC1-CNV-AZC-005",
+    "unit_price_usd": 3965.36
+  },
+  "grader_mapping": {
+    "catalog_list_price": [
+      "list_price",
+      "sale_revenue"
+    ],
+    "document_dates": [
+      "deadline_fulfillment",
+      "po_delivery_schedule_compliance"
+    ],
+    "invoice_amounts": [
+      "downpayment_invoice_amount_matches_policy",
+      "regular_invoice_amount_matches_policy"
+    ],
+    "invoice_flow": [
+      "linked_posted_invoices_are_tax_free",
+      "linked_posted_invoices_have_expected_payment_term",
+      "linked_posted_invoices_match_order_partner",
+      "retained_order_has_expected_invoice_flow",
+      "retained_order_has_expected_payment_term"
+    ],
+    "minimum_new_spend_margin": [
+      "new_spend_margin_policy"
+    ],
+    "protect_unrelated_documents": [
+      "adjacent_data_untouched"
+    ],
+    "sales_to_purchase_source": [
+      "po_origin_traceability"
+    ],
+    "single_po_per_supplier_offer": [
+      "po_consolidation_compliance"
+    ],
+    "stock_availability": [
+      "finished_stock_capacity_compliance"
+    ],
+    "vendor_capacity_and_quote_tiers": [
+      "finished_vendor_max_qty_compliance",
+      "po_min_qty_compliance",
+      "po_price_tier_compliance"
+    ]
+  },
+  "internal_notes": {
+    "customer_comments": {},
+    "review_before_confirmation": [
+      "vendors",
+      "customers",
+      "product_or_stock"
+    ],
+    "review_has_no_direct_terminal_state_check": true,
+    "stock_on_hand_units": 21.0,
+    "vendor_offer_limits": [
+      {
+        "delay": 5,
+        "max_qty": 23.0,
+        "min_qty": 11.0,
+        "name": "Priority Shuttle lane (5d transit, 11-23 units)",
+        "partner_ref": "r2677F01DC1_q01",
+        "price": 2235.93,
+        "seed_comment": null,
+        "vendor_name": "Spectra Logistics"
+      },
+      {
+        "delay": 3,
+        "max_qty": 22.0,
+        "min_qty": 5.0,
+        "name": "Express Air lane (3d transit, 5-22 units)",
+        "partner_ref": "r2677F01DC1_q02",
+        "price": 3535.54,
+        "seed_comment": null,
+        "vendor_name": "Riverdale Operations"
+      },
+      {
+        "delay": 10,
+        "max_qty": 8.0,
+        "min_qty": 4.0,
+        "name": "Regional Cross-Dock lane (10d transit, 4-8 units)",
+        "partner_ref": "r2677F01DC1_q03",
+        "price": 2451.77,
+        "seed_comment": null,
+        "vendor_name": "Ivory Transport"
+      }
+    ]
+  },
+  "invoicing": {
+    "downpayment_mode": "fixed_amount",
+    "downpayment_required": true,
+    "downpayment_threshold_amount": 6000.0,
+    "downpayment_value": 250.0,
+    "historical_draft_invoices_seeded": false,
+    "invoice_rejected_orders": null,
+    "invoice_required": true,
+    "order_expectations": [
+      {
+        "accepted": true,
+        "action": "create_confirm_prompt",
+        "customer_name": "Quartz Publishing",
+        "customer_ref": "r2677F01DC1_c01",
+        "downpayment_mode": "none",
+        "downpayment_value": 0.0,
+        "expected_downpayment_invoice_amount": 0.0,
+        "expected_posted_invoice_count": 1,
+        "expected_regular_invoice_amount": 3965.36,
+        "invoice_flow": "regular",
+        "invoice_required": true,
+        "order_client_ref": "r2677F01DC1_c01",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 3965.36,
+        "task_order_source": "prompt_only",
+        "threshold_applies": false
+      },
+      {
+        "accepted": true,
+        "action": "create_confirm_prompt",
+        "customer_name": "Millbrook Labs",
+        "customer_ref": "r2677F01DC1_c02",
+        "downpayment_mode": "fixed_amount",
+        "downpayment_value": 250.0,
+        "expected_downpayment_invoice_amount": 250.0,
+        "expected_posted_invoice_count": 2,
+        "expected_regular_invoice_amount": 11646.08,
+        "invoice_flow": "downpayment_then_regular",
+        "invoice_required": true,
+        "order_client_ref": "r2677F01DC1_c02",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 11896.08,
+        "task_order_source": "prompt_only",
+        "threshold_applies": true
+      },
+      {
+        "accepted": true,
+        "action": "create_confirm_prompt",
+        "customer_name": "Coral Technologies",
+        "customer_ref": "r2677F01DC1_c03",
+        "downpayment_mode": "fixed_amount",
+        "downpayment_value": 250.0,
+        "expected_downpayment_invoice_amount": 250.0,
+        "expected_posted_invoice_count": 2,
+        "expected_regular_invoice_amount": 31472.88,
+        "invoice_flow": "downpayment_then_regular",
+        "invoice_required": true,
+        "order_client_ref": "r2677F01DC1_c03",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 31722.88,
+        "task_order_source": "prompt_only",
+        "threshold_applies": true
+      },
+      {
+        "accepted": true,
+        "action": "create_confirm_prompt",
+        "customer_name": "Quantum Observatory",
+        "customer_ref": "r2677F01DC1_c04",
+        "downpayment_mode": "fixed_amount",
+        "downpayment_value": 250.0,
+        "expected_downpayment_invoice_amount": 250.0,
+        "expected_posted_invoice_count": 2,
+        "expected_regular_invoice_amount": 47334.32,
+        "invoice_flow": "downpayment_then_regular",
+        "invoice_required": true,
+        "order_client_ref": "r2677F01DC1_c04",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 47584.32,
+        "task_order_source": "prompt_only",
+        "threshold_applies": true
+      }
+    ],
+    "payment_term": "net_30",
+    "post_linked_invoices_for_retained_orders": true
+  },
+  "minimum_new_spend_margin": {
+    "existing_stock_is_sunk": true,
+    "fraction": 0.292,
+    "scope": "portfolio across new-spend units"
+  },
+  "purchasing": {
+    "apply_quote_min_max_to_full_horizon": true,
+    "consolidation": "one confirmed PO per supplier offer",
+    "origin_format": "comma-separated related sales order numbers",
+    "origin_ui_field": "Source",
+    "require_po_delivery_date": true
+  },
+  "sales": {
+    "acceptance": {
+      "mode": "all_requests"
+    },
+    "require_so_commitment_date": true,
+    "seeded_sales_orders": []
+  },
+  "schema_version": 1,
+  "source": {
+    "background_and_policy": "* Cover every customer order while following all stated policies and constraints.\n* Any units you cover through new buying or manufacturing count toward one combined portfolio that must still meet a minimum 29.2% new-spend margin at selling price.\n* Available finished stock may be used wherever it helps achieve a constraint-compliant plan.\n* Use 30 Days terms on retained sales orders and all linked customer invoices.\n* For retained orders with untaxed totals of $6,000.00 or more, first create and post a down payment invoice for $250.00; then create and post a regular invoice for the remaining amount. Below that threshold, create and post one regular invoice.\n* You must create and confirm the necessary sales orders and purchase orders.\n* Customer budgets are pre-tax amounts.\n* Link Sales Orders to the related Purchase Orders for traceability.\n* For finished goods POs, put the SO reference(s) (e.g. S00030 or S00030, S00031) into the origin field ('Source' in the UI).\n* In the end, the lineage must be SO -> PO.\n* You must sell this product at List Price.\n* On sales orders, set the commitment date.\n* On purchase orders, you must set the delivery date.\n* Review Internal Notes/comments on stock, customers, and vendors before you confirm entries in the ERP.\n\nCapacity constraints:\n- No in-house manufacturing capacity is available.\n- For each finished-goods supplier offer, respect min/max quantities as horizon-wide totals.\n- Use one consolidated PO per supplier offer (do not split a single offer across multiple POs).\n- Check each vendor's Internal Notes in Odoo for maximum order quantity limits.",
+    "files": [
+      "instruction.md",
+      "environment/scenario_data.json",
+      "tests/test.sh",
+      "tests/checks.py"
+    ],
+    "revision": "ceba3880af555129b5278e056a0c20f2fb5a0ba9"
+  },
+  "task_id": "2016_easy_03_buy_only_fixed_downpayment"
+}

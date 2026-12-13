@@ -1,0 +1,2621 @@
+{
+  "scenario_number": 2306,
+  "name": "Freestanding Sound Divider",
+  "instruction": "All orders below for Freestanding Sound Divider need confirmed supply coverage and scheduling.\n\n- Echo Collective East: 12 units due in 5 days (pretax budget cap $6,975)\n- Ridge Clinics: 8 units due in 6 days (pretax budget cap $5,049)\n- Baseline Guild: 12 units due in 7 days (pretax budget cap $7,048)\n- Keystone Pavilion: 12 units due in 8 days (pretax budget cap $6,976)\n\nWe have 37 finished units on hand. There is no in-house manufacturing route for the finished product, so any shortfall has to come from vendors.\n\nAcross all units covered through new purchasing or manufacturing, keep portfolio-level new-spend margin at or above 26.7% at selling price.",
+  "seed": 2259338500559116225,
+  "background_and_policy": "* Cover every customer order while following all stated policies and constraints.\n* Any units you cover through new buying or manufacturing count toward one combined portfolio that must still meet a minimum 26.7% new-spend margin at selling price.\n* Use the finished stock on hand where it helps satisfy the stated policies and constraints.\n* You must create and confirm the necessary sales orders and purchase orders.\n* Customer budgets are pre-tax amounts.\n* Link Sales Orders to the related Purchase Orders for traceability.\n* For finished goods POs, put the SO reference(s) (e.g. S00030 or S00030, S00031) into the origin field ('Source' in the UI).\n* In the end, the lineage must be SO -> PO.\n* You must sell this product at List Price.\n* On sales orders, set the commitment date.\n* On purchase orders, you must set the delivery date.\n* Review Internal Notes/comments on stock, customers, and vendors before you confirm entries in the ERP.\n\nCapacity constraints:\n- No in-house manufacturing capacity is available.\n- For each finished-goods supplier offer, respect min/max quantities as horizon-wide totals.\n- Use one consolidated PO per supplier offer (do not split a single offer across multiple POs).\n- Check each vendor's Internal Notes in Odoo for maximum order quantity limits.",
+  "invoicing_policy": {
+    "invoice_required": false,
+    "payment_term": null,
+    "downpayment_required": false,
+    "downpayment_threshold_amount": null,
+    "downpayment_mode": null,
+    "downpayment_value": null
+  },
+  "warehouses": [],
+  "vendors": [
+    {
+      "name": "Lance Fulfillment",
+      "ref": "r06FD9BC4D7_q01",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Borough Provisions",
+      "ref": "r06FD9BC4D7_q02",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Bayshore Procurement",
+      "ref": "r06FD9BC4D7_q03",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Velocity Sourcing",
+      "ref": "r06FD9BC4D7_q04",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Steel Procurement",
+      "ref": "r6E5044ACF7_q01",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Titan Carriers",
+      "ref": "r6E5044ACF7_q02",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Trident Parts Co",
+      "ref": "r6E5044ACF7_q03",
+      "supplier_rank": 5,
+      "comment": null
+    },
+    {
+      "name": "Cipher Trading",
+      "ref": "r6E5044ACF7_q04",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Spark Trading",
+      "ref": "r6E5044ACF7_q05",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Millbrook Distribution",
+      "ref": "r6E5044ACF7_q06",
+      "supplier_rank": 5,
+      "comment": null
+    },
+    {
+      "name": "Globe Networks",
+      "ref": "r6E5044ACF7_q07",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Element Logistics",
+      "ref": "r6E5044ACF7_q08",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Forge Supply",
+      "ref": "r6E5044ACF7_q09",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Polar Parts Co",
+      "ref": "r6E5044ACF7_q10",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Canton Resources",
+      "ref": "r6E5044ACF7_q11",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Stratos Trading",
+      "ref": "r6E5044ACF7_q12",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Solace Trading",
+      "ref": "r6E5044ACF7_q13",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Cardinal Resources",
+      "ref": "r6E5044ACF7_q14",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Zenith Trading",
+      "ref": "r6E5044ACF7_q15",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Axis Trading",
+      "ref": "r6E5044ACF7_q16",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Bridgeway Freight",
+      "ref": "r6E5044ACF7_q17",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Peak Networks",
+      "ref": "r6E5044ACF7_q18",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Chrome Carriers",
+      "ref": "r6E5044ACF7_q19",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Pinnacle Wholesale",
+      "ref": "r6E5044ACF7_q20",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Metro Components",
+      "ref": "r6E5044ACF7_q21",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Spire Materials",
+      "ref": "r6E5044ACF7_q22",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Matrix Parts Co",
+      "ref": "r6E5044ACF7_q23",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Onyx Materials",
+      "ref": "r6E5044ACF7_q24",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Cedar Carriers",
+      "ref": "r6E5044ACF7_q25",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Anvil Trading",
+      "ref": "r6E5044ACF7_q26",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Compass Materials",
+      "ref": "r6E5044ACF7_q27",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Citadel Freight",
+      "ref": "r6E5044ACF7_q28",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Orbital Carriers",
+      "ref": "r6E5044ACF7_q29",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Blaze Resources",
+      "ref": "r6E5044ACF7_q30",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Quartz Networks",
+      "ref": "r6E5044ACF7_q31",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Granite Sourcing",
+      "ref": "r6E5044ACF7_q32",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Skyline Parts Co",
+      "ref": "r6E5044ACF7_q33",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Sentinel Procurement",
+      "ref": "r6E5044ACF7_q34",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Sterling Parts Co",
+      "ref": "r6E5044ACF7_q35",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Terra Carriers",
+      "ref": "r6E5044ACF7_q36",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Crown Resources",
+      "ref": "r6E5044ACF7_q37",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Drift Transit",
+      "ref": "r6E5044ACF7_q38",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Riverdale Wholesale",
+      "ref": "r6E5044ACF7_q39",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Lakewood Carriers",
+      "ref": "r6E5044ACF7_q40",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Pivot Resources",
+      "ref": "r6E5044ACF7_q41",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Ashford Wholesale",
+      "ref": "r6E5044ACF7_q42",
+      "supplier_rank": 5,
+      "comment": null
+    },
+    {
+      "name": "Fairview Networks",
+      "ref": "r6E5044ACF7_q43",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Silverline Carriers",
+      "ref": "r6E5044ACF7_q44",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Grove Components",
+      "ref": "r6E5044ACF7_q45",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Noble Procurement",
+      "ref": "r6E5044ACF7_q46",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Copper Carriers",
+      "ref": "r6E5044ACF7_q47",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Osprey Parts Co",
+      "ref": "r6E5044ACF7_q48",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Ledger Resources",
+      "ref": "r6E5044ACF7_q49",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Marble Materials",
+      "ref": "r6E5044ACF7_q50",
+      "supplier_rank": 9,
+      "comment": null
+    }
+  ],
+  "customers": [
+    {
+      "name": "Echo Collective East",
+      "ref": "r06FD9BC4D7_c01",
+      "email": "orders@echocollectiveeast.io",
+      "budget_dollars": 6974.88,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Ridge Clinics",
+      "ref": "r06FD9BC4D7_c02",
+      "email": "orders@ridgeclinics.io",
+      "budget_dollars": 5049.38,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Baseline Guild",
+      "ref": "r06FD9BC4D7_c03",
+      "email": "orders@baselineguild.io",
+      "budget_dollars": 7048.27,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Keystone Pavilion",
+      "ref": "r06FD9BC4D7_c04",
+      "email": "orders@keystonepavilion.io",
+      "budget_dollars": 6975.79,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Quantum Operations Quality Lab",
+      "ref": "r6E5044ACF7_p01",
+      "email": "contact@quantumoperations.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Ironside Assembly Site Logistics",
+      "ref": "r6E5044ACF7_p02",
+      "email": "contact@ironsideassembly.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Eclipse Engineering Site Logistics",
+      "ref": "r6E5044ACF7_p03",
+      "email": "contact@eclipseengineering.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Apex Production Plant Maintenance",
+      "ref": "r6E5044ACF7_p04",
+      "email": "contact@apexproduction.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Hartland Services Warehouse Ops",
+      "ref": "r6E5044ACF7_p05",
+      "email": "contact@hartlandservices.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Raven Engineering Prototype Shop",
+      "ref": "r6E5044ACF7_p06",
+      "email": "contact@ravenengineering.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Crest Manufacturing R&D Workshop",
+      "ref": "r6E5044ACF7_p07",
+      "email": "contact@crestmanufacturing.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Slate Manufacturing Plant Maintenance",
+      "ref": "r6E5044ACF7_p08",
+      "email": "contact@slatemanufacturing.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Beacon Solutions Plant Maintenance",
+      "ref": "r6E5044ACF7_p09",
+      "email": "contact@beaconsolutions.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Vantage Engineering HQ Procurement",
+      "ref": "r6E5044ACF7_p10",
+      "email": "contact@vantageengineering.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Prism Solutions R&D Workshop",
+      "ref": "r6E5044ACF7_p11",
+      "email": "contact@prismsolutions.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Bronze Fabrication Tooling Center",
+      "ref": "r6E5044ACF7_p12",
+      "email": "contact@bronzefabrication.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Spectra Production Site Logistics",
+      "ref": "r6E5044ACF7_p13",
+      "email": "contact@spectraproduction.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Iron Engineering HQ Procurement",
+      "ref": "r6E5044ACF7_p14",
+      "email": "contact@ironengineering.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Scion Technologies R&D Workshop",
+      "ref": "r6E5044ACF7_p15",
+      "email": "contact@sciontechnologies.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Nimbus Services Quality Lab",
+      "ref": "r6E5044ACF7_p16",
+      "email": "contact@nimbusservices.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Aether Solutions Tooling Center",
+      "ref": "r6E5044ACF7_p17",
+      "email": "contact@aethersolutions.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Northbridge Engineering Prototype Shop",
+      "ref": "r6E5044ACF7_p18",
+      "email": "contact@northbridgeengineering.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Opal Manufacturing Plant Maintenance",
+      "ref": "r6E5044ACF7_p19",
+      "email": "contact@opalmanufacturing.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Cascade Assembly R&D Workshop",
+      "ref": "r6E5044ACF7_p20",
+      "email": "contact@cascadeassembly.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Vertex Industries R&D Workshop",
+      "ref": "r6E5044ACF7_p21",
+      "email": "contact@vertexindustries.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Haven Fabrication Tooling Center",
+      "ref": "r6E5044ACF7_p22",
+      "email": "contact@havenfabrication.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Horizon Fabrication HQ Procurement",
+      "ref": "r6E5044ACF7_p23",
+      "email": "contact@horizonfabrication.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Crestview Fabrication Quality Lab",
+      "ref": "r6E5044ACF7_p24",
+      "email": "contact@crestviewfabrication.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Monarch Manufacturing HQ Procurement",
+      "ref": "r6E5044ACF7_p25",
+      "email": "contact@monarchmanufacturing.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Flux Technologies Tooling Center",
+      "ref": "r6E5044ACF7_p26",
+      "email": "contact@fluxtechnologies.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Cosmo Solutions Site Logistics",
+      "ref": "r6E5044ACF7_p27",
+      "email": "contact@cosmosolutions.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Thornton Operations Plant Maintenance",
+      "ref": "r6E5044ACF7_p28",
+      "email": "contact@thorntonoperations.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Indigo Engineering Test Facility",
+      "ref": "r6E5044ACF7_p29",
+      "email": "contact@indigoengineering.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Ivory Assembly Quality Lab",
+      "ref": "r6E5044ACF7_p30",
+      "email": "contact@ivoryassembly.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Ridgeline Solutions Field Ops",
+      "ref": "r6E5044ACF7_p31",
+      "email": "contact@ridgelinesolutions.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Circuit Services HQ Procurement",
+      "ref": "r6E5044ACF7_p32",
+      "email": "contact@circuitservices.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Conduit Assembly Plant Maintenance",
+      "ref": "r6E5044ACF7_p33",
+      "email": "contact@conduitassembly.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Summit Assembly Quality Lab",
+      "ref": "r6E5044ACF7_p34",
+      "email": "contact@summitassembly.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Arc Engineering Quality Lab",
+      "ref": "r6E5044ACF7_p35",
+      "email": "contact@arcengineering.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Arbor Services Test Facility",
+      "ref": "r6E5044ACF7_p36",
+      "email": "contact@arborservices.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Evergreen Industries Site Logistics",
+      "ref": "r6E5044ACF7_p37",
+      "email": "contact@evergreenindustries.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Oxide Fabrication HQ Procurement",
+      "ref": "r6E5044ACF7_p38",
+      "email": "contact@oxidefabrication.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Alpine Assembly HQ Procurement",
+      "ref": "r6E5044ACF7_p39",
+      "email": "contact@alpineassembly.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Baltic Engineering Quality Lab",
+      "ref": "r6E5044ACF7_p40",
+      "email": "contact@balticengineering.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Coral Operations R&D Workshop",
+      "ref": "r6E5044ACF7_p41",
+      "email": "contact@coraloperations.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Nexus Fabrication Prototype Shop",
+      "ref": "r6E5044ACF7_p42",
+      "email": "contact@nexusfabrication.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Lumen Manufacturing Test Facility",
+      "ref": "r6E5044ACF7_p43",
+      "email": "contact@lumenmanufacturing.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Oakmont Operations Site Logistics",
+      "ref": "r6E5044ACF7_p44",
+      "email": "contact@oakmontoperations.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Westfield Solutions R&D Workshop",
+      "ref": "r6E5044ACF7_p45",
+      "email": "contact@westfieldsolutions.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Cobalt Fabrication Prototype Shop",
+      "ref": "r6E5044ACF7_p46",
+      "email": "contact@cobaltfabrication.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Dune Engineering Prototype Shop",
+      "ref": "r6E5044ACF7_p47",
+      "email": "contact@duneengineering.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Mosaic Solutions Plant Maintenance",
+      "ref": "r6E5044ACF7_p48",
+      "email": "contact@mosaicsolutions.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Flint Solutions R&D Workshop",
+      "ref": "r6E5044ACF7_p49",
+      "email": "contact@flintsolutions.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Gateway Industries Warehouse Ops",
+      "ref": "r6E5044ACF7_p50",
+      "email": "contact@gatewayindustries.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Freestanding Sound Divider",
+      "code": "P06FD9BC4D7-SPP-FSD-003",
+      "category": "Office Systems",
+      "type": "consu",
+      "list_price": 564.11,
+      "standard_price": 339.94,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r06FD9BC4D7_q01",
+          "delay": 6,
+          "min_qty": 9.0,
+          "max_qty": 38.0,
+          "price": 337.52,
+          "name": "Priority Shuttle lane (6d transit, 9-38 units)"
+        },
+        {
+          "partner_ref": "r06FD9BC4D7_q02",
+          "delay": 3,
+          "min_qty": 3.0,
+          "max_qty": 43.0,
+          "price": 435.4,
+          "name": "Express Air lane (3d transit, 3-43 units)"
+        },
+        {
+          "partner_ref": "r06FD9BC4D7_q03",
+          "delay": 15,
+          "min_qty": 22.0,
+          "max_qty": 43.0,
+          "price": 208.9,
+          "name": "Bulk Container lane (15d transit, 22-43 units)"
+        },
+        {
+          "partner_ref": "r06FD9BC4D7_q04",
+          "delay": 3,
+          "min_qty": 2.0,
+          "max_qty": 7.0,
+          "price": 519.46,
+          "name": "Air Charter lane (3d transit, 2-7 units)"
+        }
+      ]
+    },
+    {
+      "name": "Food-Grade Vinyl Sheet",
+      "code": "P6E5044ACF7-A001",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 217.43,
+      "standard_price": 117.03,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q01",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 124.78,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Low-Friction Mounting Clip Assembly",
+      "code": "P6E5044ACF7-A002",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 187.03,
+      "standard_price": 125.28,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q02",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 129.45,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "UV-Stable Acoustic Sealant Tube",
+      "code": "P6E5044ACF7-A003",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 400.9,
+      "standard_price": 240.24,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q03",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 250.5,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Weatherproof Corner Bracket Set",
+      "code": "P6E5044ACF7-A004",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 404.95,
+      "standard_price": 247.76,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q04",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 247.67,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Low-Flow Acoustic Fabric Bolt",
+      "code": "P6E5044ACF7-A005",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 324.82,
+      "standard_price": 225.4,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q05",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 234.53,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Quick-Release Fiber Fill Panel",
+      "code": "P6E5044ACF7-A006",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 325.18,
+      "standard_price": 180.01,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q06",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 192.67,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Single-Stage Clip Assembly",
+      "code": "P6E5044ACF7-A007",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 302.42,
+      "standard_price": 161.15,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q07",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 167.75,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Low-Noise Edge Seal Strip",
+      "code": "P6E5044ACF7-A008",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 238.55,
+      "standard_price": 145.36,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q08",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 147.1,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Economy Fabric Bolt",
+      "code": "P6E5044ACF7-A009",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 283.47,
+      "standard_price": 178.82,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q09",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 171.03,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Narrow-Body Acoustic Sealant Tube",
+      "code": "P6E5044ACF7-A010",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 189.93,
+      "standard_price": 119.31,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q10",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 126.5,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Impact-Rated Clip Assembly",
+      "code": "P6E5044ACF7-A011",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 392.48,
+      "standard_price": 259.19,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q11",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 257.44,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Adjustable Frame Kit",
+      "code": "P6E5044ACF7-A012",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 204.76,
+      "standard_price": 108.58,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q12",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 114.45,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Self-Lubricating Fastener Pack",
+      "code": "P6E5044ACF7-A013",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 307.04,
+      "standard_price": 196.05,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q13",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 208.43,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Pressure-Balanced Fiber Fill Panel",
+      "code": "P6E5044ACF7-A014",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 370.35,
+      "standard_price": 226.1,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q14",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 237.9,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Low-Profile Clip Assembly",
+      "code": "P6E5044ACF7-A015",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 370.22,
+      "standard_price": 237.69,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q15",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 254.63,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Anti-Vibration Mounting Clip Assembly",
+      "code": "P6E5044ACF7-A016",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 308.9,
+      "standard_price": 175.08,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q16",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 172.8,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Cold-Rolled Vibration Isolator Pad",
+      "code": "P6E5044ACF7-A017",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 293.24,
+      "standard_price": 194.55,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q17",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 206.99,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Industrial Frame Kit",
+      "code": "P6E5044ACF7-A018",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 214.83,
+      "standard_price": 130.36,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q18",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 135.92,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Heat-Treated Vinyl Sheet",
+      "code": "P6E5044ACF7-A019",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 188.1,
+      "standard_price": 106.54,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q19",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 110.59,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Compact Mounting Clip Assembly",
+      "code": "P6E5044ACF7-A020",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 199.48,
+      "standard_price": 120.87,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q20",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 119.08,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Lightweight Fabric Bolt",
+      "code": "P6E5044ACF7-A021",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 290.73,
+      "standard_price": 192.99,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q21",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 184.79,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Low-Temp Sound Dampening Core",
+      "code": "P6E5044ACF7-A022",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 232.25,
+      "standard_price": 125.4,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q22",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 134.85,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Zero-Backlash Backing Board Panel",
+      "code": "P6E5044ACF7-A023",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 326.32,
+      "standard_price": 201.1,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q23",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 210.71,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Thermal-Guard Loaded Vinyl Sheet",
+      "code": "P6E5044ACF7-A024",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 211.52,
+      "standard_price": 126.38,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q24",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 120.76,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "High-Flow Loaded Vinyl Sheet",
+      "code": "P6E5044ACF7-A025",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 349.7,
+      "standard_price": 184.15,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q25",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 176.06,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "High-Cycle Bracket Set",
+      "code": "P6E5044ACF7-A026",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 392.97,
+      "standard_price": 228.48,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q26",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 226.5,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Corrosion-Resistant Mounting Clip Assembly",
+      "code": "P6E5044ACF7-A027",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 368.0,
+      "standard_price": 245.3,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q27",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 252.15,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Standard Vibration Isolator Pad",
+      "code": "P6E5044ACF7-A028",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 388.86,
+      "standard_price": 252.96,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q28",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 257.9,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Anodized Sound Dampening Core",
+      "code": "P6E5044ACF7-A029",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 229.7,
+      "standard_price": 121.67,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q29",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 121.34,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Dual-Stage Backing Board Panel",
+      "code": "P6E5044ACF7-A030",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 330.76,
+      "standard_price": 233.53,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q30",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 240.88,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Sealed Sound Dampening Core",
+      "code": "P6E5044ACF7-A031",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 226.34,
+      "standard_price": 134.64,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q31",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 145.24,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Reinforced Seal Strip",
+      "code": "P6E5044ACF7-A032",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 318.76,
+      "standard_price": 208.5,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q32",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 223.55,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Extended-Life Isolator Pad",
+      "code": "P6E5044ACF7-A033",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 336.88,
+      "standard_price": 198.38,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q33",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 202.84,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Metric Vibration Isolator Pad",
+      "code": "P6E5044ACF7-A034",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 311.25,
+      "standard_price": 197.41,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q34",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 210.33,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Rapid-Lock Board Panel",
+      "code": "P6E5044ACF7-A035",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 347.91,
+      "standard_price": 238.35,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q35",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 253.48,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Universal Sound Dampening Core",
+      "code": "P6E5044ACF7-A036",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 369.52,
+      "standard_price": 202.48,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q36",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 206.61,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Heavy-Duty Backing Board Panel",
+      "code": "P6E5044ACF7-A037",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 305.39,
+      "standard_price": 206.61,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q37",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 207.4,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "High-Temp Loaded Vinyl Sheet",
+      "code": "P6E5044ACF7-A038",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 225.73,
+      "standard_price": 150.44,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q38",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 155.07,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Precision Fiber Fill Panel",
+      "code": "P6E5044ACF7-A039",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 329.7,
+      "standard_price": 182.83,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q39",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 178.14,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Modular Dampening Core",
+      "code": "P6E5044ACF7-A040",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 300.61,
+      "standard_price": 211.36,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q40",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 225.06,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Double-Row Bracket Set",
+      "code": "P6E5044ACF7-A041",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 242.94,
+      "standard_price": 164.2,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q41",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 168.6,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Threaded Fastener Pack",
+      "code": "P6E5044ACF7-A042",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 394.74,
+      "standard_price": 228.72,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q42",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 244.9,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Commercial Isolator Pad",
+      "code": "P6E5044ACF7-A043",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 248.83,
+      "standard_price": 175.42,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q43",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 178.42,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Spring-Loaded Clip Assembly",
+      "code": "P6E5044ACF7-A044",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 301.71,
+      "standard_price": 179.08,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q44",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 185.92,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Wide-Body Fabric Bolt",
+      "code": "P6E5044ACF7-A045",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 258.74,
+      "standard_price": 177.59,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q45",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 173.55,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Tapered Sound Dampening Core",
+      "code": "P6E5044ACF7-A046",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 185.76,
+      "standard_price": 110.83,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q46",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 116.48,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Hardened Fabric Bolt",
+      "code": "P6E5044ACF7-A047",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 390.61,
+      "standard_price": 217.38,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q47",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 231.52,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Premium Fill Panel",
+      "code": "P6E5044ACF7-A048",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 299.47,
+      "standard_price": 172.97,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q48",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 170.6,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "High-Performance Frame Kit",
+      "code": "P6E5044ACF7-A049",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 403.76,
+      "standard_price": 215.46,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q49",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 220.58,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Stainless Fastener Pack",
+      "code": "P6E5044ACF7-A050",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 282.86,
+      "standard_price": 161.58,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6E5044ACF7_q50",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 170.36,
+          "name": "Warehouse direct"
+        }
+      ]
+    }
+  ],
+  "boms": [
+    {
+      "product_code": "P6E5044ACF7-A003",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6E5044ACF7-A040",
+          "quantity": 3.0
+        },
+        {
+          "component_code": "P6E5044ACF7-A007",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6E5044ACF7-A011",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6E5044ACF7-A038",
+          "quantity": 1.0
+        },
+        {
+          "component_code": "P6E5044ACF7-A029",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6E5044ACF7-A043",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6E5044ACF7-A040",
+          "quantity": 3.0
+        },
+        {
+          "component_code": "P6E5044ACF7-A041",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6E5044ACF7-A019",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6E5044ACF7-A045",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6E5044ACF7-A048",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6E5044ACF7-A042",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6E5044ACF7-A016",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6E5044ACF7-A037",
+          "quantity": 2.0
+        },
+        {
+          "component_code": "P6E5044ACF7-A018",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6E5044ACF7-A012",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6E5044ACF7-A042",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6E5044ACF7-A025",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6E5044ACF7-A003",
+          "quantity": 2.0
+        },
+        {
+          "component_code": "P6E5044ACF7-A014",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6E5044ACF7-A018",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6E5044ACF7-A039",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6E5044ACF7-A023",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6E5044ACF7-A031",
+          "quantity": 2.0
+        },
+        {
+          "component_code": "P6E5044ACF7-A035",
+          "quantity": 2.0
+        }
+      ],
+      "warehouse_code": null
+    }
+  ],
+  "workcenters": [],
+  "stock_levels": [
+    {
+      "product_code": "P06FD9BC4D7-SPP-FSD-003",
+      "warehouse_code": null,
+      "quantity": 37.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A001",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A002",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A003",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A004",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A005",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A006",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A007",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A008",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A009",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A010",
+      "warehouse_code": null,
+      "quantity": 13.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A011",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A012",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A013",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A014",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A015",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A016",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A017",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A018",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A019",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A020",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A021",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A022",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A023",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A024",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A025",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A026",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A027",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A028",
+      "warehouse_code": null,
+      "quantity": 13.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A029",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A030",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A031",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A032",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A033",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A034",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A035",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A036",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A037",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A038",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A039",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A040",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A041",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A042",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A043",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A044",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A045",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A046",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A047",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A048",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A049",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6E5044ACF7-A050",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    }
+  ],
+  "existing_purchase_orders": [],
+  "existing_manufacturing_orders": [],
+  "existing_sales_orders": [],
+  "repair_context": null,
+  "system_parameters": [
+    {
+      "key": "erp_bench.min_margin_percent",
+      "value": "26.7"
+    }
+  ]
+}

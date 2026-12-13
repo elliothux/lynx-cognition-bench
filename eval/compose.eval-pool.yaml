@@ -1,0 +1,67 @@
+# Multi-worker Odoo Community 19.0 + PostgreSQL 18.7 pool for closed-book ERP-Bench evaluation.
+# Tested pinned image digests (Appendix A.1):
+#   Linux amd64: odoo:19.0-20261203 (sha256:d0cf9ac7f6c4fd73...) / postgres:18.7 (sha256:32f5fdbf4d27ebe0...)
+#   macOS arm64: odoo:19.0@sha256:bbd1adfd309c51fe0f37bb5393cd7af7daf4b0618abffefea7809659a33d73a0
+#                postgres:18@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
+name: lynx-bench-eval
+
+x-odoo: &odoo
+  image: ${LYNX_ODOO_IMAGE:-odoo:19.0-20261203}
+  env_file: ${LYNX_PHASE2_ODOO_ENV:-../work/eval-db.env}
+  environment:
+    HOST: db
+    USER: odoo
+    PORT: "5432"
+    TZ: UTC
+  tmpfs: ["/var/lib/odoo:mode=1777"]
+  restart: "no"
+
+services:
+  db:
+    profiles: [bootstrap]
+    image: ${LYNX_POSTGRES_IMAGE:-postgres:18.7}
+    env_file: ${LYNX_PHASE2_ODOO_ENV:-../work/eval-db.env}
+    environment:
+      POSTGRES_USER: odoo
+      POSTGRES_DB: postgres
+      POSTGRES_INITDB_ARGS: --encoding=UTF8 --locale=en_US.utf8
+      TZ: UTC
+    command: ["postgres", "-c", "wal_compression=lz4"]
+    volumes:
+      - "${LYNX_PHASE2_PGDATA:-../work/eval-pgdata}:/var/lib/postgresql"
+  worker0:
+    <<: *odoo
+    command: ["odoo", "--db-filter=^bench_worker_0$", "--no-database-list", "--max-cron-threads=0"]
+    ports: ["127.0.0.1:18069:8069"]
+  worker1:
+    <<: *odoo
+    command: ["odoo", "--db-filter=^bench_worker_1$", "--no-database-list", "--max-cron-threads=0"]
+    ports: ["127.0.0.1:18070:8069"]
+  worker2:
+    <<: *odoo
+    command: ["odoo", "--db-filter=^bench_worker_2$", "--no-database-list", "--max-cron-threads=0"]
+    ports: ["127.0.0.1:18071:8069"]
+  worker3:
+    <<: *odoo
+    command: ["odoo", "--db-filter=^bench_worker_3$", "--no-database-list", "--max-cron-threads=0"]
+    ports: ["127.0.0.1:18072:8069"]
+  worker4:
+    <<: *odoo
+    profiles: [eight]
+    command: ["odoo", "--db-filter=^bench_worker_4$", "--no-database-list", "--max-cron-threads=0"]
+    ports: ["127.0.0.1:18073:8069"]
+  worker5:
+    <<: *odoo
+    profiles: [eight]
+    command: ["odoo", "--db-filter=^bench_worker_5$", "--no-database-list", "--max-cron-threads=0"]
+    ports: ["127.0.0.1:18074:8069"]
+  worker6:
+    <<: *odoo
+    profiles: [eight]
+    command: ["odoo", "--db-filter=^bench_worker_6$", "--no-database-list", "--max-cron-threads=0"]
+    ports: ["127.0.0.1:18075:8069"]
+  worker7:
+    <<: *odoo
+    profiles: [eight]
+    command: ["odoo", "--db-filter=^bench_worker_7$", "--no-database-list", "--max-cron-threads=0"]
+    ports: ["127.0.0.1:18076:8069"]

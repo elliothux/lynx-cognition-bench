@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 520" width="1080" height="520" role="img" aria-label="Per-Archetype Breakdown and Supervision Density vs Generalization">
+  <title>Per-Archetype Breakdown and Supervision Density vs Generalization</title>
+  <defs>
+    <linearGradient id="lynxGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="lynxGradH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="heroShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#059669" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect x="0.5" y="0.5" width="1079" height="519" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="32.0" y="38.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0F172A" text-anchor="start">8 类业务原型表现 &amp; 为什么“训练 Loss 更低”反而可能泛化更差</text>
+  <text x="32.0" y="60.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">左：8 类业务原型 Rubric 得分对比（横轴聚焦 40%–100%）· 右：训练数据规则覆盖率、Loss 与闭卷严格通关率关系</text>
+  <rect x="32" y="82" width="610" height="404" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="48.0" y="106.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start">8 类业务原型 Rubric 得分（每类 n = 10 题 · 横轴 40%–100%）</text>
+  <rect x="48" y="116" width="10" height="10" rx="2" fill="#94A3B8"/>
+  <text x="62.0" y="125.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#475569" text-anchor="start">G2 纯轨迹</text>
+  <rect x="186" y="116" width="10" height="10" rx="2" fill="#64748B"/>
+  <text x="200.0" y="125.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#475569" text-anchor="start">G3 事后 CoT</text>
+  <rect x="324" y="116" width="10" height="10" rx="2" fill="url(#lynxGradH)"/>
+  <text x="338.0" y="125.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#047857" text-anchor="start">G4 Lynx Know-how (Ours)</text>
+  <line x1="246.0" y1="138" x2="246.0" y2="458" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="246.0" y="472.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="middle">40%</text>
+  <line x1="356.7" y1="138" x2="356.7" y2="458" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="356.7" y="472.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="middle">60%</text>
+  <line x1="467.3" y1="138" x2="467.3" y2="458" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="467.3" y="472.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="middle">80%</text>
+  <line x1="578.0" y1="138" x2="578.0" y2="458" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="578.0" y="472.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="middle">100%</text>
+  <text x="48.0" y="157.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">26 · 30天账期常规开票 (Easy)</text>
+  <rect x="246" y="141.0" width="250.4" height="8.2" rx="2.5" fill="#94A3B8"/>
+  <rect x="246" y="150.5" width="249.7" height="8.2" rx="2.5" fill="#64748B"/>
+  <rect x="246" y="160.0" width="326.6" height="8.2" rx="2.5" fill="url(#lynxGradH)"/>
+  <text x="578.6" y="167.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#047857" text-anchor="start">99.0%</text>
+  <text x="48.0" y="197.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">01 · 基础采购与毛利合规 (Easy)</text>
+  <rect x="246" y="181.0" width="271.2" height="8.2" rx="2.5" fill="#94A3B8"/>
+  <rect x="246" y="190.5" width="291.7" height="8.2" rx="2.5" fill="#64748B"/>
+  <rect x="246" y="200.0" width="308.2" height="8.2" rx="2.5" fill="url(#lynxGradH)"/>
+  <text x="560.2" y="207.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#047857" text-anchor="start">95.7%</text>
+  <text x="48.0" y="237.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">02 · 即期常规开票闭环 (Easy)</text>
+  <rect x="246" y="221.0" width="135.1" height="8.2" rx="2.5" fill="#94A3B8"/>
+  <rect x="246" y="230.5" width="260.1" height="8.2" rx="2.5" fill="#64748B"/>
+  <rect x="246" y="240.0" width="293.0" height="8.2" rx="2.5" fill="url(#lynxGradH)"/>
+  <text x="545.0" y="247.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#047857" text-anchor="start">93.0%</text>
+  <text x="48.0" y="277.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">04 · 40% 比例预付款开票 (Easy)</text>
+  <rect x="246" y="261.0" width="165.0" height="8.2" rx="2.5" fill="#94A3B8"/>
+  <rect x="246" y="270.5" width="239.7" height="8.2" rx="2.5" fill="#64748B"/>
+  <rect x="246" y="280.0" width="284.9" height="8.2" rx="2.5" fill="url(#lynxGradH)"/>
+  <text x="536.9" y="287.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#047857" text-anchor="start">91.5%</text>
+  <text x="48.0" y="317.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">03 · $250 固定预付款开票 (Easy)</text>
+  <rect x="246" y="301.0" width="67.2" height="8.2" rx="2.5" fill="#94A3B8"/>
+  <rect x="246" y="310.5" width="204.3" height="8.2" rx="2.5" fill="#64748B"/>
+  <rect x="246" y="320.0" width="218.3" height="8.2" rx="2.5" fill="url(#lynxGradH)"/>
+  <text x="470.3" y="327.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#047857" text-anchor="start">79.4%</text>
+  <line x1="46" y1="334" x2="628" y2="334" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="48.0" y="357.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">06 · 混合草稿与新询单筛选 (Med)</text>
+  <rect x="246" y="341.0" width="87.8" height="8.2" rx="2.5" fill="#94A3B8"/>
+  <rect x="246" y="350.5" width="127.7" height="8.2" rx="2.5" fill="#64748B"/>
+  <rect x="246" y="360.0" width="225.6" height="8.2" rx="2.5" fill="url(#lynxGradH)"/>
+  <text x="477.6" y="367.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#047857" text-anchor="start">80.8%</text>
+  <text x="48.0" y="397.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">05 · 全量预置草稿筛选 (Med)</text>
+  <rect x="246" y="381.0" width="103.7" height="8.2" rx="2.5" fill="#94A3B8"/>
+  <rect x="246" y="390.5" width="193.9" height="8.2" rx="2.5" fill="#64748B"/>
+  <rect x="246" y="400.0" width="184.1" height="8.2" rx="2.5" fill="url(#lynxGradH)"/>
+  <text x="436.1" y="407.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#047857" text-anchor="start">73.3%</text>
+  <text x="48.0" y="437.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">07 · 四阶段筛单+采购+开票 (Med)</text>
+  <rect x="246" y="421.0" width="77.6" height="8.2" rx="2.5" fill="#94A3B8"/>
+  <rect x="246" y="430.5" width="186.6" height="8.2" rx="2.5" fill="#64748B"/>
+  <rect x="246" y="440.0" width="103.2" height="8.2" rx="2.5" fill="url(#lynxGradH)"/>
+  <text x="355.2" y="447.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#047857" text-anchor="start">58.7%</text>
+  <rect x="660" y="82" width="388" height="404" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="676.0" y="106.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#0F172A" text-anchor="start">训练监督信号 vs 闭卷严格通关率</text>
+  <text x="676.0" y="122.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10" font-weight="400" fill="#64748B" text-anchor="start">纯动作模仿 Loss 最低 (0.185)，却无法泛化到隐性业务规则</text>
+  <line x1="710" y1="324.1" x2="1026" y2="324.1" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="702.0" y="327.1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="end">0%</text>
+  <line x1="710" y1="289.5" x2="1026" y2="289.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="702.0" y="292.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="end">5%</text>
+  <line x1="710" y1="254.9" x2="1026" y2="254.9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="702.0" y="257.9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="end">10%</text>
+  <line x1="710" y1="220.2" x2="1026" y2="220.2" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="702.0" y="223.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="end">15%</text>
+  <line x1="710" y1="185.6" x2="1026" y2="185.6" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="702.0" y="188.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="end">20%</text>
+  <line x1="710" y1="150.9" x2="1026" y2="150.9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="702.0" y="153.9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="end">25%</text>
+  <line x1="732.6" y1="144" x2="732.6" y2="338" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="732.6" y="352.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="middle">0%</text>
+  <line x1="817.2" y1="144" x2="817.2" y2="338" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="817.2" y="352.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="middle">15%</text>
+  <line x1="901.9" y1="144" x2="901.9" y2="338" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="901.9" y="352.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="middle">30%</text>
+  <line x1="986.5" y1="144" x2="986.5" y2="338" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="986.5" y="352.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#64748B" text-anchor="middle">45%</text>
+  <text x="868.0" y="367.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="9.5" font-weight="600" fill="#475569" text-anchor="middle">训练数据中显式业务 Know-how 覆盖率 (%)</text>
+  <polyline points="732.6,324.1 813.5,272.2 980.1,185.6" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <circle cx="732.6" cy="324.1" r="7.5" fill="#94A3B8" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="746.6" y="310.1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#94A3B8" text-anchor="start">G2 (D2 纯轨迹)</text>
+  <text x="746.6" y="323.1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="400" fill="#475569" text-anchor="start">Pass@1 0.0% · Loss 0.185</text>
+  <circle cx="813.5" cy="272.2" r="7.5" fill="#64748B" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="827.5" y="266.2" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="start">G3 (D3 事后CoT)</text>
+  <text x="827.5" y="279.2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="400" fill="#475569" text-anchor="start">Pass@1 7.5% · Loss 0.287</text>
+  <circle cx="980.1" cy="185.6" r="10" fill="#059669" stroke="#FFFFFF" stroke-width="2" filter="url(#heroShadow)"/>
+  <text x="832.1" y="181.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#047857" text-anchor="start">G4 (D1 Lynx)</text>
+  <text x="832.1" y="194.6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="400" fill="#475569" text-anchor="start">Pass@1 20.0% · Loss 0.249</text>
+  <rect x="674" y="384" width="360" height="88" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="684.0" y="402.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="start">训练与成本账本 · Qwen3.5-9B BF16 LoRA（约 $30 总构建）</text>
+  <text x="684.0" y="420.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="400" fill="#475569" text-anchor="start">G2 (D2):  35 steps · 165K tok · Loss 0.1851 · 26.7m</text>
+  <text x="684.0" y="434.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="400" fill="#475569" text-anchor="start">G3 (D3):  45 steps · 220K tok · Loss 0.2873 · 37.4m</text>
+  <text x="684.0" y="448.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" fill="#047857" text-anchor="start">G4 (D1):  55 steps · 233K tok · Loss 0.2488 · 67.1m</text>
+  <text x="684.0" y="462.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="8.8" font-weight="400" fill="#475569" text-anchor="start">适配器: 86.6M 参数 (346 MB) · 单张 48GB GPU 私有部署</text>
+  <text x="32.0" y="508.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Inter, -apple-system, sans-serif" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="start">Easy 50 题：G4 达 91.72% Rubric（较 G3 +6.70 pp），Net-30 达 99.03%。Medium 07 如实暴露纯 9B 模型在四阶段超长流程中的收尾遗漏边界。</text>
+</svg>

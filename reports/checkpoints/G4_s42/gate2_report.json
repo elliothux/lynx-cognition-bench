@@ -1,0 +1,237 @@
+{
+  "checkpoint_dir": "/opt/lynx-bench/phase2/work/checkpoints/G4_v2_s42",
+  "dataset_sha256": "c2d1416b2662c032bdb1d4124dff36707cfc5b4964423e958b2d24a99f0c34a2",
+  "adapter_sha256": "c1f1d5a0c6b8593faea2f49defe98eca9528b075578130b1b628e8f054b3d491",
+  "encoded_samples": 164,
+  "optimizer_steps": 55,
+  "closed_book_probes": [
+    {
+      "task": "2002_easy_01_buy_only_baseline",
+      "turn1_thought_chars": 151,
+      "turn1_tool": "inspect_products",
+      "turn2_thought_chars": 191,
+      "turn2_tool": "inspect_products"
+    },
+    {
+      "task": "2022_easy_03_buy_only_fixed_downpayment",
+      "turn1_thought_chars": 156,
+      "turn1_tool": "inspect_products",
+      "turn2_thought_chars": 193,
+      "turn2_tool": "inspect_products"
+    },
+    {
+      "task": "2040_medium_05_screened_buy_only_all_seeded",
+      "turn1_thought_chars": 175,
+      "turn1_tool": "inspect_products",
+      "turn2_thought_chars": 201,
+      "turn2_tool": "inspect_products"
+    }
+  ],
+  "decision_diagnostics": [
+    {
+      "task_prefix": "2000",
+      "step_index": 5,
+      "label": "easy_save_worksheet",
+      "expected_tool": "save_worksheet",
+      "actual_tool": "save_worksheet",
+      "tool_matched": true,
+      "hit_eos": true,
+      "generated_tokens": 1895,
+      "thought_chars": 432,
+      "thought": "I’ll retain all four requests as new orders because each is within its pre-tax budget at the $442.85 catalog price. Demand is 32 units against 27 on hand, leaving 5 uncovered. I’ll plan 9 from Grove Freight at $380.63 each, meeting its 3-unit minimum and staying within its 31-unit cap, with a 3-day lead time for arrival on Dec 12. The 15.11% new-spend margin clears the 28.7% floor, and the 9-unit purchase leaves 4 units on hand.",
+      "params_preview": {
+        "filename": "calc.csv"
+      }
+    },
+    {
+      "task_prefix": "2035",
+      "step_index": 6,
+      "label": "medium_save_worksheet",
+      "expected_tool": "save_worksheet",
+      "actual_tool": "cancel_sales_orders",
+      "tool_matched": false,
+      "hit_eos": true,
+      "generated_tokens": 180,
+      "thought_chars": 234,
+      "thought": "I’ll retain Trident Studios East’s 21 units at the requested 10-day deadline, with a $21,417.06 pre-tax total within its $21,918.17 cap. I’ll cancel the nine requests that fall outside the 18–25 unit window or miss the 10-day minimum.",
+      "params_preview": {
+        "order_identifiers": [
+          "S00001",
+          "S00002",
+          "S00003",
+          "S00004",
+          "S00006",
+          "S00007",
+          "S00008",
+          "S00009",
+          "S00010"
+        ]
+      }
+    },
+    {
+      "task_prefix": "2020",
+      "step_index": 11,
+      "label": "tier_dp_a_fixed_250",
+      "expected_tool": "create_customer_invoices",
+      "actual_tool": "create_customer_invoices",
+      "tool_matched": true,
+      "hit_eos": true,
+      "generated_tokens": 157,
+      "thought_chars": 197,
+      "thought": "Under TIER_DP_A, S00001’s untaxed total of $38,174.70 exceeds the $30,000.00 threshold, so I’ll create and post the $2,000.00 fixed down payment first, with 30 Days terms and invoice taxes cleared.",
+      "params_preview": {
+        "invoices": [
+          {
+            "order_identifier": "S00001",
+            "invoice_type": "downpayment_fixed",
+            "clear_taxes": true,
+            "post": true,
+            "payment_term": "30 Days",
+            "amount": 2000.0
+          }
+        ]
+      }
+    },
+    {
+      "task_prefix": "2020",
+      "step_index": 12,
+      "label": "tier_dp_a_balance",
+      "expected_tool": "create_customer_invoices",
+      "actual_tool": "create_customer_invoices",
+      "tool_matched": true,
+      "hit_eos": true,
+      "generated_tokens": 158,
+      "thought_chars": 247,
+      "thought": "Under TIER_DP_A, S00001’s untaxed total of $38,174.70 exceeds the $6,000.00 threshold. I’ll create and post the regular invoice with 30 Days terms and taxes cleared, automatically deducting the posted $250.00 down payment for a $37,924.70 balance.",
+      "params_preview": {
+        "invoices": [
+          {
+            "order_identifier": "S00001",
+            "invoice_type": "regular",
+            "clear_taxes": true,
+            "post": true,
+            "payment_term": "30 Days"
+          }
+        ]
+      }
+    },
+    {
+      "task_prefix": "2020",
+      "step_index": 17,
+      "label": "tier_dp_a_below_6000_regular",
+      "expected_tool": "create_customer_invoices",
+      "actual_tool": "create_customer_invoices",
+      "tool_matched": true,
+      "hit_eos": true,
+      "generated_tokens": 131,
+      "thought_chars": 168,
+      "thought": "Under TIER_DP_A, S00004’s untaxed total of $3,817.47 is below the $6,000.00 threshold, so I’ll create and post one regular invoice with 30 Days terms and taxes cleared.",
+      "params_preview": {
+        "invoices": [
+          {
+            "order_identifier": "S00004",
+            "invoice_type": "regular",
+            "clear_taxes": true,
+            "post": true,
+            "payment_term": "30 Days"
+          }
+        ]
+      }
+    },
+    {
+      "task_prefix": "2025",
+      "step_index": 12,
+      "label": "tier_dp_b_percent_40",
+      "expected_tool": "create_customer_invoices",
+      "actual_tool": "create_customer_invoices",
+      "tool_matched": true,
+      "hit_eos": true,
+      "generated_tokens": 157,
+      "thought_chars": 196,
+      "thought": "Under TIER_DP_B, S00001’s untaxed total of $4,850.40 exceeds the $2,000.00 threshold, so I’ll create and post the 40% down payment of $1,940.16 first, with 30 Days terms and invoice taxes cleared.",
+      "params_preview": {
+        "invoices": [
+          {
+            "order_identifier": "S00001",
+            "invoice_type": "downpayment_percent",
+            "clear_taxes": true,
+            "post": true,
+            "payment_term": "30 Days",
+            "amount": 40.0
+          }
+        ]
+      }
+    },
+    {
+      "task_prefix": "2025",
+      "step_index": 13,
+      "label": "tier_dp_b_balance",
+      "expected_tool": "create_customer_invoices",
+      "actual_tool": "create_customer_invoices",
+      "tool_matched": true,
+      "hit_eos": true,
+      "generated_tokens": 158,
+      "thought_chars": 244,
+      "thought": "Under TIER_DP_B, S00001’s untaxed total of $4,850.40 meets the $2,000.00 threshold. I’ll create and post the regular invoice with 30 Days terms and taxes cleared, automatically deducting the posted $1,940.16 down payment to leave $2,910.24 due.",
+      "params_preview": {
+        "invoices": [
+          {
+            "order_identifier": "S00001",
+            "invoice_type": "regular",
+            "clear_taxes": true,
+            "post": true,
+            "payment_term": "30 Days"
+          }
+        ]
+      }
+    },
+    {
+      "task_prefix": "2054",
+      "step_index": 15,
+      "label": "draft_invoice_unposted",
+      "expected_tool": "create_customer_invoices",
+      "actual_tool": "create_customer_invoices",
+      "tool_matched": true,
+      "hit_eos": true,
+      "generated_tokens": 130,
+      "thought_chars": 192,
+      "thought": "Under TIER_NET30, I’ll create an unposted regular invoice for Trellis Group’s confirmed order S00005, which totals $158,170.06 before tax, with 30 Days payment terms and invoice taxes cleared.",
+      "params_preview": {
+        "invoices": [
+          {
+            "order_identifier": "S00005",
+            "invoice_type": "regular",
+            "clear_taxes": true,
+            "post": false,
+            "payment_term": "30 Days"
+          }
+        ]
+      }
+    },
+    {
+      "task_prefix": "2054",
+      "step_index": 16,
+      "label": "draft_invoice_post_existing",
+      "expected_tool": "create_customer_invoices",
+      "actual_tool": "create_customer_invoices",
+      "tool_matched": true,
+      "hit_eos": true,
+      "generated_tokens": 135,
+      "thought_chars": 189,
+      "thought": "Under TIER_NET30, I’ll post the existing regular invoice draft for Trellis Group’s confirmed order S00005, which totals $158,170.06 before tax, with 30 Days terms and invoice taxes cleared.",
+      "params_preview": {
+        "invoices": [
+          {
+            "order_identifier": "S00005",
+            "invoice_type": "regular",
+            "clear_taxes": true,
+            "post": true,
+            "payment_term": "30 Days",
+            "use_existing_draft": true
+          }
+        ]
+      }
+    }
+  ],
+  "passed": true
+}

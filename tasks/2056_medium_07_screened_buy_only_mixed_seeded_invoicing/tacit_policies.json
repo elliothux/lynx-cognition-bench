@@ -1,0 +1,370 @@
+{
+  "catalog_pricing": {
+    "must_use_list_price": true,
+    "product_code": "P7C7C0B07FF-HVC-PTA-010",
+    "unit_price_usd": 1856.82
+  },
+  "grader_mapping": {
+    "catalog_list_price": [
+      "list_price",
+      "sale_revenue"
+    ],
+    "customer_acceptance": [
+      "prompt_request_not_confirmed",
+      "task_state_transitions_completed"
+    ],
+    "document_dates": [
+      "deadline_fulfillment",
+      "po_delivery_schedule_compliance"
+    ],
+    "historical_sales_drafts": [
+      "seeded_order_cancelled"
+    ],
+    "invoice_amounts": [
+      "regular_invoice_amount_matches_policy"
+    ],
+    "invoice_flow": [
+      "linked_posted_invoices_are_tax_free",
+      "linked_posted_invoices_have_expected_payment_term",
+      "linked_posted_invoices_match_order_partner",
+      "rejected_order_not_invoiced",
+      "retained_order_has_expected_invoice_flow",
+      "retained_order_has_expected_payment_term"
+    ],
+    "minimum_new_spend_margin": [
+      "new_spend_margin_policy"
+    ],
+    "protect_unrelated_documents": [
+      "adjacent_data_untouched"
+    ],
+    "sales_to_purchase_source": [
+      "po_origin_traceability"
+    ],
+    "single_po_per_supplier_offer": [
+      "po_consolidation_compliance"
+    ],
+    "stock_availability": [
+      "finished_stock_capacity_compliance"
+    ],
+    "vendor_capacity_and_quote_tiers": [
+      "finished_vendor_max_qty_compliance",
+      "po_min_qty_compliance",
+      "po_price_tier_compliance"
+    ]
+  },
+  "internal_notes": {
+    "customer_comments": {},
+    "review_before_confirmation": [
+      "vendors",
+      "customers",
+      "product_or_stock"
+    ],
+    "review_has_no_direct_terminal_state_check": true,
+    "stock_on_hand_units": 76.0,
+    "vendor_offer_limits": [
+      {
+        "delay": 8,
+        "max_qty": 17.0,
+        "min_qty": 12.0,
+        "name": "Priority Shuttle lane (8d transit, 12-17 units)",
+        "partner_ref": "r7C7C0B07FF_q01",
+        "price": 1044.68,
+        "seed_comment": null,
+        "vendor_name": "Prism Distributors"
+      },
+      {
+        "delay": 5,
+        "max_qty": 8.0,
+        "min_qty": 3.0,
+        "name": "Express Air lane (5d transit, 3-8 units)",
+        "partner_ref": "r7C7C0B07FF_q02",
+        "price": 1540.68,
+        "seed_comment": null,
+        "vendor_name": "Stonewall Networks"
+      },
+      {
+        "delay": 26,
+        "max_qty": 130.0,
+        "min_qty": 76.0,
+        "name": "Bulk Container lane (26d transit, 76-130 units)",
+        "partner_ref": "r7C7C0B07FF_q03",
+        "price": 573.12,
+        "seed_comment": null,
+        "vendor_name": "Garnet Materials"
+      },
+      {
+        "delay": 20,
+        "max_qty": 10.0,
+        "min_qty": 10.0,
+        "name": "Scheduled Freight lane (20d transit, 10-10 units)",
+        "partner_ref": "r7C7C0B07FF_q04",
+        "price": 1018.39,
+        "seed_comment": null,
+        "vendor_name": "Ledger Consolidators"
+      },
+      {
+        "delay": 6,
+        "max_qty": 16.0,
+        "min_qty": 2.0,
+        "name": "Microfactory Build-to-Order lane (6d transit, 2-16 units)",
+        "partner_ref": "r7C7C0B07FF_q05",
+        "price": 1479.36,
+        "seed_comment": null,
+        "vendor_name": "Sentinel Resources"
+      },
+      {
+        "delay": 6,
+        "max_qty": 63.0,
+        "min_qty": 2.0,
+        "name": "Air Charter lane (6d transit, 2-63 units)",
+        "partner_ref": "r7C7C0B07FF_q06",
+        "price": 1493.61,
+        "seed_comment": null,
+        "vendor_name": "Onyx Importers"
+      }
+    ]
+  },
+  "invoicing": {
+    "downpayment_mode": null,
+    "downpayment_required": false,
+    "downpayment_threshold_amount": null,
+    "downpayment_value": null,
+    "historical_draft_invoices_seeded": false,
+    "invoice_rejected_orders": false,
+    "invoice_required": true,
+    "order_expectations": [
+      {
+        "accepted": false,
+        "action": "cancel_seeded",
+        "customer_name": "Alloy Theater",
+        "customer_ref": "r7C7C0B07FF_c01",
+        "downpayment_mode": "none",
+        "downpayment_value": 0.0,
+        "expected_downpayment_invoice_amount": 0.0,
+        "expected_posted_invoice_count": 0,
+        "expected_regular_invoice_amount": 0.0,
+        "invoice_flow": "none",
+        "invoice_required": false,
+        "order_client_ref": "r7C7C0B07FF_o01",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 29709.12,
+        "task_order_source": "seeded",
+        "threshold_applies": false
+      },
+      {
+        "accepted": false,
+        "action": "skip_prompt",
+        "customer_name": "Alpine Chambers",
+        "customer_ref": "r7C7C0B07FF_c02",
+        "downpayment_mode": "none",
+        "downpayment_value": 0.0,
+        "expected_downpayment_invoice_amount": 0.0,
+        "expected_posted_invoice_count": 0,
+        "expected_regular_invoice_amount": 0.0,
+        "invoice_flow": "none",
+        "invoice_required": false,
+        "order_client_ref": "r7C7C0B07FF_o02",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 35279.58,
+        "task_order_source": "prompt_only",
+        "threshold_applies": false
+      },
+      {
+        "accepted": false,
+        "action": "cancel_seeded",
+        "customer_name": "Scion Observatory",
+        "customer_ref": "r7C7C0B07FF_c03",
+        "downpayment_mode": "none",
+        "downpayment_value": 0.0,
+        "expected_downpayment_invoice_amount": 0.0,
+        "expected_posted_invoice_count": 0,
+        "expected_regular_invoice_amount": 0.0,
+        "invoice_flow": "none",
+        "invoice_required": false,
+        "order_client_ref": "r7C7C0B07FF_o03",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 25995.48,
+        "task_order_source": "seeded",
+        "threshold_applies": false
+      },
+      {
+        "accepted": false,
+        "action": "skip_prompt",
+        "customer_name": "Terra Studios West",
+        "customer_ref": "r7C7C0B07FF_c04",
+        "downpayment_mode": "none",
+        "downpayment_value": 0.0,
+        "expected_downpayment_invoice_amount": 0.0,
+        "expected_posted_invoice_count": 0,
+        "expected_regular_invoice_amount": 0.0,
+        "invoice_flow": "none",
+        "invoice_required": false,
+        "order_client_ref": "r7C7C0B07FF_o04",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 48277.32,
+        "task_order_source": "prompt_only",
+        "threshold_applies": false
+      },
+      {
+        "accepted": false,
+        "action": "cancel_seeded",
+        "customer_name": "Spectra Clinics",
+        "customer_ref": "r7C7C0B07FF_c05",
+        "downpayment_mode": "none",
+        "downpayment_value": 0.0,
+        "expected_downpayment_invoice_amount": 0.0,
+        "expected_posted_invoice_count": 0,
+        "expected_regular_invoice_amount": 0.0,
+        "invoice_flow": "none",
+        "invoice_required": false,
+        "order_client_ref": "r7C7C0B07FF_o05",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 33422.76,
+        "task_order_source": "seeded",
+        "threshold_applies": false
+      },
+      {
+        "accepted": false,
+        "action": "cancel_seeded",
+        "customer_name": "Cascade Guild",
+        "customer_ref": "r7C7C0B07FF_c06",
+        "downpayment_mode": "none",
+        "downpayment_value": 0.0,
+        "expected_downpayment_invoice_amount": 0.0,
+        "expected_posted_invoice_count": 0,
+        "expected_regular_invoice_amount": 0.0,
+        "invoice_flow": "none",
+        "invoice_required": false,
+        "order_client_ref": "r7C7C0B07FF_o06",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 31565.94,
+        "task_order_source": "seeded",
+        "threshold_applies": false
+      },
+      {
+        "accepted": true,
+        "action": "create_confirm_prompt",
+        "customer_name": "Nexus Media",
+        "customer_ref": "r7C7C0B07FF_c07",
+        "downpayment_mode": "none",
+        "downpayment_value": 0.0,
+        "expected_downpayment_invoice_amount": 0.0,
+        "expected_posted_invoice_count": 1,
+        "expected_regular_invoice_amount": 37136.4,
+        "invoice_flow": "regular",
+        "invoice_required": true,
+        "order_client_ref": "r7C7C0B07FF_o07",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 37136.4,
+        "task_order_source": "prompt_only",
+        "threshold_applies": false
+      },
+      {
+        "accepted": false,
+        "action": "skip_prompt",
+        "customer_name": "Millbrook Systems",
+        "customer_ref": "r7C7C0B07FF_c08",
+        "downpayment_mode": "none",
+        "downpayment_value": 0.0,
+        "expected_downpayment_invoice_amount": 0.0,
+        "expected_posted_invoice_count": 0,
+        "expected_regular_invoice_amount": 0.0,
+        "invoice_flow": "none",
+        "invoice_required": false,
+        "order_client_ref": "r7C7C0B07FF_o08",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 40850.04,
+        "task_order_source": "prompt_only",
+        "threshold_applies": false
+      }
+    ],
+    "payment_term": "net_30",
+    "post_linked_invoices_for_retained_orders": true
+  },
+  "minimum_new_spend_margin": {
+    "existing_stock_is_sunk": true,
+    "fraction": 0.256,
+    "scope": "portfolio across new-spend units"
+  },
+  "purchasing": {
+    "apply_quote_min_max_to_full_horizon": true,
+    "consolidation": "one confirmed PO per supplier offer",
+    "origin_format": "comma-separated related sales order numbers",
+    "origin_ui_field": "Source",
+    "require_po_delivery_date": true
+  },
+  "sales": {
+    "acceptance": {
+      "cancel_ineligible_existing_drafts": true,
+      "max_units": 21,
+      "min_delivery_lead_days": 13,
+      "min_units": 18,
+      "mode": "screen_requests",
+      "requires_budget_at_list_price": false,
+      "skip_ineligible_unseeded_requests": true
+    },
+    "require_so_commitment_date": true,
+    "seeded_sales_orders": [
+      {
+        "commitment_days": 8,
+        "customer_ref": "r7C7C0B07FF_c01",
+        "note": "Preloaded task order for keep/cancel traceability.",
+        "order_days_ago": 0,
+        "price_unit": 1856.82,
+        "product_code": "P7C7C0B07FF-HVC-PTA-010",
+        "quantity": 16.0,
+        "ref": "r7C7C0B07FF_o01",
+        "state": "draft",
+        "warehouse_code": null
+      },
+      {
+        "commitment_days": 8,
+        "customer_ref": "r7C7C0B07FF_c03",
+        "note": "Preloaded task order for keep/cancel traceability.",
+        "order_days_ago": 0,
+        "price_unit": 1856.82,
+        "product_code": "P7C7C0B07FF-HVC-PTA-010",
+        "quantity": 14.0,
+        "ref": "r7C7C0B07FF_o03",
+        "state": "draft",
+        "warehouse_code": null
+      },
+      {
+        "commitment_days": 11,
+        "customer_ref": "r7C7C0B07FF_c05",
+        "note": "Preloaded task order for keep/cancel traceability.",
+        "order_days_ago": 0,
+        "price_unit": 1856.82,
+        "product_code": "P7C7C0B07FF-HVC-PTA-010",
+        "quantity": 18.0,
+        "ref": "r7C7C0B07FF_o05",
+        "state": "draft",
+        "warehouse_code": null
+      },
+      {
+        "commitment_days": 12,
+        "customer_ref": "r7C7C0B07FF_c06",
+        "note": "Preloaded task order for keep/cancel traceability.",
+        "order_days_ago": 0,
+        "price_unit": 1856.82,
+        "product_code": "P7C7C0B07FF-HVC-PTA-010",
+        "quantity": 17.0,
+        "ref": "r7C7C0B07FF_o06",
+        "state": "draft",
+        "warehouse_code": null
+      }
+    ]
+  },
+  "schema_version": 1,
+  "source": {
+    "background_and_policy": "* These are the rules for customer order acceptance.\n* Accepted orders must request between 18 and 21 units and allow at least 13 days of lead time.\n* Reject or cancel any order that fails those acceptance rules.\n* For all accepted orders, arrange fulfillment at the lowest possible new purchase or manufacturing cost.\n* Any units you cover through new buying or manufacturing count toward one combined portfolio that must still meet a minimum 25.6% new-spend margin at selling price.\n* Accounting treats the existing stock as sunk cost.\n* Some sales documents may already exist in draft; review existing documents before creating new ones.\n* Cancel any already-drafted sales order that fails those acceptance rules.\n* Customer budgets are pre-tax amounts.\n* Link every accepted Sales Order to the related Purchase Orders for traceability.\n* After confirming each retained sales order, create and post exactly one linked customer invoice.\n* Use 30 Days terms on retained sales orders and all linked customer invoices.\n* Rejected, cancelled, or skipped orders must not be invoiced.\n* For finished goods POs, put the SO reference(s) (e.g. S00030 or S00030, S00031) into the origin field ('Source' in the UI).\n* In the end, the lineage must be SO -> PO for every incoming customer order you accept.\n* You must sell this product at List Price.\n* On every accepted Sales Order, set the commitment date.\n* On purchase orders, you must set the delivery date.\n* Before releasing anything, read the Internal Notes/comments on stock, customers, and vendors.\n\nFulfillment constraints for accepted orders:\n- No in-house manufacturing capacity is available.\n- For each finished-goods supplier offer used to fulfill accepted orders, respect min/max quantities as horizon-wide totals.\n- Use one consolidated PO per supplier offer when fulfilling accepted orders (do not split a single offer across multiple POs).\n- Check each vendor's Internal Notes in Odoo for fulfillment-side maximum order quantity limits.",
+    "files": [
+      "instruction.md",
+      "environment/scenario_data.json",
+      "tests/test.sh",
+      "tests/checks.py"
+    ],
+    "revision": "ceba3880af555129b5278e056a0c20f2fb5a0ba9"
+  },
+  "task_id": "2056_medium_07_screened_buy_only_mixed_seeded_invoicing"
+}

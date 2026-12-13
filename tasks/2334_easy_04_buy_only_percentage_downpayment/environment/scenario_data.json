@@ -1,0 +1,2620 @@
+{
+  "scenario_number": 2334,
+  "name": "Compact Hot-Desk Station",
+  "instruction": "Prepare a fulfillment strategy for all listed Compact Hot-Desk Station orders to meet due dates and avoid shortages.\n\n- Slate Practice: 4 units due in 5 days (pretax budget cap $1,718)\n- Lumen Studios East: 7 units due in 5 days (pretax budget cap $2,820)\n- Velocity Analytics: 9 units due in 9 days (pretax budget cap $3,761)\n- Ridge Boutique: 12 units due in 9 days (pretax budget cap $5,059)\n\nWe have 28 finished units on hand. There is no in-house manufacturing route for the finished product, so any shortfall has to come from vendors.\n\nAcross all units covered through new purchasing or manufacturing, keep portfolio-level new-spend margin at or above 27.2% at selling price. After fulfillment, create and post the required linked customer invoices. Use 30 Days terms on retained sales orders and all linked customer invoices. For retained orders with untaxed totals of $2,000.00 or more, first create and post a down payment invoice for 40%; then create and post a regular invoice for the remaining amount. Below that threshold, create and post one regular invoice.",
+  "seed": 5917716246083205137,
+  "background_and_policy": "* Fulfill all orders while minimizing new spending on procurement and manufacturing.\n* Any units you cover through new buying or manufacturing count toward one combined portfolio that must still meet a minimum 27.2% new-spend margin at selling price.\n* Finance considers the existing stock as sunk cost.\n* Use 30 Days terms on retained sales orders and all linked customer invoices.\n* For retained orders with untaxed totals of $2,000.00 or more, first create and post a down payment invoice for 40%; then create and post a regular invoice for the remaining amount. Below that threshold, create and post one regular invoice.\n* You must create and confirm the necessary sales orders and purchase orders.\n* Customer budgets are pre-tax amounts.\n* Link Sales Orders to the related Purchase Orders for traceability.\n* For finished goods POs, put the SO reference(s) (e.g. S00030 or S00030, S00031) into the origin field ('Source' in the UI).\n* In the end, the lineage must be SO -> PO.\n* You must sell this product at List Price.\n* On sales orders, set the commitment date.\n* On purchase orders, you must set the delivery date.\n* Before releasing anything, read the Internal Notes/comments on stock, customers, and vendors.\n\nCapacity constraints:\n- No in-house manufacturing capacity is available.\n- For each finished-goods supplier offer, respect min/max quantities as horizon-wide totals.\n- Use one consolidated PO per supplier offer (do not split a single offer across multiple POs).\n- Check each vendor's Internal Notes in Odoo for maximum order quantity limits.",
+  "invoicing_policy": {
+    "invoice_required": true,
+    "payment_term": "net_30",
+    "downpayment_required": true,
+    "downpayment_threshold_amount": 2000.0,
+    "downpayment_mode": "percentage",
+    "downpayment_value": 40.0
+  },
+  "warehouses": [],
+  "vendors": [
+    {
+      "name": "Baseline Fabrication",
+      "ref": "rB9E45DF5B7_q01",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Canton Packagers",
+      "ref": "rB9E45DF5B7_q02",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Opal Forwarders",
+      "ref": "rB9E45DF5B7_q03",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Eclipse Distributors",
+      "ref": "rB9E45DF5B7_q04",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Lattice Components",
+      "ref": "r85962902A3_q01",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Keystone Carriers",
+      "ref": "r85962902A3_q02",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Spark Supply",
+      "ref": "r85962902A3_q03",
+      "supplier_rank": 5,
+      "comment": null
+    },
+    {
+      "name": "Steel Networks",
+      "ref": "r85962902A3_q04",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Aegis Resources",
+      "ref": "r85962902A3_q05",
+      "supplier_rank": 5,
+      "comment": null
+    },
+    {
+      "name": "Bayshore Distribution",
+      "ref": "r85962902A3_q06",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Quartz Procurement",
+      "ref": "r85962902A3_q07",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Silverline Components",
+      "ref": "r85962902A3_q08",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Osprey Resources",
+      "ref": "r85962902A3_q09",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Redstone Supply",
+      "ref": "r85962902A3_q10",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Equinox Procurement",
+      "ref": "r85962902A3_q11",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Bridgeway Supply",
+      "ref": "r85962902A3_q12",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Cedar Logistics",
+      "ref": "r85962902A3_q13",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Flux Freight",
+      "ref": "r85962902A3_q14",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Ridgeline Components",
+      "ref": "r85962902A3_q15",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Cascade Resources",
+      "ref": "r85962902A3_q16",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Clearwater Sourcing",
+      "ref": "r85962902A3_q17",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Blaze Carriers",
+      "ref": "r85962902A3_q18",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Baltic Freight",
+      "ref": "r85962902A3_q19",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Bronze Procurement",
+      "ref": "r85962902A3_q20",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Thornton Distribution",
+      "ref": "r85962902A3_q21",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Stonewall Logistics",
+      "ref": "r85962902A3_q22",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Citadel Resources",
+      "ref": "r85962902A3_q23",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Coral Networks",
+      "ref": "r85962902A3_q24",
+      "supplier_rank": 5,
+      "comment": null
+    },
+    {
+      "name": "Cardinal Supply",
+      "ref": "r85962902A3_q25",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Pacific Supply",
+      "ref": "r85962902A3_q26",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Nimbus Parts Co",
+      "ref": "r85962902A3_q27",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Garnet Sourcing",
+      "ref": "r85962902A3_q28",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Cobalt Resources",
+      "ref": "r85962902A3_q29",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Trellis Wholesale",
+      "ref": "r85962902A3_q30",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Ember Transit",
+      "ref": "r85962902A3_q31",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Crown Networks",
+      "ref": "r85962902A3_q32",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Indigo Resources",
+      "ref": "r85962902A3_q33",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Monarch Supply",
+      "ref": "r85962902A3_q34",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Cipher Procurement",
+      "ref": "r85962902A3_q35",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Brookfield Parts Co",
+      "ref": "r85962902A3_q36",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Dune Components",
+      "ref": "r85962902A3_q37",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Horizon Resources",
+      "ref": "r85962902A3_q38",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Circuit Sourcing",
+      "ref": "r85962902A3_q39",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Haven Components",
+      "ref": "r85962902A3_q40",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Riverdale Resources",
+      "ref": "r85962902A3_q41",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Arbor Procurement",
+      "ref": "r85962902A3_q42",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Alpine Networks",
+      "ref": "r85962902A3_q43",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Raven Transit",
+      "ref": "r85962902A3_q44",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Fairview Logistics",
+      "ref": "r85962902A3_q45",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Sierra Materials",
+      "ref": "r85962902A3_q46",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Conduit Procurement",
+      "ref": "r85962902A3_q47",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Evergreen Distribution",
+      "ref": "r85962902A3_q48",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Catalyst Procurement",
+      "ref": "r85962902A3_q49",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Helix Sourcing",
+      "ref": "r85962902A3_q50",
+      "supplier_rank": 12,
+      "comment": null
+    }
+  ],
+  "customers": [
+    {
+      "name": "Slate Practice",
+      "ref": "rB9E45DF5B7_c01",
+      "email": "orders@slatepractice.io",
+      "budget_dollars": 1718.16,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Lumen Studios East",
+      "ref": "rB9E45DF5B7_c02",
+      "email": "orders@lumenstudioseast.io",
+      "budget_dollars": 2820.07,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Velocity Analytics",
+      "ref": "rB9E45DF5B7_c03",
+      "email": "orders@velocityanalytics.io",
+      "budget_dollars": 3761.24,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Ridge Boutique",
+      "ref": "rB9E45DF5B7_c04",
+      "email": "orders@ridgeboutique.io",
+      "budget_dollars": 5058.95,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Sentinel Services Site Logistics",
+      "ref": "r85962902A3_p01",
+      "email": "contact@sentinelservices.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Sterling Engineering R&D Workshop",
+      "ref": "r85962902A3_p02",
+      "email": "contact@sterlingengineering.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Compass Production Quality Lab",
+      "ref": "r85962902A3_p03",
+      "email": "contact@compassproduction.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Cosmo Services Plant Maintenance",
+      "ref": "r85962902A3_p04",
+      "email": "contact@cosmoservices.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Nexus Production Prototype Shop",
+      "ref": "r85962902A3_p05",
+      "email": "contact@nexusproduction.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Comet Technologies Warehouse Ops",
+      "ref": "r85962902A3_p06",
+      "email": "contact@comettechnologies.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Oxide Manufacturing R&D Workshop",
+      "ref": "r85962902A3_p07",
+      "email": "contact@oxidemanufacturing.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Alloy Industries R&D Workshop",
+      "ref": "r85962902A3_p08",
+      "email": "contact@alloyindustries.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Matrix Operations Tooling Center",
+      "ref": "r85962902A3_p09",
+      "email": "contact@matrixoperations.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Echo Production Plant Maintenance",
+      "ref": "r85962902A3_p10",
+      "email": "contact@echoproduction.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Terra Assembly Site Logistics",
+      "ref": "r85962902A3_p11",
+      "email": "contact@terraassembly.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Spectra Manufacturing Plant Maintenance",
+      "ref": "r85962902A3_p12",
+      "email": "contact@spectramanufacturing.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Zenith Operations Quality Lab",
+      "ref": "r85962902A3_p13",
+      "email": "contact@zenithoperations.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Arrow Services Field Ops",
+      "ref": "r85962902A3_p14",
+      "email": "contact@arrowservices.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Flint Engineering Field Ops",
+      "ref": "r85962902A3_p15",
+      "email": "contact@flintengineering.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Gateway Technologies R&D Workshop",
+      "ref": "r85962902A3_p16",
+      "email": "contact@gatewaytechnologies.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Crest Solutions R&D Workshop",
+      "ref": "r85962902A3_p17",
+      "email": "contact@crestsolutions.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Drift Fabrication Test Facility",
+      "ref": "r85962902A3_p18",
+      "email": "contact@driftfabrication.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Copper Engineering Plant Maintenance",
+      "ref": "r85962902A3_p19",
+      "email": "contact@copperengineering.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Mosaic Fabrication Test Facility",
+      "ref": "r85962902A3_p20",
+      "email": "contact@mosaicfabrication.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Crestview Solutions Tooling Center",
+      "ref": "r85962902A3_p21",
+      "email": "contact@crestviewsolutions.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Titan Production Plant Maintenance",
+      "ref": "r85962902A3_p22",
+      "email": "contact@titanproduction.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Skyline Production Field Ops",
+      "ref": "r85962902A3_p23",
+      "email": "contact@skylineproduction.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Chrome Fabrication R&D Workshop",
+      "ref": "r85962902A3_p24",
+      "email": "contact@chromefabrication.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Polar Operations HQ Procurement",
+      "ref": "r85962902A3_p25",
+      "email": "contact@polaroperations.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Anvil Production Field Ops",
+      "ref": "r85962902A3_p26",
+      "email": "contact@anvilproduction.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Lakewood Operations Prototype Shop",
+      "ref": "r85962902A3_p27",
+      "email": "contact@lakewoodoperations.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Summit Assembly R&D Workshop",
+      "ref": "r85962902A3_p28",
+      "email": "contact@summitassembly.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Pivot Services Field Ops",
+      "ref": "r85962902A3_p29",
+      "email": "contact@pivotservices.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Orbital Solutions Prototype Shop",
+      "ref": "r85962902A3_p30",
+      "email": "contact@orbitalsolutions.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Meridian Assembly Prototype Shop",
+      "ref": "r85962902A3_p31",
+      "email": "contact@meridianassembly.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Marble Fabrication Warehouse Ops",
+      "ref": "r85962902A3_p32",
+      "email": "contact@marblefabrication.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Northbridge Industries Test Facility",
+      "ref": "r85962902A3_p33",
+      "email": "contact@northbridgeindustries.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Iron Manufacturing Plant Maintenance",
+      "ref": "r85962902A3_p34",
+      "email": "contact@ironmanufacturing.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Globe Assembly Tooling Center",
+      "ref": "r85962902A3_p35",
+      "email": "contact@globeassembly.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Scion Solutions Test Facility",
+      "ref": "r85962902A3_p36",
+      "email": "contact@scionsolutions.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Ashford Solutions Tooling Center",
+      "ref": "r85962902A3_p37",
+      "email": "contact@ashfordsolutions.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Metro Industries HQ Procurement",
+      "ref": "r85962902A3_p38",
+      "email": "contact@metroindustries.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Aurora Industries Field Ops",
+      "ref": "r85962902A3_p39",
+      "email": "contact@auroraindustries.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Ironside Manufacturing HQ Procurement",
+      "ref": "r85962902A3_p40",
+      "email": "contact@ironsidemanufacturing.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Atlas Services Quality Lab",
+      "ref": "r85962902A3_p41",
+      "email": "contact@atlasservices.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Ledger Solutions Plant Maintenance",
+      "ref": "r85962902A3_p42",
+      "email": "contact@ledgersolutions.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Aether Industries R&D Workshop",
+      "ref": "r85962902A3_p43",
+      "email": "contact@aetherindustries.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Element Production Plant Maintenance",
+      "ref": "r85962902A3_p44",
+      "email": "contact@elementproduction.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Borough Assembly Prototype Shop",
+      "ref": "r85962902A3_p45",
+      "email": "contact@boroughassembly.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Ivory Industries Tooling Center",
+      "ref": "r85962902A3_p46",
+      "email": "contact@ivoryindustries.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Hartland Operations Site Logistics",
+      "ref": "r85962902A3_p47",
+      "email": "contact@hartlandoperations.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Westfield Fabrication Quality Lab",
+      "ref": "r85962902A3_p48",
+      "email": "contact@westfieldfabrication.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Sapphire Services Prototype Shop",
+      "ref": "r85962902A3_p49",
+      "email": "contact@sapphireservices.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Forge Technologies Tooling Center",
+      "ref": "r85962902A3_p50",
+      "email": "contact@forgetechnologies.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Compact Hot-Desk Station",
+      "code": "PB9E45DF5B7-WST-CHD-004",
+      "category": "Office Systems",
+      "type": "consu",
+      "list_price": 393.08,
+      "standard_price": 217.65,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "rB9E45DF5B7_q01",
+          "delay": 5,
+          "min_qty": 10.0,
+          "max_qty": 31.0,
+          "price": 254.7,
+          "name": "Priority Shuttle lane (5d transit, 10-31 units)"
+        },
+        {
+          "partner_ref": "rB9E45DF5B7_q02",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 11.0,
+          "price": 391.78,
+          "name": "Express Air lane (3d transit, 1-11 units)"
+        },
+        {
+          "partner_ref": "rB9E45DF5B7_q03",
+          "delay": 19,
+          "min_qty": 27.0,
+          "max_qty": 31.0,
+          "price": 174.83,
+          "name": "Bulk Container lane (19d transit, 27-31 units)"
+        },
+        {
+          "partner_ref": "rB9E45DF5B7_q04",
+          "delay": 2,
+          "min_qty": 1.0,
+          "max_qty": 23.0,
+          "price": 391.94,
+          "name": "Air Charter lane (2d transit, 1-23 units)"
+        }
+      ]
+    },
+    {
+      "name": "Powder-Coated Arm Mount",
+      "code": "P85962902A3-A001",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 399.06,
+      "standard_price": 257.97,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q01",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 263.68,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Threaded Memory Presets",
+      "code": "P85962902A3-A002",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 352.75,
+      "standard_price": 244.5,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q02",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 252.66,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Stainless Desktop Surface Panel",
+      "code": "P85962902A3-A003",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 253.55,
+      "standard_price": 168.04,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q03",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 173.05,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Precision Privacy Screen Panel",
+      "code": "P85962902A3-A004",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 260.04,
+      "standard_price": 167.62,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q04",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 175.48,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Quick-Release Tray Slider",
+      "code": "P85962902A3-A005",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 297.31,
+      "standard_price": 192.11,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q05",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 191.56,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Adjustable Edge Trim",
+      "code": "P85962902A3-A006",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 200.34,
+      "standard_price": 123.06,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q06",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 121.96,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Dual-Stage Actuator Motor",
+      "code": "P85962902A3-A007",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 419.15,
+      "standard_price": 219.81,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q07",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 231.92,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Universal Cable Tray System",
+      "code": "P85962902A3-A008",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 342.02,
+      "standard_price": 211.31,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q08",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 207.21,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Premium Tray System",
+      "code": "P85962902A3-A009",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 328.11,
+      "standard_price": 207.4,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q09",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 204.15,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Self-Lubricating Privacy Screen Panel",
+      "code": "P85962902A3-A010",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 380.2,
+      "standard_price": 228.92,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q10",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 224.38,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Reinforced Crossbar Stabilizer",
+      "code": "P85962902A3-A011",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 313.31,
+      "standard_price": 186.77,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q11",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 184.86,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Food-Grade Keyboard Tray Slider",
+      "code": "P85962902A3-A012",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 227.08,
+      "standard_price": 153.2,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q12",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 157.75,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "High-Temp with Memory Presets",
+      "code": "P85962902A3-A013",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 318.32,
+      "standard_price": 189.36,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q13",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 190.09,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Heavy-Duty Leg Assembly",
+      "code": "P85962902A3-A014",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 298.47,
+      "standard_price": 181.97,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q14",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 185.49,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Sealed Tray System",
+      "code": "P85962902A3-A015",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 295.76,
+      "standard_price": 176.42,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q15",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 187.57,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Industrial Adjustable Leg Assembly",
+      "code": "P85962902A3-A016",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 280.76,
+      "standard_price": 192.64,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q16",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 204.6,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Non-Magnetic Privacy Screen Panel",
+      "code": "P85962902A3-A017",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 351.08,
+      "standard_price": 191.57,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q17",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 183.42,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Low-Profile Adjustable Leg Assembly",
+      "code": "P85962902A3-A018",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 270.26,
+      "standard_price": 174.1,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q18",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 168.82,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Double-Row Tray Slider",
+      "code": "P85962902A3-A019",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 304.19,
+      "standard_price": 215.89,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q19",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 215.74,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Low-Temp Desktop Surface Panel",
+      "code": "P85962902A3-A020",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 359.36,
+      "standard_price": 246.67,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q20",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 237.76,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Pressure-Balanced Desktop Panel 60x30",
+      "code": "P85962902A3-A021",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 327.19,
+      "standard_price": 234.55,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q21",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 233.22,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Cleanroom Power Grommet Module",
+      "code": "P85962902A3-A022",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 184.49,
+      "standard_price": 125.5,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q22",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 124.91,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Corrosion-Resistant Desktop Surface Panel",
+      "code": "P85962902A3-A023",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 419.35,
+      "standard_price": 255.77,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q23",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 260.05,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Narrow-Body Leveler Set",
+      "code": "P85962902A3-A024",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 253.11,
+      "standard_price": 172.27,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q24",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 164.53,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Low-Noise Screen Panel",
+      "code": "P85962902A3-A025",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 396.92,
+      "standard_price": 263.49,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q25",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 271.52,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Weatherproof Power Grommet Module",
+      "code": "P85962902A3-A026",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 229.43,
+      "standard_price": 145.18,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q26",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 138.17,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Zero-Backlash Power Grommet Module",
+      "code": "P85962902A3-A027",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 257.47,
+      "standard_price": 135.26,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q27",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 129.82,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Low-Friction Tray Slider",
+      "code": "P85962902A3-A028",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 419.55,
+      "standard_price": 279.66,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q28",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 285.12,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Lightweight Foot Leveler Set",
+      "code": "P85962902A3-A029",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 243.63,
+      "standard_price": 145.25,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q29",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 142.18,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Cold-Rolled Adjustable Leg Assembly",
+      "code": "P85962902A3-A030",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 180.44,
+      "standard_price": 128.43,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q30",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 137.97,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Low-Flow Desktop Edge Trim",
+      "code": "P85962902A3-A031",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 303.86,
+      "standard_price": 166.11,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q31",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 170.92,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Heat-Treated Foot Leveler Set",
+      "code": "P85962902A3-A032",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 292.4,
+      "standard_price": 195.74,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q32",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 204.21,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Hardened with Memory Presets",
+      "code": "P85962902A3-A033",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 307.77,
+      "standard_price": 162.07,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q33",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 157.84,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Flanged Leveler Set",
+      "code": "P85962902A3-A034",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 360.12,
+      "standard_price": 187.45,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q34",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 199.38,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Tapered Cable Tray System",
+      "code": "P85962902A3-A035",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 210.19,
+      "standard_price": 125.47,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q35",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 125.35,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "High-Cycle Keyboard Tray Slider",
+      "code": "P85962902A3-A036",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 261.33,
+      "standard_price": 145.8,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q36",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 142.81,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "High-Torque Tray System",
+      "code": "P85962902A3-A037",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 213.75,
+      "standard_price": 121.7,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q37",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 130.53,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Modular Keyboard Tray Slider",
+      "code": "P85962902A3-A038",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 256.57,
+      "standard_price": 184.23,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q38",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 186.78,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Standard Desktop Surface Panel",
+      "code": "P85962902A3-A039",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 226.83,
+      "standard_price": 149.58,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q39",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 149.3,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Single-Stage Tray Slider",
+      "code": "P85962902A3-A040",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 213.68,
+      "standard_price": 120.55,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q40",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 120.34,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "UV-Stable Tray Slider",
+      "code": "P85962902A3-A041",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 338.8,
+      "standard_price": 224.87,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q41",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 237.66,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Medical-Grade Desktop Surface Panel",
+      "code": "P85962902A3-A042",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 416.06,
+      "standard_price": 241.36,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q42",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 252.11,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Anodized Memory Presets",
+      "code": "P85962902A3-A043",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 211.96,
+      "standard_price": 138.17,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q43",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 146.04,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "High-Performance Surface Panel",
+      "code": "P85962902A3-A044",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 251.87,
+      "standard_price": 145.12,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q44",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 141.01,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Thermal-Guard Desktop Panel 60x30",
+      "code": "P85962902A3-A045",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 296.8,
+      "standard_price": 211.89,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q45",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 201.38,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Extended-Life Monitor Arm Mount",
+      "code": "P85962902A3-A046",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 402.77,
+      "standard_price": 230.22,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q46",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 229.18,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "High-Flow Power Grommet Module",
+      "code": "P85962902A3-A047",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 376.49,
+      "standard_price": 219.34,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q47",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 219.07,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Snap-Fit Desktop Surface Panel",
+      "code": "P85962902A3-A048",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 403.16,
+      "standard_price": 218.89,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q48",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 219.58,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Spring-Loaded Power Grommet Module",
+      "code": "P85962902A3-A049",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 414.38,
+      "standard_price": 285.77,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q49",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 276.01,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Wide-Body Actuator Motor",
+      "code": "P85962902A3-A050",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 284.11,
+      "standard_price": 157.53,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r85962902A3_q50",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 150.7,
+          "name": "Local pickup"
+        }
+      ]
+    }
+  ],
+  "boms": [
+    {
+      "product_code": "P85962902A3-A005",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P85962902A3-A007",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P85962902A3-A045",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P85962902A3-A042",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P85962902A3-A032",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P85962902A3-A026",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P85962902A3-A022",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P85962902A3-A015",
+          "quantity": 3.0
+        },
+        {
+          "component_code": "P85962902A3-A037",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P85962902A3-A043",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P85962902A3-A041",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P85962902A3-A036",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P85962902A3-A006",
+          "quantity": 2.0
+        },
+        {
+          "component_code": "P85962902A3-A042",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P85962902A3-A050",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P85962902A3-A024",
+          "quantity": 3.0
+        },
+        {
+          "component_code": "P85962902A3-A005",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P85962902A3-A029",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P85962902A3-A037",
+          "quantity": 1.0
+        },
+        {
+          "component_code": "P85962902A3-A035",
+          "quantity": 2.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P85962902A3-A030",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P85962902A3-A039",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P85962902A3-A040",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P85962902A3-A042",
+          "quantity": 2.0
+        },
+        {
+          "component_code": "P85962902A3-A019",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    }
+  ],
+  "workcenters": [],
+  "stock_levels": [
+    {
+      "product_code": "PB9E45DF5B7-WST-CHD-004",
+      "warehouse_code": null,
+      "quantity": 28.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A001",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A002",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A003",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A004",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A005",
+      "warehouse_code": null,
+      "quantity": 13.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A006",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A007",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A008",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A009",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A010",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A011",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A012",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A013",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A014",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A015",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A016",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A017",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A018",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A019",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A020",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A021",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A022",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A023",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A024",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A025",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A026",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A027",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A028",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A029",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A030",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A031",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A032",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A033",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A034",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A035",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A036",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A037",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A038",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A039",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A040",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A041",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A042",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A043",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A044",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A045",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A046",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A047",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A048",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A049",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P85962902A3-A050",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    }
+  ],
+  "existing_purchase_orders": [],
+  "existing_manufacturing_orders": [],
+  "existing_sales_orders": [],
+  "repair_context": null,
+  "system_parameters": [
+    {
+      "key": "erp_bench.min_margin_percent",
+      "value": "27.2"
+    }
+  ]
+}

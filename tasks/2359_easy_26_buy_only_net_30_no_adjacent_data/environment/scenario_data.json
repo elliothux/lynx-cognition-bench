@@ -1,0 +1,155 @@
+{
+  "scenario_number": 2359,
+  "name": "Curved Diffuser Panel",
+  "instruction": "Each customer order below requires a fulfillment-ready supply solution before its delivery due date:\n\n- Lakewood Initiative: 7 units due in 6 days (pretax budget cap $3,666)\n- Ivory Museum: 5 units due in 8 days (pretax budget cap $2,773)\n- Monarch Designs: 12 units due in 8 days (pretax budget cap $6,716)\n- Crest Office: 12 units due in 9 days (pretax budget cap $6,608)\n\nCurrent finished-goods stock is 32 units. You cannot build the finished product internally, so any gap beyond stock has to be covered by purchasing.\n\nAcross all units covered through new purchasing or manufacturing, keep portfolio-level new-spend margin at or above 27% at selling price. After fulfillment, create and post the required linked customer invoices. Use 30 Days terms on retained sales orders and all linked customer invoices.",
+  "seed": 5067959182741350618,
+  "background_and_policy": "* Fulfill all orders while minimizing new spending on procurement and manufacturing.\n* The combined units covered through new purchasing or manufacturing must clear at least 27% portfolio-level new-spend margin at selling price.\n* Accounting treats the existing stock as sunk cost.\n* After confirming each retained sales order, create and post exactly one linked customer invoice.\n* Use 30 Days terms on retained sales orders and all linked customer invoices.\n* You must create and confirm the necessary sales orders and purchase orders.\n* Customer budgets are pre-tax amounts.\n* Link Sales Orders to the related Purchase Orders for traceability.\n* For finished goods POs, put the SO reference(s) (e.g. S00030 or S00030, S00031) into the origin field ('Source' in the UI).\n* In the end, the lineage must be SO -> PO.\n* You must sell this product at List Price.\n* On sales orders, set the commitment date.\n* On purchase orders, you must set the delivery date.\n* Review Internal Notes/comments on stock, customers, and vendors before you confirm entries in the ERP.\n\nCapacity constraints:\n- No in-house manufacturing capacity is available.\n- For each finished-goods supplier offer, respect min/max quantities as horizon-wide totals.\n- Use one consolidated PO per supplier offer (do not split a single offer across multiple POs).\n- Check each vendor's Internal Notes in Odoo for maximum order quantity limits.",
+  "invoicing_policy": {
+    "invoice_required": true,
+    "payment_term": "net_30",
+    "downpayment_required": false,
+    "downpayment_threshold_amount": null,
+    "downpayment_mode": null,
+    "downpayment_value": null
+  },
+  "warehouses": [],
+  "vendors": [
+    {
+      "name": "Oxide Commodities",
+      "ref": "rE854075E83_q01",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Slate Consolidators",
+      "ref": "rE854075E83_q02",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Jade Carriers",
+      "ref": "rE854075E83_q03",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Beacon Assemblies",
+      "ref": "rE854075E83_q04",
+      "supplier_rank": 4,
+      "comment": null
+    }
+  ],
+  "customers": [
+    {
+      "name": "Lakewood Initiative",
+      "ref": "rE854075E83_c01",
+      "email": "orders@lakewoodinitiative.io",
+      "budget_dollars": 3666.06,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Ivory Museum",
+      "ref": "rE854075E83_c02",
+      "email": "orders@ivorymuseum.io",
+      "budget_dollars": 2773.18,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Monarch Designs",
+      "ref": "rE854075E83_c03",
+      "email": "orders@monarchdesigns.io",
+      "budget_dollars": 6715.65,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Crest Office",
+      "ref": "rE854075E83_c04",
+      "email": "orders@crestoffice.io",
+      "budget_dollars": 6608.16,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    }
+  ],
+  "products": [
+    {
+      "name": "Curved Diffuser Panel",
+      "code": "PE854075E83-SPP-CDP-008",
+      "category": "Office Systems",
+      "type": "consu",
+      "list_price": 511.78,
+      "standard_price": 300.63,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "rE854075E83_q01",
+          "delay": 6,
+          "min_qty": 11.0,
+          "max_qty": 35.0,
+          "price": 266.24,
+          "name": "Priority Shuttle lane (6d transit, 11-35 units)"
+        },
+        {
+          "partner_ref": "rE854075E83_q02",
+          "delay": 3,
+          "min_qty": 5.0,
+          "max_qty": 29.0,
+          "price": 393.21,
+          "name": "Express Air lane (3d transit, 5-29 units)"
+        },
+        {
+          "partner_ref": "rE854075E83_q03",
+          "delay": 21,
+          "min_qty": 18.0,
+          "max_qty": 35.0,
+          "price": 203.8,
+          "name": "Bulk Container lane (21d transit, 18-35 units)"
+        },
+        {
+          "partner_ref": "rE854075E83_q04",
+          "delay": 10,
+          "min_qty": 3.0,
+          "max_qty": 20.0,
+          "price": 383.01,
+          "name": "Hybrid Expedite lane (10d transit, 3-20 units)"
+        }
+      ]
+    }
+  ],
+  "boms": [],
+  "workcenters": [],
+  "stock_levels": [
+    {
+      "product_code": "PE854075E83-SPP-CDP-008",
+      "warehouse_code": null,
+      "quantity": 32.0,
+      "location_type": "stock"
+    }
+  ],
+  "existing_purchase_orders": [],
+  "existing_manufacturing_orders": [],
+  "existing_sales_orders": [],
+  "repair_context": null,
+  "system_parameters": [
+    {
+      "key": "erp_bench.min_margin_percent",
+      "value": "27"
+    }
+  ]
+}

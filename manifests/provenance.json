@@ -1,0 +1,110 @@
+{
+  "benchmark_version": "v1.0.0",
+  "report_date": "2026-12-13",
+  "upstream": {
+    "repository": "https://github.com/agentic-labs/erp-bench",
+    "commit": "ceba3880af555129b5278e056a0c20f2fb5a0ba9",
+    "license": "CC0-1.0",
+    "upstream_ui_tasks": 74,
+    "generated_extension_tasks": 66,
+    "extension_seed": 20261209,
+    "total_tasks": 140,
+    "train_tasks": 60,
+    "eval_tasks": 80,
+    "eval_easy": 50,
+    "eval_medium": 30,
+    "total_public_requests": 817,
+    "total_grader_check_definitions": 7379
+  },
+  "environment": {
+    "anchor_date": "2026-12-11",
+    "odoo_image_tag": "odoo:19.0-20261203",
+    "postgres_image_tag": "postgres:18.7",
+    "pinned_image_digests": {
+      "linux_amd64": {
+        "odoo_sha256_prefix": "d0cf9ac7f6c4fd73",
+        "postgres_sha256_prefix": "32f5fdbf4d27ebe0"
+      },
+      "darwin_arm64": {
+        "odoo_sha256": "bbd1adfd309c51fe0f37bb5393cd7af7daf4b0618abffefea7809659a33d73a0",
+        "postgres_sha256": "64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328"
+      }
+    }
+  },
+  "eval_contract": {
+    "sha256": "e1b5f1e92a0b28423e1dcafad9e6480ce2930cd4c2963731f6bb9874e3e78c02",
+    "tools_count": 9,
+    "max_steps": 25,
+    "temperature": 0.0,
+    "protocol": "closed-book neutral 9-tool OpenAI Function Calling"
+  },
+  "base_model": {
+    "model_id": "Qwen/Qwen3.5-9B",
+    "license": "Apache-2.0",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "lora_target_linear_modules": 248,
+    "lora_trainable_parameters": 86556672,
+    "lora_rank": 32,
+    "lora_alpha": 64,
+    "lora_dropout": 0.05
+  },
+  "rule_bank": {
+    "sha256": "6d10a433e7fa5906b47d15754cb740e4ac9cf22cce5e42ee8c7dd69d708a10e4",
+    "source": "train retrospective confirmation rationales + explicit general inventory/procurement constraints"
+  },
+  "datasets": {
+    "d1_lynx_distilled": {
+      "path": "datasets/d1_lynx_distilled.jsonl",
+      "sha256": "c2d1416b2662c032bdb1d4124dff36707cfc5b4964423e958b2d24a99f0c34a2",
+      "episodes": 60,
+      "supervised_turns": 1162,
+      "non_empty_thoughts": 1102,
+      "supervised_tokens": 233401
+    },
+    "d2_raw_action": {
+      "path": "datasets/d2_raw_action.jsonl",
+      "sha256": "3342926d7b9529e4b97dbc82f375ae0a0bbc5784999fca0c095fa2571105ba94",
+      "episodes": 60,
+      "supervised_turns": 1162,
+      "non_empty_thoughts": 0,
+      "supervised_tokens": 165340
+    },
+    "d3_posthoc_cot": {
+      "path": "datasets/d3_posthoc_cot.jsonl",
+      "sha256": "84a946d64b088bfeb8b83013c0d8664443c9317839145684274be744b69af24e",
+      "episodes": 60,
+      "supervised_turns": 1162,
+      "non_empty_thoughts": 1102,
+      "supervised_tokens": 219713
+    }
+  },
+  "checkpoints_seed42": {
+    "G2_s42": {
+      "dataset": "d2_raw_action",
+      "adapter_sha256": "52f1764372eead6db326375ffbc66f70048d824766a650aaccb3b066413307ac",
+      "optimizer_steps": 35,
+      "training_loss": 0.185073,
+      "gpu": "NVIDIA H100 NVL",
+      "train_minutes": 26.72,
+      "manifest_path": "reports/checkpoints/G2_s42/run_manifest.json"
+    },
+    "G3_s42": {
+      "dataset": "d3_posthoc_cot",
+      "adapter_sha256": "e8c973e2a617cb2116e52291d3ba7f01b9b5f545b30e87badeec1a8b8ab3ea57",
+      "optimizer_steps": 45,
+      "training_loss": 0.287307,
+      "gpu": "NVIDIA H100 NVL",
+      "train_minutes": 37.38,
+      "manifest_path": "reports/checkpoints/G3_s42/run_manifest.json"
+    },
+    "G4_s42": {
+      "dataset": "d1_lynx_distilled",
+      "adapter_sha256": "c1f1d5a0c6b8593faea2f49defe98eca9528b075578130b1b628e8f054b3d491",
+      "optimizer_steps": 55,
+      "training_loss": 0.248804,
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "train_minutes": 67.11,
+      "manifest_path": "reports/checkpoints/G4_s42/run_manifest.json"
+    }
+  }
+}

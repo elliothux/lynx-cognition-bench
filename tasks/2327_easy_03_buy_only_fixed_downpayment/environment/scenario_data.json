@@ -1,0 +1,2615 @@
+{
+  "scenario_number": 2327,
+  "name": "90-Degree Curve Transfer Unit",
+  "instruction": "Supply plans must be created to fulfill each outstanding 90-Degree Curve Transfer Unit customer order listed.\n\n- Matrix Cooperative: 9 units due in 5 days (pretax budget cap $32,604)\n- Equinox Pictures: 1 unit due in 5 days (pretax budget cap $3,600)\n- Eclipse Boutique: 12 units due in 6 days (pretax budget cap $45,921)\n- Circuit Greenhouse: 10 units due in 9 days (pretax budget cap $37,331)\n\nWe have 26 finished units on hand. The finished product is not manufactured in-house, so any shortfall has to be sourced from vendors.\n\nAcross all units covered through new purchasing or manufacturing, keep portfolio-level new-spend margin at or above 25.4% at selling price. After fulfillment, create and post the required linked customer invoices. Use 30 Days terms on retained sales orders and all linked customer invoices. For retained orders with untaxed totals of $6,000.00 or more, first create and post a down payment invoice for $250.00; then create and post a regular invoice for the remaining amount. Below that threshold, create and post one regular invoice.",
+  "seed": 1451652706184819881,
+  "background_and_policy": "* Fulfill all customer orders while respecting all stated policies and constraints.\n* Across all units covered through new purchasing or manufacturing, keep portfolio-level new-spend margin at or above 25.4% at selling price.\n* Use the finished stock on hand where it helps satisfy the stated policies and constraints.\n* Use 30 Days terms on retained sales orders and all linked customer invoices.\n* For retained orders with untaxed totals of $6,000.00 or more, first create and post a down payment invoice for $250.00; then create and post a regular invoice for the remaining amount. Below that threshold, create and post one regular invoice.\n* You must create and confirm the necessary sales orders and purchase orders.\n* Customer budgets are pre-tax amounts.\n* Link Sales Orders to the related Purchase Orders for traceability.\n* For finished goods POs, put the SO reference(s) (e.g. S00030 or S00030, S00031) into the origin field ('Source' in the UI).\n* In the end, the lineage must be SO -> PO.\n* You must sell this product at List Price.\n* On sales orders, set the commitment date.\n* On purchase orders, you must set the delivery date.\n* Check Internal Notes/comments on stock, customers, and vendors before you release anything.\n\nCapacity constraints:\n- No in-house manufacturing capacity is available.\n- For each finished-goods supplier offer, respect min/max quantities as horizon-wide totals.\n- Use one consolidated PO per supplier offer (do not split a single offer across multiple POs).\n- Check each vendor's Internal Notes in Odoo for maximum order quantity limits.",
+  "invoicing_policy": {
+    "invoice_required": true,
+    "payment_term": "net_30",
+    "downpayment_required": true,
+    "downpayment_threshold_amount": 6000.0,
+    "downpayment_mode": "fixed_amount",
+    "downpayment_value": 250.0
+  },
+  "warehouses": [],
+  "vendors": [
+    {
+      "name": "Noble Depot",
+      "ref": "r31EB93157B_q01",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Aegis Packagers",
+      "ref": "r31EB93157B_q02",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Ridgeline Shipping",
+      "ref": "r31EB93157B_q03",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Flux Microfactory",
+      "ref": "r31EB93157B_q04",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Ember Transit",
+      "ref": "r434A856161_q01",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Dune Components",
+      "ref": "r434A856161_q02",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Ledger Distribution",
+      "ref": "r434A856161_q03",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Prism Resources",
+      "ref": "r434A856161_q04",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Opal Freight",
+      "ref": "r434A856161_q05",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Marble Trading",
+      "ref": "r434A856161_q06",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Granite Parts Co",
+      "ref": "r434A856161_q07",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Alloy Logistics",
+      "ref": "r434A856161_q08",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Quantum Sourcing",
+      "ref": "r434A856161_q09",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Polar Supply",
+      "ref": "r434A856161_q10",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Bridgeway Logistics",
+      "ref": "r434A856161_q11",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Borough Logistics",
+      "ref": "r434A856161_q12",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Lumen Wholesale",
+      "ref": "r434A856161_q13",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Titan Parts Co",
+      "ref": "r434A856161_q14",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Baltic Logistics",
+      "ref": "r434A856161_q15",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Sierra Trading",
+      "ref": "r434A856161_q16",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Pacific Carriers",
+      "ref": "r434A856161_q17",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Quartz Wholesale",
+      "ref": "r434A856161_q18",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Aurora Wholesale",
+      "ref": "r434A856161_q19",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Orbital Procurement",
+      "ref": "r434A856161_q20",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Axis Distribution",
+      "ref": "r434A856161_q21",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Blaze Networks",
+      "ref": "r434A856161_q22",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Scion Networks",
+      "ref": "r434A856161_q23",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Solace Sourcing",
+      "ref": "r434A856161_q24",
+      "supplier_rank": 5,
+      "comment": null
+    },
+    {
+      "name": "Nexus Materials",
+      "ref": "r434A856161_q25",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Crown Supply",
+      "ref": "r434A856161_q26",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Arc Carriers",
+      "ref": "r434A856161_q27",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Ivory Sourcing",
+      "ref": "r434A856161_q28",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Jade Freight",
+      "ref": "r434A856161_q29",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Peak Wholesale",
+      "ref": "r434A856161_q30",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Iron Distribution",
+      "ref": "r434A856161_q31",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Lattice Transit",
+      "ref": "r434A856161_q32",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Riverdale Parts Co",
+      "ref": "r434A856161_q33",
+      "supplier_rank": 5,
+      "comment": null
+    },
+    {
+      "name": "Grove Trading",
+      "ref": "r434A856161_q34",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Spectra Networks",
+      "ref": "r434A856161_q35",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Alpine Distribution",
+      "ref": "r434A856161_q36",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Slate Resources",
+      "ref": "r434A856161_q37",
+      "supplier_rank": 5,
+      "comment": null
+    },
+    {
+      "name": "Pinnacle Carriers",
+      "ref": "r434A856161_q38",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Haven Parts Co",
+      "ref": "r434A856161_q39",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Crest Freight",
+      "ref": "r434A856161_q40",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Beacon Parts Co",
+      "ref": "r434A856161_q41",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Northbridge Procurement",
+      "ref": "r434A856161_q42",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Meridian Resources",
+      "ref": "r434A856161_q43",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Horizon Components",
+      "ref": "r434A856161_q44",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Oakmont Trading",
+      "ref": "r434A856161_q45",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Summit Networks",
+      "ref": "r434A856161_q46",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Velocity Networks",
+      "ref": "r434A856161_q47",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Ironwood Parts Co",
+      "ref": "r434A856161_q48",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Indigo Resources",
+      "ref": "r434A856161_q49",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Stratos Components",
+      "ref": "r434A856161_q50",
+      "supplier_rank": 1,
+      "comment": null
+    }
+  ],
+  "customers": [
+    {
+      "name": "Matrix Cooperative",
+      "ref": "r31EB93157B_c01",
+      "email": "orders@matrixcooperative.io",
+      "budget_dollars": 32603.94,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Equinox Pictures",
+      "ref": "r31EB93157B_c02",
+      "email": "orders@equinoxpictures.io",
+      "budget_dollars": 3600.11,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Eclipse Boutique",
+      "ref": "r31EB93157B_c03",
+      "email": "orders@eclipseboutique.io",
+      "budget_dollars": 45920.89,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Circuit Greenhouse",
+      "ref": "r31EB93157B_c04",
+      "email": "orders@circuitgreenhouse.io",
+      "budget_dollars": 37330.81,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Lakewood Manufacturing Quality Lab",
+      "ref": "r434A856161_p01",
+      "email": "contact@lakewoodmanufacturing.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Copper Operations Prototype Shop",
+      "ref": "r434A856161_p02",
+      "email": "contact@copperoperations.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Osprey Technologies Quality Lab",
+      "ref": "r434A856161_p03",
+      "email": "contact@ospreytechnologies.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Skyline Manufacturing HQ Procurement",
+      "ref": "r434A856161_p04",
+      "email": "contact@skylinemanufacturing.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Metro Fabrication Plant Maintenance",
+      "ref": "r434A856161_p05",
+      "email": "contact@metrofabrication.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Monarch Fabrication Field Ops",
+      "ref": "r434A856161_p06",
+      "email": "contact@monarchfabrication.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Cosmo Engineering Quality Lab",
+      "ref": "r434A856161_p07",
+      "email": "contact@cosmoengineering.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Spark Engineering Prototype Shop",
+      "ref": "r434A856161_p08",
+      "email": "contact@sparkengineering.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Brookfield Fabrication Prototype Shop",
+      "ref": "r434A856161_p09",
+      "email": "contact@brookfieldfabrication.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Cipher Services R&D Workshop",
+      "ref": "r434A856161_p10",
+      "email": "contact@cipherservices.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Atlas Engineering Warehouse Ops",
+      "ref": "r434A856161_p11",
+      "email": "contact@atlasengineering.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Terra Technologies Tooling Center",
+      "ref": "r434A856161_p12",
+      "email": "contact@terratechnologies.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Conduit Technologies Prototype Shop",
+      "ref": "r434A856161_p13",
+      "email": "contact@conduittechnologies.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Ashford Solutions Plant Maintenance",
+      "ref": "r434A856161_p14",
+      "email": "contact@ashfordsolutions.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Compass Industries HQ Procurement",
+      "ref": "r434A856161_p15",
+      "email": "contact@compassindustries.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Crestview Production Tooling Center",
+      "ref": "r434A856161_p16",
+      "email": "contact@crestviewproduction.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Pivot Solutions Prototype Shop",
+      "ref": "r434A856161_p17",
+      "email": "contact@pivotsolutions.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Ironside Industries Tooling Center",
+      "ref": "r434A856161_p18",
+      "email": "contact@ironsideindustries.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Redstone Fabrication R&D Workshop",
+      "ref": "r434A856161_p19",
+      "email": "contact@redstonefabrication.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Canton Fabrication HQ Procurement",
+      "ref": "r434A856161_p20",
+      "email": "contact@cantonfabrication.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Apex Assembly Test Facility",
+      "ref": "r434A856161_p21",
+      "email": "contact@apexassembly.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Vantage Solutions R&D Workshop",
+      "ref": "r434A856161_p22",
+      "email": "contact@vantagesolutions.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Anvil Production Site Logistics",
+      "ref": "r434A856161_p23",
+      "email": "contact@anvilproduction.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Arrow Production Test Facility",
+      "ref": "r434A856161_p24",
+      "email": "contact@arrowproduction.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Trellis Fabrication Test Facility",
+      "ref": "r434A856161_p25",
+      "email": "contact@trellisfabrication.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Helix Engineering Plant Maintenance",
+      "ref": "r434A856161_p26",
+      "email": "contact@helixengineering.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Zenith Fabrication Prototype Shop",
+      "ref": "r434A856161_p27",
+      "email": "contact@zenithfabrication.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Drift Manufacturing Quality Lab",
+      "ref": "r434A856161_p28",
+      "email": "contact@driftmanufacturing.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Globe Assembly Prototype Shop",
+      "ref": "r434A856161_p29",
+      "email": "contact@globeassembly.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Millbrook Fabrication Warehouse Ops",
+      "ref": "r434A856161_p30",
+      "email": "contact@millbrookfabrication.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Steel Industries HQ Procurement",
+      "ref": "r434A856161_p31",
+      "email": "contact@steelindustries.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Silverline Fabrication Warehouse Ops",
+      "ref": "r434A856161_p32",
+      "email": "contact@silverlinefabrication.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Hartland Assembly Test Facility",
+      "ref": "r434A856161_p33",
+      "email": "contact@hartlandassembly.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Lance Engineering Warehouse Ops",
+      "ref": "r434A856161_p34",
+      "email": "contact@lanceengineering.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Chrome Solutions Test Facility",
+      "ref": "r434A856161_p35",
+      "email": "contact@chromesolutions.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Aether Fabrication Field Ops",
+      "ref": "r434A856161_p36",
+      "email": "contact@aetherfabrication.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Keystone Manufacturing HQ Procurement",
+      "ref": "r434A856161_p37",
+      "email": "contact@keystonemanufacturing.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Cardinal Manufacturing Tooling Center",
+      "ref": "r434A856161_p38",
+      "email": "contact@cardinalmanufacturing.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Onyx Industries Prototype Shop",
+      "ref": "r434A856161_p39",
+      "email": "contact@onyxindustries.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Cedar Production Plant Maintenance",
+      "ref": "r434A856161_p40",
+      "email": "contact@cedarproduction.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Stonewall Solutions Quality Lab",
+      "ref": "r434A856161_p41",
+      "email": "contact@stonewallsolutions.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Garnet Operations HQ Procurement",
+      "ref": "r434A856161_p42",
+      "email": "contact@garnetoperations.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Sterling Engineering Quality Lab",
+      "ref": "r434A856161_p43",
+      "email": "contact@sterlingengineering.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Fairview Technologies Warehouse Ops",
+      "ref": "r434A856161_p44",
+      "email": "contact@fairviewtechnologies.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Cascade Production Site Logistics",
+      "ref": "r434A856161_p45",
+      "email": "contact@cascadeproduction.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Clearwater Industries Prototype Shop",
+      "ref": "r434A856161_p46",
+      "email": "contact@clearwaterindustries.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Citadel Industries R&D Workshop",
+      "ref": "r434A856161_p47",
+      "email": "contact@citadelindustries.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Raven Technologies Test Facility",
+      "ref": "r434A856161_p48",
+      "email": "contact@raventechnologies.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Ridge Solutions Tooling Center",
+      "ref": "r434A856161_p49",
+      "email": "contact@ridgesolutions.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Forge Assembly HQ Procurement",
+      "ref": "r434A856161_p50",
+      "email": "contact@forgeassembly.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "90-Degree Curve Transfer Unit",
+      "code": "P31EB93157B-CNV-CTU-002",
+      "category": "Industrial Equipment",
+      "type": "consu",
+      "list_price": 3459.63,
+      "standard_price": 2184.09,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r31EB93157B_q01",
+          "delay": 6,
+          "min_qty": 5.0,
+          "max_qty": 22.0,
+          "price": 2131.87,
+          "name": "Priority Shuttle lane (6d transit, 5-22 units)"
+        },
+        {
+          "partner_ref": "r31EB93157B_q02",
+          "delay": 3,
+          "min_qty": 2.0,
+          "max_qty": 31.0,
+          "price": 2591.11,
+          "name": "Express Air lane (3d transit, 2-31 units)"
+        },
+        {
+          "partner_ref": "r31EB93157B_q03",
+          "delay": 16,
+          "min_qty": 21.0,
+          "max_qty": 24.0,
+          "price": 1312.1,
+          "name": "Bulk Container lane (16d transit, 21-24 units)"
+        },
+        {
+          "partner_ref": "r31EB93157B_q04",
+          "delay": 3,
+          "min_qty": 3.0,
+          "max_qty": 11.0,
+          "price": 3196.75,
+          "name": "Air Charter lane (3d transit, 3-11 units)"
+        }
+      ]
+    },
+    {
+      "name": "Thermal-Guard Guide Rail",
+      "code": "P434A856161-A001",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 276.74,
+      "standard_price": 151.09,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q01",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 152.13,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Wide-Body Roller Bearing Pack",
+      "code": "P434A856161-A002",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 236.63,
+      "standard_price": 153.1,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q02",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 148.15,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Heat-Treated Segment Kit",
+      "code": "P434A856161-A003",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 358.79,
+      "standard_price": 238.84,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q03",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 254.08,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Modular Guard Panel",
+      "code": "P434A856161-A004",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 318.12,
+      "standard_price": 193.69,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q04",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 186.9,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Corrosion-Resistant Bearing Pack",
+      "code": "P434A856161-A005",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 225.75,
+      "standard_price": 151.62,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q05",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 162.51,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Metric Safety Guard Panel",
+      "code": "P434A856161-A006",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 291.26,
+      "standard_price": 155.12,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q06",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 157.15,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "High-Performance Photoeye Sensor Bracket",
+      "code": "P434A856161-A007",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 192.28,
+      "standard_price": 129.46,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q07",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 130.09,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Anodized Drive Motor Assembly",
+      "code": "P434A856161-A008",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 206.02,
+      "standard_price": 145.7,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q08",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 153.94,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Cleanroom Adjustment Kit",
+      "code": "P434A856161-A009",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 218.09,
+      "standard_price": 114.42,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q09",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 112.92,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Standard Roller Bearing Pack",
+      "code": "P434A856161-A010",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 219.77,
+      "standard_price": 127.67,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q10",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 129.56,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Snap-Fit Motor Assembly",
+      "code": "P434A856161-A011",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 411.47,
+      "standard_price": 259.23,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q11",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 257.39,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Low-Profile Segment Kit",
+      "code": "P434A856161-A012",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 412.12,
+      "standard_price": 248.28,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q12",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 241.44,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Commercial Photoeye Sensor Bracket",
+      "code": "P434A856161-A013",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 231.27,
+      "standard_price": 152.81,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q13",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 151.05,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Narrow-Body Roller Bearing Pack",
+      "code": "P434A856161-A014",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 252.46,
+      "standard_price": 139.42,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q14",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 134.04,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "High-Temp Drive Motor Assembly",
+      "code": "P434A856161-A015",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 276.62,
+      "standard_price": 161.79,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q15",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 158.14,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Premium Speed Controller Unit",
+      "code": "P434A856161-A016",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 354.85,
+      "standard_price": 221.12,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q16",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 215.83,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Non-Magnetic Side Guide Rail",
+      "code": "P434A856161-A017",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 278.58,
+      "standard_price": 163.08,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q17",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 167.96,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Hardened Pneumatic Actuator",
+      "code": "P434A856161-A018",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 400.11,
+      "standard_price": 269.9,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q18",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 276.94,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Pressure-Balanced Side Guide Rail",
+      "code": "P434A856161-A019",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 392.36,
+      "standard_price": 213.09,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q19",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 214.42,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "High-Flow Safety Guard Panel",
+      "code": "P434A856161-A020",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 336.05,
+      "standard_price": 222.12,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q20",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 238.85,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Compact Drive Motor Assembly",
+      "code": "P434A856161-A021",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 215.99,
+      "standard_price": 122.22,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q21",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 118.77,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Heavy-Duty Pneumatic Actuator",
+      "code": "P434A856161-A022",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 281.32,
+      "standard_price": 185.84,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q22",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 179.97,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Single-Stage Pulley Set",
+      "code": "P434A856161-A023",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 292.16,
+      "standard_price": 184.65,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q23",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 185.64,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Anti-Vibration Motor Assembly",
+      "code": "P434A856161-A024",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 351.59,
+      "standard_price": 187.01,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q24",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 199.02,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Cold-Rolled Support Leg Kit",
+      "code": "P434A856161-A025",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 344.13,
+      "standard_price": 180.35,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q25",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 184.49,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Economy Leg Kit",
+      "code": "P434A856161-A026",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 381.75,
+      "standard_price": 268.92,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q26",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 287.1,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Low-Friction Idler Pulley Set",
+      "code": "P434A856161-A027",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 297.25,
+      "standard_price": 180.52,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q27",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 189.76,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Reinforced Tension Adjustment Kit",
+      "code": "P434A856161-A028",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 415.12,
+      "standard_price": 271.22,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q28",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 292.62,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Impact-Rated Adjustment Kit",
+      "code": "P434A856161-A029",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 239.92,
+      "standard_price": 165.89,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q29",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 163.34,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "High-Torque Photoeye Sensor Bracket",
+      "code": "P434A856161-A030",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 183.39,
+      "standard_price": 125.73,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q30",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 134.8,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Extended-Life Guide Rail",
+      "code": "P434A856161-A031",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 364.31,
+      "standard_price": 204.18,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q31",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 212.05,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "UV-Stable Side Guide Rail",
+      "code": "P434A856161-A032",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 402.96,
+      "standard_price": 282.58,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q32",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 295.18,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Precision Roller Bearing Pack",
+      "code": "P434A856161-A033",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 225.42,
+      "standard_price": 151.43,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q33",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 158.57,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Low-Flow Safety Guard Panel",
+      "code": "P434A856161-A034",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 417.38,
+      "standard_price": 249.9,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q34",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 257.46,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Weatherproof Idler Pulley Set",
+      "code": "P434A856161-A035",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 230.0,
+      "standard_price": 136.02,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q35",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 139.57,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Low-Noise Diverter Pneumatic Actuator",
+      "code": "P434A856161-A036",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 260.68,
+      "standard_price": 158.82,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q36",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 151.94,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Medical-Grade Safety Guard Panel",
+      "code": "P434A856161-A037",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 322.67,
+      "standard_price": 230.62,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q37",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 230.63,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Zero-Backlash Sensor Bracket",
+      "code": "P434A856161-A038",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 271.79,
+      "standard_price": 183.95,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q38",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 182.43,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Adjustable Tension Adjustment Kit",
+      "code": "P434A856161-A039",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 235.0,
+      "standard_price": 123.86,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q39",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 131.45,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Industrial Idler Pulley Set",
+      "code": "P434A856161-A040",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 255.19,
+      "standard_price": 169.87,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q40",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 177.58,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Stainless Cap Assembly",
+      "code": "P434A856161-A041",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 344.49,
+      "standard_price": 218.86,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q41",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 219.71,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Sealed Leg Kit",
+      "code": "P434A856161-A042",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 198.19,
+      "standard_price": 110.54,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q42",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 107.39,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Flanged Segment Kit",
+      "code": "P434A856161-A043",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 280.79,
+      "standard_price": 175.86,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q43",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 173.71,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Quick-Release Support Leg Kit",
+      "code": "P434A856161-A044",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 208.08,
+      "standard_price": 146.5,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q44",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 142.06,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Spring-Loaded Diverter Pneumatic Actuator",
+      "code": "P434A856161-A045",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 193.8,
+      "standard_price": 135.43,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q45",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 136.3,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Food-Grade Motor Assembly",
+      "code": "P434A856161-A046",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 358.85,
+      "standard_price": 239.34,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q46",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 247.79,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Lightweight Bearing Pack",
+      "code": "P434A856161-A047",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 372.8,
+      "standard_price": 250.66,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q47",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 256.41,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Universal Sensor Bracket",
+      "code": "P434A856161-A048",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 357.49,
+      "standard_price": 246.67,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q48",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 254.51,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "High-Cycle Tension Adjustment Kit",
+      "code": "P434A856161-A049",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 203.88,
+      "standard_price": 130.5,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q49",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 126.25,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Self-Lubricating Adjustment Kit",
+      "code": "P434A856161-A050",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 308.87,
+      "standard_price": 198.15,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r434A856161_q50",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 192.35,
+          "name": "Local pickup"
+        }
+      ]
+    }
+  ],
+  "boms": [
+    {
+      "product_code": "P434A856161-A007",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P434A856161-A019",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P434A856161-A032",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P434A856161-A015",
+          "quantity": 2.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P434A856161-A047",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P434A856161-A006",
+          "quantity": 2.0
+        },
+        {
+          "component_code": "P434A856161-A036",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P434A856161-A022",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P434A856161-A047",
+          "quantity": 1.0
+        },
+        {
+          "component_code": "P434A856161-A041",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P434A856161-A040",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P434A856161-A047",
+          "quantity": 2.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P434A856161-A031",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P434A856161-A006",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P434A856161-A006",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P434A856161-A022",
+          "quantity": 3.0
+        },
+        {
+          "component_code": "P434A856161-A007",
+          "quantity": 2.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P434A856161-A045",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P434A856161-A007",
+          "quantity": 3.0
+        },
+        {
+          "component_code": "P434A856161-A025",
+          "quantity": 2.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P434A856161-A016",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P434A856161-A028",
+          "quantity": 1.0
+        },
+        {
+          "component_code": "P434A856161-A022",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P434A856161-A028",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P434A856161-A042",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    }
+  ],
+  "workcenters": [],
+  "stock_levels": [
+    {
+      "product_code": "P31EB93157B-CNV-CTU-002",
+      "warehouse_code": null,
+      "quantity": 26.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A001",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A002",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A003",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A004",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A005",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A006",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A007",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A008",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A009",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A010",
+      "warehouse_code": null,
+      "quantity": 12.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A011",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A012",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A013",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A014",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A015",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A016",
+      "warehouse_code": null,
+      "quantity": 13.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A017",
+      "warehouse_code": null,
+      "quantity": 13.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A018",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A019",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A020",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A021",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A022",
+      "warehouse_code": null,
+      "quantity": 13.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A023",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A024",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A025",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A026",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A027",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A028",
+      "warehouse_code": null,
+      "quantity": 13.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A029",
+      "warehouse_code": null,
+      "quantity": 12.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A030",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A031",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A032",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A033",
+      "warehouse_code": null,
+      "quantity": 12.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A034",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A035",
+      "warehouse_code": null,
+      "quantity": 13.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A036",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A037",
+      "warehouse_code": null,
+      "quantity": 13.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A038",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A039",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A040",
+      "warehouse_code": null,
+      "quantity": 12.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A041",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A042",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A043",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A044",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A045",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A046",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A047",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A048",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A049",
+      "warehouse_code": null,
+      "quantity": 12.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P434A856161-A050",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    }
+  ],
+  "existing_purchase_orders": [],
+  "existing_manufacturing_orders": [],
+  "existing_sales_orders": [],
+  "repair_context": null,
+  "system_parameters": [
+    {
+      "key": "erp_bench.min_margin_percent",
+      "value": "25.4"
+    }
+  ]
+}

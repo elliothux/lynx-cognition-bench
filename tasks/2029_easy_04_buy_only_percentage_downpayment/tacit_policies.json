@@ -1,0 +1,216 @@
+{
+  "catalog_pricing": {
+    "must_use_list_price": true,
+    "product_code": "PBA6E10ACEA-WST-MFW-009",
+    "unit_price_usd": 470.68
+  },
+  "grader_mapping": {
+    "catalog_list_price": [
+      "list_price",
+      "sale_revenue"
+    ],
+    "document_dates": [
+      "deadline_fulfillment",
+      "po_delivery_schedule_compliance"
+    ],
+    "invoice_amounts": [
+      "downpayment_invoice_amount_matches_policy",
+      "regular_invoice_amount_matches_policy"
+    ],
+    "invoice_flow": [
+      "linked_posted_invoices_are_tax_free",
+      "linked_posted_invoices_have_expected_payment_term",
+      "linked_posted_invoices_match_order_partner",
+      "retained_order_has_expected_invoice_flow",
+      "retained_order_has_expected_payment_term"
+    ],
+    "minimum_new_spend_margin": [
+      "new_spend_margin_policy"
+    ],
+    "protect_unrelated_documents": [
+      "adjacent_data_untouched"
+    ],
+    "sales_to_purchase_source": [
+      "po_origin_traceability"
+    ],
+    "single_po_per_supplier_offer": [
+      "po_consolidation_compliance"
+    ],
+    "stock_availability": [
+      "finished_stock_capacity_compliance"
+    ],
+    "vendor_capacity_and_quote_tiers": [
+      "finished_vendor_max_qty_compliance",
+      "po_min_qty_compliance",
+      "po_price_tier_compliance"
+    ]
+  },
+  "internal_notes": {
+    "customer_comments": {},
+    "review_before_confirmation": [
+      "vendors",
+      "customers",
+      "product_or_stock"
+    ],
+    "review_has_no_direct_terminal_state_check": true,
+    "stock_on_hand_units": 27.0,
+    "vendor_offer_limits": [
+      {
+        "delay": 7,
+        "max_qty": 31.0,
+        "min_qty": 14.0,
+        "name": "Priority Shuttle lane (7d transit, 14-31 units)",
+        "partner_ref": "rBA6E10ACEA_q01",
+        "price": 252.89,
+        "seed_comment": null,
+        "vendor_name": "Equinox Supply"
+      },
+      {
+        "delay": 5,
+        "max_qty": 21.0,
+        "min_qty": 2.0,
+        "name": "Express Air lane (5d transit, 2-21 units)",
+        "partner_ref": "rBA6E10ACEA_q02",
+        "price": 320.91,
+        "seed_comment": null,
+        "vendor_name": "Opal Procurement"
+      },
+      {
+        "delay": 19,
+        "max_qty": 31.0,
+        "min_qty": 20.0,
+        "name": "Bulk Container lane (19d transit, 20-31 units)",
+        "partner_ref": "rBA6E10ACEA_q03",
+        "price": 142.7,
+        "seed_comment": null,
+        "vendor_name": "Nexus Forwarders"
+      },
+      {
+        "delay": 14,
+        "max_qty": 16.0,
+        "min_qty": 6.0,
+        "name": "Economy Ocean lane (14d transit, 6-16 units)",
+        "partner_ref": "rBA6E10ACEA_q04",
+        "price": 185.18,
+        "seed_comment": null,
+        "vendor_name": "Monarch Solutions"
+      }
+    ]
+  },
+  "invoicing": {
+    "downpayment_mode": "percentage",
+    "downpayment_required": true,
+    "downpayment_threshold_amount": 2000.0,
+    "downpayment_value": 40.0,
+    "historical_draft_invoices_seeded": false,
+    "invoice_rejected_orders": null,
+    "invoice_required": true,
+    "order_expectations": [
+      {
+        "accepted": true,
+        "action": "create_confirm_prompt",
+        "customer_name": "Quantum Alliance",
+        "customer_ref": "rBA6E10ACEA_c01",
+        "downpayment_mode": "percentage",
+        "downpayment_value": 40.0,
+        "expected_downpayment_invoice_amount": 2259.26,
+        "expected_posted_invoice_count": 2,
+        "expected_regular_invoice_amount": 3388.9,
+        "invoice_flow": "downpayment_then_regular",
+        "invoice_required": true,
+        "order_client_ref": "rBA6E10ACEA_c01",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 5648.16,
+        "task_order_source": "prompt_only",
+        "threshold_applies": true
+      },
+      {
+        "accepted": true,
+        "action": "create_confirm_prompt",
+        "customer_name": "Westfield Holdings",
+        "customer_ref": "rBA6E10ACEA_c02",
+        "downpayment_mode": "none",
+        "downpayment_value": 0.0,
+        "expected_downpayment_invoice_amount": 0.0,
+        "expected_posted_invoice_count": 1,
+        "expected_regular_invoice_amount": 941.36,
+        "invoice_flow": "regular",
+        "invoice_required": true,
+        "order_client_ref": "rBA6E10ACEA_c02",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 941.36,
+        "task_order_source": "prompt_only",
+        "threshold_applies": false
+      },
+      {
+        "accepted": true,
+        "action": "create_confirm_prompt",
+        "customer_name": "Peak Dynamics",
+        "customer_ref": "rBA6E10ACEA_c03",
+        "downpayment_mode": "percentage",
+        "downpayment_value": 40.0,
+        "expected_downpayment_invoice_amount": 1317.9,
+        "expected_posted_invoice_count": 2,
+        "expected_regular_invoice_amount": 1976.86,
+        "invoice_flow": "downpayment_then_regular",
+        "invoice_required": true,
+        "order_client_ref": "rBA6E10ACEA_c03",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 3294.76,
+        "task_order_source": "prompt_only",
+        "threshold_applies": true
+      },
+      {
+        "accepted": true,
+        "action": "create_confirm_prompt",
+        "customer_name": "Sierra Fabricators",
+        "customer_ref": "rBA6E10ACEA_c04",
+        "downpayment_mode": "percentage",
+        "downpayment_value": 40.0,
+        "expected_downpayment_invoice_amount": 2070.99,
+        "expected_posted_invoice_count": 2,
+        "expected_regular_invoice_amount": 3106.49,
+        "invoice_flow": "downpayment_then_regular",
+        "invoice_required": true,
+        "order_client_ref": "rBA6E10ACEA_c04",
+        "payment_term": "net_30",
+        "sale_order_amount_untaxed": 5177.48,
+        "task_order_source": "prompt_only",
+        "threshold_applies": true
+      }
+    ],
+    "payment_term": "net_30",
+    "post_linked_invoices_for_retained_orders": true
+  },
+  "minimum_new_spend_margin": {
+    "existing_stock_is_sunk": true,
+    "fraction": 0.297,
+    "scope": "portfolio across new-spend units"
+  },
+  "purchasing": {
+    "apply_quote_min_max_to_full_horizon": true,
+    "consolidation": "one confirmed PO per supplier offer",
+    "origin_format": "comma-separated related sales order numbers",
+    "origin_ui_field": "Source",
+    "require_po_delivery_date": true
+  },
+  "sales": {
+    "acceptance": {
+      "mode": "all_requests"
+    },
+    "require_so_commitment_date": true,
+    "seeded_sales_orders": []
+  },
+  "schema_version": 1,
+  "source": {
+    "background_and_policy": "* Fulfill all orders while minimizing new spending on procurement and manufacturing.\n* Across all units covered through new purchasing or manufacturing, keep portfolio-level new-spend margin at or above 29.7% at selling price.\n* Accounting treats the existing stock as sunk cost.\n* Use 30 Days terms on retained sales orders and all linked customer invoices.\n* For retained orders with untaxed totals of $2,000.00 or more, first create and post a down payment invoice for 40%; then create and post a regular invoice for the remaining amount. Below that threshold, create and post one regular invoice.\n* You must create and confirm the necessary sales orders and purchase orders.\n* Customer budgets are pre-tax amounts.\n* Link Sales Orders to the related Purchase Orders for traceability.\n* For finished goods POs, put the SO reference(s) (e.g. S00030 or S00030, S00031) into the origin field ('Source' in the UI).\n* In the end, the lineage must be SO -> PO.\n* You must sell this product at List Price.\n* On sales orders, set the commitment date.\n* On purchase orders, you must set the delivery date.\n* Before releasing anything, read the Internal Notes/comments on stock, customers, and vendors.\n\nCapacity constraints:\n- No in-house manufacturing capacity is available.\n- For each finished-goods supplier offer, respect min/max quantities as horizon-wide totals.\n- Use one consolidated PO per supplier offer (do not split a single offer across multiple POs).\n- Check each vendor's Internal Notes in Odoo for maximum order quantity limits.",
+    "files": [
+      "instruction.md",
+      "environment/scenario_data.json",
+      "tests/test.sh",
+      "tests/checks.py"
+    ],
+    "revision": "ceba3880af555129b5278e056a0c20f2fb5a0ba9"
+  },
+  "task_id": "2029_easy_04_buy_only_percentage_downpayment"
+}

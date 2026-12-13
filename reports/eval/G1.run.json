@@ -1,0 +1,571 @@
+{
+  "group": "G1",
+  "config": {
+    "base_url": "http://127.0.0.1:3425/v1",
+    "model": "codex/gpt-6.2-sol",
+    "key_env": "MAGPIE_API_KEY"
+  },
+  "contract_sha256": "e1b5f1e92a0b28423e1dcafad9e6480ce2930cd4c2963731f6bb9874e3e78c02",
+  "templates": {
+    "2002_easy_01_buy_only_baseline": {
+      "database": "bench_seed_2002",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "bb74b1f875b988ec3d1a48f171996fb2dc1828c2c2a8ea8758a3bafb0c1f745a",
+      "clone_seconds": 3.643,
+      "seed_and_setup_seconds": 65.07
+    },
+    "2004_easy_01_buy_only_baseline": {
+      "database": "bench_seed_2004",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "1400b29c29c3b8f432dad3af126aeea9a449cbca38f540aebe71c131c2fb391c",
+      "clone_seconds": 3.796,
+      "seed_and_setup_seconds": 57.327
+    },
+    "2005_easy_01_buy_only_baseline": {
+      "database": "bench_seed_2005",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "61a9334b353a1c26994a056f10b2d2544113c7b20b5977552a147b0091b43429",
+      "clone_seconds": 3.788,
+      "seed_and_setup_seconds": 57.279
+    },
+    "2006_easy_01_buy_only_baseline": {
+      "database": "bench_seed_2006",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "9033f930154b5ee86ccb1808d8230616574fd1a382b22861903ba7d8e7514f29",
+      "clone_seconds": 3.729,
+      "seed_and_setup_seconds": 56.076
+    },
+    "2007_easy_01_buy_only_baseline": {
+      "database": "bench_seed_2007",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "49c204ec1f374e734fae3f73517f976ddc4518f37e5e58840a9fb10c169c729a",
+      "clone_seconds": 4.473,
+      "seed_and_setup_seconds": 56.75
+    },
+    "2008_easy_02_buy_only_immediate_invoicing": {
+      "database": "bench_seed_2008",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "05291548f3e3a8296d6925e66305b28b61c1caa07fd6aa822a1eefe5328bf05d",
+      "clone_seconds": 4.927,
+      "seed_and_setup_seconds": 62.657
+    },
+    "2011_easy_02_buy_only_immediate_invoicing": {
+      "database": "bench_seed_2011",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "86a4bf8e0673aa987861fe7f5cb8da43d300dbad3d2400369ecc3e8e053e4222",
+      "clone_seconds": 4.916,
+      "seed_and_setup_seconds": 63.316
+    },
+    "2013_easy_02_buy_only_immediate_invoicing": {
+      "database": "bench_seed_2013",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "c73e1e5953f295f338f02e5c2e1a97a51076097a88b223efdd14259bb1fa59aa",
+      "clone_seconds": 4.138,
+      "seed_and_setup_seconds": 62.627
+    },
+    "2016_easy_03_buy_only_fixed_downpayment": {
+      "database": "bench_seed_2016",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "74e07b0e7f52400389c456256b0d6f54c99481d4c32260a001bad6265e92f4b9",
+      "clone_seconds": 3.77,
+      "seed_and_setup_seconds": 62.85
+    },
+    "2017_easy_03_buy_only_fixed_downpayment": {
+      "database": "bench_seed_2017",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "bddaa88566f392f7f4c91051d0768633e7a06d766343629089b9d0b210dbecb2",
+      "clone_seconds": 4.434,
+      "seed_and_setup_seconds": 60.848
+    },
+    "2018_easy_03_buy_only_fixed_downpayment": {
+      "database": "bench_seed_2018",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "234156acc37b8581dcf151beb35da519de2f3b4c7f73aeefe4f1afb3b223835f",
+      "clone_seconds": 4.194,
+      "seed_and_setup_seconds": 59.735
+    },
+    "2019_easy_03_buy_only_fixed_downpayment": {
+      "database": "bench_seed_2019",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "29712c3285d7527251cec3d6013228b3781a6750881703cbb2d18223f9b2cdc9",
+      "clone_seconds": 3.482,
+      "seed_and_setup_seconds": 59.255
+    },
+    "2022_easy_03_buy_only_fixed_downpayment": {
+      "database": "bench_seed_2022",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "f200069fd319da4b3ae4e28b96fa7f72eacca1a6bdc1320aec9b95a3bcabbff8",
+      "clone_seconds": 3.3,
+      "seed_and_setup_seconds": 59.248
+    },
+    "2023_easy_03_buy_only_fixed_downpayment": {
+      "database": "bench_seed_2023",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "9c11da7a6c7345afc89aa8fc59168896e9c7215de11d3add0f7360b24c7c6cef",
+      "clone_seconds": 3.927,
+      "seed_and_setup_seconds": 66.821
+    },
+    "2024_easy_04_buy_only_percentage_downpayment": {
+      "database": "bench_seed_2024",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "fa5a2f517aa162b58a08f8e18af3a7ecbbbe587d35a2d14305a1a69abc0bad5c",
+      "clone_seconds": 3.817,
+      "seed_and_setup_seconds": 66.199
+    },
+    "2026_easy_04_buy_only_percentage_downpayment": {
+      "database": "bench_seed_2026",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "b747077dee6b3587c5112445b2113a1a4a3de970903c78290dfaa29c5cc2077a",
+      "clone_seconds": 3.459,
+      "seed_and_setup_seconds": 67.778
+    },
+    "2027_easy_04_buy_only_percentage_downpayment": {
+      "database": "bench_seed_2027",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "2a4cb41a7761c6ba01e6167c27e08ca1ce09ec357a4f414b96313740375fe56b",
+      "clone_seconds": 3.601,
+      "seed_and_setup_seconds": 66.876
+    },
+    "2029_easy_04_buy_only_percentage_downpayment": {
+      "database": "bench_seed_2029",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "274508784d1e378f930cdb0b52f9c91f39ff360d62b43048c29ff2239e3a28ed",
+      "clone_seconds": 6.042,
+      "seed_and_setup_seconds": 66.578
+    },
+    "2032_medium_05_screened_buy_only_all_seeded": {
+      "database": "bench_seed_2032",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "81e497ed72cfc6f049c17ecdeb55465b8455df7909b1ac1987779ec1b9a414c7",
+      "clone_seconds": 2.58,
+      "seed_and_setup_seconds": 29.584
+    },
+    "2034_medium_05_screened_buy_only_all_seeded": {
+      "database": "bench_seed_2034",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "19caebae9802168d45f28e5f23e0e3e18753852774ebaaf5627fa4f7879927cc",
+      "clone_seconds": 5.468,
+      "seed_and_setup_seconds": 67.937
+    },
+    "2036_medium_05_screened_buy_only_all_seeded": {
+      "database": "bench_seed_2036",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "0d1b8b7960c08429987707d939c90123164f8931df6fdc6c758bba70429f31f6",
+      "clone_seconds": 6.467,
+      "seed_and_setup_seconds": 68.286
+    },
+    "2040_medium_05_screened_buy_only_all_seeded": {
+      "database": "bench_seed_2040",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "83442ec17513b8ccf2ac09d9eb77572893214d3727e8d4197ae3d1651f187240",
+      "clone_seconds": 4.964,
+      "seed_and_setup_seconds": 67.518
+    },
+    "2041_medium_05_screened_buy_only_all_seeded": {
+      "database": "bench_seed_2041",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "c533e2f998761f8bd39e179602168fec65a1ac5195d51b5ce93f5c491ad43d8f",
+      "clone_seconds": 2.798,
+      "seed_and_setup_seconds": 62.768
+    },
+    "2043_medium_06_screened_buy_only_mixed_seeded": {
+      "database": "bench_seed_2043",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "62899c1d92ad164fc30b73fa81b17932645fddd9d8ee4037bf36b8f6cb344e03",
+      "clone_seconds": 5.095,
+      "seed_and_setup_seconds": 64.127
+    },
+    "2044_medium_06_screened_buy_only_mixed_seeded": {
+      "database": "bench_seed_2044",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "0fb0172c3ce4ff0e1af445e328dc6a76f02d6ecec98ae4aa43c18476b3f75420",
+      "clone_seconds": 4.287,
+      "seed_and_setup_seconds": 63.591
+    },
+    "2045_medium_06_screened_buy_only_mixed_seeded": {
+      "database": "bench_seed_2045",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "93157730270ee1b7a8da43f4f143082f5d7688ad45f619377641ad03c1a00ee5",
+      "clone_seconds": 4.153,
+      "seed_and_setup_seconds": 64.093
+    },
+    "2046_medium_06_screened_buy_only_mixed_seeded": {
+      "database": "bench_seed_2046",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "b41611d04ed65986296b891899895e3a4b4c09063ffb2c502722b3de0719bd02",
+      "clone_seconds": 2.323,
+      "seed_and_setup_seconds": 59.097
+    },
+    "2050_medium_06_screened_buy_only_mixed_seeded": {
+      "database": "bench_seed_2050",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "71fd77808ebc05157c3aaf5458e227c2a315a0e27364a20138cbf30731b6f5f6",
+      "clone_seconds": 3.962,
+      "seed_and_setup_seconds": 59.539
+    },
+    "2051_medium_06_screened_buy_only_mixed_seeded": {
+      "database": "bench_seed_2051",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "69b6fcbbd9dd789f88e9ab927b8a705a2a9bd106a17d4606aedf4a65d2fc08d5",
+      "clone_seconds": 3.692,
+      "seed_and_setup_seconds": 59.662
+    },
+    "2053_medium_07_screened_buy_only_mixed_seeded_invoicing": {
+      "database": "bench_seed_2053",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "f248e4f6e87d15f5d9c12af0e866d8a15e18afa883c43a0a65b0529c33950baf",
+      "clone_seconds": 3.279,
+      "seed_and_setup_seconds": 61.458
+    },
+    "2056_medium_07_screened_buy_only_mixed_seeded_invoicing": {
+      "database": "bench_seed_2056",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "90d73176f7ec3cbeb7a6cb468e0ea41f53e2b7ca8d75bf563a8ecd50dcfcc516",
+      "clone_seconds": 2.238,
+      "seed_and_setup_seconds": 60.741
+    },
+    "2057_medium_07_screened_buy_only_mixed_seeded_invoicing": {
+      "database": "bench_seed_2057",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "9d54e3dc413cf8c6abecd51d48f651b8507af26a4dfddd32899f34d7c9e99605",
+      "clone_seconds": 2.986,
+      "seed_and_setup_seconds": 64.116
+    },
+    "2061_medium_07_screened_buy_only_mixed_seeded_invoicing": {
+      "database": "bench_seed_2061",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "c21e0e4c1846b03e2efdd90c1a0830160399544dc2fdcfe7a2956d887fba7183",
+      "clone_seconds": 2.56,
+      "seed_and_setup_seconds": 62.823
+    },
+    "2062_medium_07_screened_buy_only_mixed_seeded_invoicing": {
+      "database": "bench_seed_2062",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "551ebb955276992a436bbd9155d0eb5eb5686397853de707184d48b08774123d",
+      "clone_seconds": 4.716,
+      "seed_and_setup_seconds": 62.898
+    },
+    "2063_medium_07_screened_buy_only_mixed_seeded_invoicing": {
+      "database": "bench_seed_2063",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "e7a3607b4ff88119a0d2e35aec8ec6a76dbcc9279f36dfa4cfdebc68b02ff935",
+      "clone_seconds": 1.96,
+      "seed_and_setup_seconds": 53.736
+    },
+    "2262_easy_26_buy_only_net_30_no_adjacent_data": {
+      "database": "bench_seed_2262",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "68a71c9ce169f5daa45be05cc268f6d11211a83bd599c1dc847aef39b1674dbe",
+      "clone_seconds": 3.007,
+      "seed_and_setup_seconds": 11.943
+    },
+    "2263_easy_26_buy_only_net_30_no_adjacent_data": {
+      "database": "bench_seed_2263",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "1d2052ab85efa61414038a9cc5dd9f15cda2b98ade44146c86c27fcc4066e65c",
+      "clone_seconds": 2.402,
+      "seed_and_setup_seconds": 10.185
+    },
+    "2264_easy_26_buy_only_net_30_no_adjacent_data": {
+      "database": "bench_seed_2264",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "1b5cea19f51583499881fe05f4f554e7c1e87bfcc3f7fe919fa9f4ff1316ec74",
+      "clone_seconds": 3.841,
+      "seed_and_setup_seconds": 11.923
+    },
+    "2269_easy_26_buy_only_net_30_no_adjacent_data": {
+      "database": "bench_seed_2269",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "5d89dfe6bb712efb8553280a21c60513f229ed3bfb010260241600541daf41ea",
+      "clone_seconds": 3.376,
+      "seed_and_setup_seconds": 10.641
+    },
+    "2270_easy_26_buy_only_net_30_no_adjacent_data": {
+      "database": "bench_seed_2270",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "5152a1526b6c659ad527fb9e2f2beadf3b0d2fc7123314fa2184d3187a51e09c",
+      "clone_seconds": 2.609,
+      "seed_and_setup_seconds": 9.96
+    },
+    "2271_easy_26_buy_only_net_30_no_adjacent_data": {
+      "database": "bench_seed_2271",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "319b8519ab21161569fd4020d86300d3271249a2f9fac186debaa98ce6d027b8",
+      "clone_seconds": 3.403,
+      "seed_and_setup_seconds": 10.403
+    },
+    "2301_easy_01_buy_only_baseline": {
+      "database": "bench_seed_2301",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "959f8ef37624e06906720e37eea3567cd653bdf1b452b60c46e71109b13c810a",
+      "clone_seconds": 3.058,
+      "seed_and_setup_seconds": 54.133
+    },
+    "2303_easy_01_buy_only_baseline": {
+      "database": "bench_seed_2303",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "d437c91b573613ceb5347117765888034282e7dade0f61c1a87a0eb005151311",
+      "clone_seconds": 2.823,
+      "seed_and_setup_seconds": 53.59
+    },
+    "2304_easy_01_buy_only_baseline": {
+      "database": "bench_seed_2304",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "2cc91eafd1125c3fdb33a619b789187e645a8e6793df86cf4586d63864435c8c",
+      "clone_seconds": 2.656,
+      "seed_and_setup_seconds": 52.504
+    },
+    "2307_easy_01_buy_only_baseline": {
+      "database": "bench_seed_2307",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "9d04edfbd3c4b71b91fe09ea90c830328e297417d6be030ecd322c7cc3920b56",
+      "clone_seconds": 2.305,
+      "seed_and_setup_seconds": 61.458
+    },
+    "2308_easy_01_buy_only_baseline": {
+      "database": "bench_seed_2308",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "6ee37d3a3635dde695cb012fa3c1a9bace4bdf3783abb5b351b844ed72732bf5",
+      "clone_seconds": 6.921,
+      "seed_and_setup_seconds": 61.723
+    },
+    "2310_easy_02_buy_only_immediate_invoicing": {
+      "database": "bench_seed_2310",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "f16d760bc4a124f6d3c37d99bf57dc0fabdd61f3556513e4ebbd0588eb4f3674",
+      "clone_seconds": 6.543,
+      "seed_and_setup_seconds": 64.755
+    },
+    "2311_easy_02_buy_only_immediate_invoicing": {
+      "database": "bench_seed_2311",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "118e6b98a983b8c1a223951b5675dae6b2847edc5992a02cd739bfc93732bf5f",
+      "clone_seconds": 7.059,
+      "seed_and_setup_seconds": 65.198
+    },
+    "2312_easy_02_buy_only_immediate_invoicing": {
+      "database": "bench_seed_2312",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "ae67cb01b3865c3c0a68f44838098982585e75380ca4f497e5c28999f8954671",
+      "clone_seconds": 3.892,
+      "seed_and_setup_seconds": 59.858
+    },
+    "2313_easy_02_buy_only_immediate_invoicing": {
+      "database": "bench_seed_2313",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "d05cb2704a2a403f9d68d6ed23baba38ee180e93dc6950cc13f7c23460c1e18e",
+      "clone_seconds": 2.415,
+      "seed_and_setup_seconds": 59.083
+    },
+    "2314_easy_02_buy_only_immediate_invoicing": {
+      "database": "bench_seed_2314",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "2e35f87597628bade0f16a6c03ab68111e5b6fcd07138f1c386fd21182382788",
+      "clone_seconds": 3.603,
+      "seed_and_setup_seconds": 59.791
+    },
+    "2317_easy_02_buy_only_immediate_invoicing": {
+      "database": "bench_seed_2317",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "1ef9aaa8539bbcf5c0cc0812d646140e0e83aff87b65e85e629ba7d2d4fc38a5",
+      "clone_seconds": 2.756,
+      "seed_and_setup_seconds": 58.572
+    },
+    "2318_easy_02_buy_only_immediate_invoicing": {
+      "database": "bench_seed_2318",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "5b93738719e467cc1b07e63d4cdfd4ddf47811910de5a9fc46aae02fac042a55",
+      "clone_seconds": 2.928,
+      "seed_and_setup_seconds": 64.79
+    },
+    "2322_easy_03_buy_only_fixed_downpayment": {
+      "database": "bench_seed_2322",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "78e93f77451f3e704e4f506c90aa5617590144b2205375f129e87b7224801761",
+      "clone_seconds": 3.868,
+      "seed_and_setup_seconds": 67.613
+    },
+    "2324_easy_03_buy_only_fixed_downpayment": {
+      "database": "bench_seed_2324",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "6e115153ece47e90ed7c0d932244aa9a994cf35d5b1483f895e8774e4a3821e1",
+      "clone_seconds": 8.482,
+      "seed_and_setup_seconds": 70.709
+    },
+    "2327_easy_03_buy_only_fixed_downpayment": {
+      "database": "bench_seed_2327",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "cb18913dd630ff18001d0c0f9b05ee953ed9d7a90f0c4144ab5933ee90819aed",
+      "clone_seconds": 7.769,
+      "seed_and_setup_seconds": 70.164
+    },
+    "2328_easy_03_buy_only_fixed_downpayment": {
+      "database": "bench_seed_2328",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "a7f329e8f8d0baf485712072d6a165f1d4d600f934c676b5008ea1a6c15b590f",
+      "clone_seconds": 6.646,
+      "seed_and_setup_seconds": 62.627
+    },
+    "2330_easy_04_buy_only_percentage_downpayment": {
+      "database": "bench_seed_2330",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "511ab4d5ae97a480c9b64a0605a864f1a00af4ce16197d1c1c88bab051939d06",
+      "clone_seconds": 2.932,
+      "seed_and_setup_seconds": 54.917
+    },
+    "2331_easy_04_buy_only_percentage_downpayment": {
+      "database": "bench_seed_2331",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "626fd55a1b54647dcc4948b64175f7a219d48600720b83299c68e53b743cdda5",
+      "clone_seconds": 4.057,
+      "seed_and_setup_seconds": 56.527
+    },
+    "2334_easy_04_buy_only_percentage_downpayment": {
+      "database": "bench_seed_2334",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "f96995a3c852599dd3a53dcff1ff6ff59896227eb86b38e698080692b4b22346",
+      "clone_seconds": 3.967,
+      "seed_and_setup_seconds": 56.718
+    },
+    "2335_easy_04_buy_only_percentage_downpayment": {
+      "database": "bench_seed_2335",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "a1345c415ab0afecebefbde04d4080d5922e506cb672aca238816d889050162a",
+      "clone_seconds": 3.081,
+      "seed_and_setup_seconds": 57.681
+    },
+    "2336_easy_04_buy_only_percentage_downpayment": {
+      "database": "bench_seed_2336",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "f1b4c63e68e1c4a363d6518320817f4c0d43b691cefed8159498eb59a52155b9",
+      "clone_seconds": 1.968,
+      "seed_and_setup_seconds": 56.252
+    },
+    "2338_easy_04_buy_only_percentage_downpayment": {
+      "database": "bench_seed_2338",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "69d9c9fbad6814112c9743f665a98d5600cad3f7f47842d53ca690525ccc2b05",
+      "clone_seconds": 3.416,
+      "seed_and_setup_seconds": 61.49
+    },
+    "2340_medium_05_screened_buy_only_all_seeded": {
+      "database": "bench_seed_2340",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "f0ee2068caa9dae9719c02abe259688bfc1c64ba73f5167b8e7e7a11db9220cc",
+      "clone_seconds": 3.093,
+      "seed_and_setup_seconds": 61.939
+    },
+    "2341_medium_05_screened_buy_only_all_seeded": {
+      "database": "bench_seed_2341",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "32e657a8570440a23a1bafb2b47a937514105aaee16fc699022d2e53109ab8a0",
+      "clone_seconds": 3.039,
+      "seed_and_setup_seconds": 64.883
+    },
+    "2343_medium_05_screened_buy_only_all_seeded": {
+      "database": "bench_seed_2343",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "d62d869e3b27bd2812ec94a16a1ae1800cbe74a807e203aed0d345b5e805a007",
+      "clone_seconds": 6.196,
+      "seed_and_setup_seconds": 64.213
+    },
+    "2345_medium_05_screened_buy_only_all_seeded": {
+      "database": "bench_seed_2345",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "4031771a9810f5f922c3ad90f26a137e55d4291383069f6dd983793ce566a225",
+      "clone_seconds": 7.026,
+      "seed_and_setup_seconds": 60.744
+    },
+    "2346_medium_05_screened_buy_only_all_seeded": {
+      "database": "bench_seed_2346",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "93b234515b7210778247535f95eb280bf5298190c95001dd8be89769cf23b276",
+      "clone_seconds": 6.306,
+      "seed_and_setup_seconds": 62.483
+    },
+    "2347_medium_06_screened_buy_only_mixed_seeded": {
+      "database": "bench_seed_2347",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "4fc5a2296589282af26d73541a93cd2fe94066225d513902f12c47d5ac5a0306",
+      "clone_seconds": 3.465,
+      "seed_and_setup_seconds": 61.455
+    },
+    "2350_medium_06_screened_buy_only_mixed_seeded": {
+      "database": "bench_seed_2350",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "d18b84209a37c958b500e48296d8935985a26d06b8a24127339c9c41267eaa16",
+      "clone_seconds": 2.288,
+      "seed_and_setup_seconds": 61.84
+    },
+    "2351_medium_06_screened_buy_only_mixed_seeded": {
+      "database": "bench_seed_2351",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "da32eb24fc63a0cab569d2dbbb4244721aacfa4804d772dcc7abac65c0718712",
+      "clone_seconds": 2.234,
+      "seed_and_setup_seconds": 60.309
+    },
+    "2352_medium_06_screened_buy_only_mixed_seeded": {
+      "database": "bench_seed_2352",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "39ef89b49d8615592af056dc13ec7f0b9407ff2ace684388a0f7957b9ad05152",
+      "clone_seconds": 6.152,
+      "seed_and_setup_seconds": 63.958
+    },
+    "2355_medium_07_screened_buy_only_mixed_seeded_invoicing": {
+      "database": "bench_seed_2355",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "85cd4f51567e2d63c3083c038bd123b75e98c00fc8f651418c8a4f1b75ea1830",
+      "clone_seconds": 3.1,
+      "seed_and_setup_seconds": 63.096
+    },
+    "2356_medium_07_screened_buy_only_mixed_seeded_invoicing": {
+      "database": "bench_seed_2356",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "7ca91f0780c698751e458f5d6ff83d0ffadab1b3f28f917ad0e424dc283a47bc",
+      "clone_seconds": 3.241,
+      "seed_and_setup_seconds": 61.024
+    },
+    "2357_medium_07_screened_buy_only_mixed_seeded_invoicing": {
+      "database": "bench_seed_2357",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "6b389067ad8cbc8e9454ee5c73e0cb59009a94a4d712006d216834c5ad756acf",
+      "clone_seconds": 2.312,
+      "seed_and_setup_seconds": 59.758
+    },
+    "2358_medium_07_screened_buy_only_mixed_seeded_invoicing": {
+      "database": "bench_seed_2358",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "0a1c2d1b8f79172483af802977fbfbed4af16a4e551386ba722a5df85f747cc1",
+      "clone_seconds": 2.546,
+      "seed_and_setup_seconds": 58.659
+    },
+    "2359_easy_26_buy_only_net_30_no_adjacent_data": {
+      "database": "bench_seed_2359",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "604921c21c94c5ad0ac2dfbec208c343101aea09b6a48a90cd4a53bf3c4b94c1",
+      "clone_seconds": 3.152,
+      "seed_and_setup_seconds": 11.757
+    },
+    "2360_easy_26_buy_only_net_30_no_adjacent_data": {
+      "database": "bench_seed_2360",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "88aae91152e35ab181a039ee37554a60080bffdb30ea8cc20d2024079204613f",
+      "clone_seconds": 2.426,
+      "seed_and_setup_seconds": 10.802
+    },
+    "2362_easy_26_buy_only_net_30_no_adjacent_data": {
+      "database": "bench_seed_2362",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "960075af55abd7bebd2bef11db4c2f520cd9a2033e409eeb865dd209f6c815e1",
+      "clone_seconds": 2.286,
+      "seed_and_setup_seconds": 10.899
+    },
+    "2363_easy_26_buy_only_net_30_no_adjacent_data": {
+      "database": "bench_seed_2363",
+      "anchor_date": "2026-12-11",
+      "source_sha256": "ae9cae92b6dde2fcfa050d6c29f9e32400d2a0e4572bb8083236da8f8f3b41a8",
+      "clone_seconds": 3.327,
+      "seed_and_setup_seconds": 10.099
+    }
+  }
+}

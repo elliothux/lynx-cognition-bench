@@ -1,0 +1,2689 @@
+{
+  "generation": {
+    "base_seed": 20261209,
+    "config": "scripts/erp-extension.toml",
+    "solver_workers": 8,
+    "start_number": 2300
+  },
+  "schema_version": 1,
+  "split": {
+    "counts": {
+      "eval": 80,
+      "train": 60
+    },
+    "method": "stratified SHA-256 rank of seed:task_id with pinned smoke task",
+    "seed": 20261209,
+    "smoke_task": "2000_easy_01_buy_only_baseline"
+  },
+  "tasks": [
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2000,
+      "seed": 8014130904848695607,
+      "sha256": {
+        "environment/scenario_data.json": "4cc03ddfa9def158f86a80435543e9ec109de30be1443579219fc1b508af6812",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "97e5299bb9bb8df9501dfee54d7f30246168f05ce39c08b36ac4e51bccdb23da",
+        "instruction_public.md": "d67eef2c0bf920f0058d9a48559310648579a11fa8dcb91e9183e073c925b1c1",
+        "solution/optimal_plan.json": "0d7f820ea011c326d9a51637a5fdde17176a40cc7df6bedd5b5b7f008a4ae468",
+        "tacit_policies.json": "c9d2041c0ff3c70671bdf7701a5caf7c03698e7586e5b73f7678aacc75176221",
+        "tests/checks.py": "b78f851c7e2a84a7de5bc03251595498e252383806f63a87b3f28febbc86fa27",
+        "tests/test.sh": "9f1dbb9ffeaafd52d84a9f9f74a072d1e143c2304ecae3f174f8c809f49a0bec"
+      },
+      "split": "train",
+      "task_id": "2000_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2001,
+      "seed": 4684432955164814774,
+      "sha256": {
+        "environment/scenario_data.json": "79245088f93c0e0889880ad302bdb9ebb8989d4012b18d7d6806b53b32821e08",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "cfa90f572820a5b42804cd0993fcba2952c8a9d3240dce0ec86d0022aff62197",
+        "instruction_public.md": "950d513ad8ed9a8c79553bffd0f906b251233595a491c279f9c47fbeca515041",
+        "solution/optimal_plan.json": "3f1800369e4dd5ae3a4169fdd77dcfc4a8e237c0390251039eb707aacc783cdf",
+        "tacit_policies.json": "94503ff999d6c06104052fc1566ba88d3ceaf4272b4e650c687465d796482b6f",
+        "tests/checks.py": "57d1778aec1c50131fdd48a3da4ed1988e1b83d498d93dc8c7a572d923e9dabc",
+        "tests/test.sh": "c1a3c28304829b552583a85a8ecc70429ea96e2df8e6f89ea40b3d383ea95659"
+      },
+      "split": "train",
+      "task_id": "2001_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2002,
+      "seed": 322014319320661747,
+      "sha256": {
+        "environment/scenario_data.json": "60cb9febba6bc7c632bce11e2d813b3faa8172f1ea1b99e1737b2a6f3d6a18d7",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "23213d8ddbff7f93e17d27aed0966e0b60e9c80b1eb49acb3fb34699ef279d21",
+        "instruction_public.md": "1c07ee417bb21ac518fe380747cfcb1cd322f2629e37a0969be95b842fc96e34",
+        "solution/optimal_plan.json": "9459b3182b930ddb6f641576aac7e8e7b092108b7726af3a7b81131d6d63af90",
+        "tacit_policies.json": "708a416d47606081efbd87e9e2a35a6cd5789b4488effb9d80108b2fd7e05b77",
+        "tests/checks.py": "edff13d12cf426f335b612345867994d019626cdc34a15a65d84a8ae2563a4f0",
+        "tests/test.sh": "1058f183861953a514de18673888966254472e8907ded4adefde0568d0f74ea9"
+      },
+      "split": "eval",
+      "task_id": "2002_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2003,
+      "seed": 3603411554464721185,
+      "sha256": {
+        "environment/scenario_data.json": "e791649b43fc4b7e1343883cb4d720d9f9e86edc5434b6f9fb04ac54ac99b9fb",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "0449bc6ac5358d6536b33dee57fdb9df2c5dcc77fba885da5a376bca366945c3",
+        "instruction_public.md": "e30dcd88f1a17e5475e718d5db991583fa59d42dafe6c7c6f611f6779f3859d7",
+        "solution/optimal_plan.json": "cc109fb12c256db17eeb926d5fc772ea589e322fe3b8458d51531b84fbca123e",
+        "tacit_policies.json": "1ba0cdb314e209d2a7059cc0a598f183b4c667e670ed91d2d2ecfe041993601d",
+        "tests/checks.py": "1fceb9f0fe3cc59da77d667bab9a7b9b55487a3fb65d0c1fa262ca210a0e91ba",
+        "tests/test.sh": "1352ab7865dd580bf7572ffd38461c055bb2521bc800a7d0bad35496957e3dfd"
+      },
+      "split": "train",
+      "task_id": "2003_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2004,
+      "seed": 2402145255223018119,
+      "sha256": {
+        "environment/scenario_data.json": "ad0c0aab70ab1d5fe6cdeeeccdc63bdc33a0fa7e015c352ef3323df56b390a71",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "42d96142b50db26b7fc75999a4a2af03ea338587b0f3aa231241644b2b068f12",
+        "instruction_public.md": "8fc6ac6928483657fe502301374cef3b7a1acb456bbfb09d8cc12f7e6fd6e199",
+        "solution/optimal_plan.json": "154c837037a8cbd405ff456d249e6f82b69177522a6f00755e5250f5e90f15b8",
+        "tacit_policies.json": "0a48b49b52167834764a2da5a75df3224ff57d79a0d65da176c829d280e9696d",
+        "tests/checks.py": "daf7ab5e282f997db0cda5e5de9c595f7c7a499640f387348c3b0638887d93bf",
+        "tests/test.sh": "14be69dec34da0cd83cab3cc13b4cdfe204c7d5a770dae4e773d037904affb44"
+      },
+      "split": "eval",
+      "task_id": "2004_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2005,
+      "seed": 860614984622013522,
+      "sha256": {
+        "environment/scenario_data.json": "c109d6c2a13a5fb254eaf5e7750a46912e8b666ea1d0948182b2ed4cf7e2448e",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "2cc607dfb96a97c75594d227cfcb551da3768cc4216166146f9c80130ac5c3de",
+        "instruction_public.md": "72385b1118e6c58c960f19f905721d3aa76ebe005e404723ec8d9788b420ee8a",
+        "solution/optimal_plan.json": "4b7004ccd92a350c6ccb92d082ddb8223b8f6275a9c74a698872a22b6463452a",
+        "tacit_policies.json": "eab51d050b4f6bed80abdbda71e5a4c7e35891224a0fc142d1588924a7282c4a",
+        "tests/checks.py": "78455ffd5e18b6cf33b9668377649b1a60ebbc68fd21c5f988aed9db6a1429ec",
+        "tests/test.sh": "0cf7ee0c388368edcbfa17a022ee744f7cf62ca8e18352ee02196eb85407c606"
+      },
+      "split": "eval",
+      "task_id": "2005_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2006,
+      "seed": 1832476251193693133,
+      "sha256": {
+        "environment/scenario_data.json": "348df13ec68b0c7a5efcec7ab5b5a46c8cdc6e4aa6a452e4073495f0bbead9b9",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "6a40477122278a104b5afc1fd9b15226af76ed6467d61abe3c85f9ee309a02cc",
+        "instruction_public.md": "80c71bfcd3d536e3db0aadeada2540de2675a48ae356bfcd82807233b0879fc1",
+        "solution/optimal_plan.json": "1b49aeccb39db4efc9ced8461f1ddf35e24530b3c8a7649f5516c43752f393d2",
+        "tacit_policies.json": "dc9326eff0093864ec99111ac0131034fc088153916969281ee8b3fe68fc25da",
+        "tests/checks.py": "6bf87ad5abb3e42c32bb8a6bddc935bb9a1abad6132ba9a0089b0a52ae90acec",
+        "tests/test.sh": "44ad9db15c3a5df02073e325ef8734bbd8db7324ce3d07ca93f306c3f07df3f2"
+      },
+      "split": "eval",
+      "task_id": "2006_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2007,
+      "seed": 7526725571456488092,
+      "sha256": {
+        "environment/scenario_data.json": "76cbba67d318cf4384c380eef95c1d1842731fdd566d023f2c599dfb6804ac2b",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "e50d5edc8996d46a3e7977146530c41320ffce08414390e5ff4ba3d8f5c98fff",
+        "instruction_public.md": "097a91884caf3024077b94b86acc7e2054c4db7d0c132364b3c8fbf372eadf15",
+        "solution/optimal_plan.json": "3849af89f89d39181611bc3c65615750a1b74cb8e5f0ed1bc0616403d6c5914e",
+        "tacit_policies.json": "39c4bb4ba8840eb9e4afe9b02897c4f7de928416df8f5480c8ec0500f4fa8879",
+        "tests/checks.py": "c1060df647230766c9bbce5c18a96c425d91ca0d84d911a67ec59308d4b6a271",
+        "tests/test.sh": "13dd69776a4911bf1628cd1e8559efe01f4458aaa7a1c49295f8a18d3ca1c294"
+      },
+      "split": "eval",
+      "task_id": "2007_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2008,
+      "seed": 3253929052090491348,
+      "sha256": {
+        "environment/scenario_data.json": "b581ab9a118f065d082f45e621dd088f971571cb931a3ced04c4c083d6f01165",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "2b64c4bdea3b2a45c934a84ab81bcede097e1a0d96d834f72f24a63cbcd5a51b",
+        "instruction_public.md": "468e5983d65833c21158b3df3373780fbc170dc55e0050e19dd8a36190a2a7d4",
+        "solution/optimal_plan.json": "fcb59eee2d1da850344d50f6167407728fc9ba23af583b3e9f77e4bbdf10637a",
+        "tacit_policies.json": "778997f90ed9598c6e3cc3a8fb33f0a648c06590417d0f09f58c45a2c5a25196",
+        "tests/checks.py": "836b888c4a0c64419e894e40df7e1c295ad9fc6d83104597fba60f2d8478b2f3",
+        "tests/test.sh": "cb2104585d3574a18ff8ead2fdb6d15891f14bcef2d429f67c9a8701672e2c79"
+      },
+      "split": "eval",
+      "task_id": "2008_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2009,
+      "seed": 8102571678845057848,
+      "sha256": {
+        "environment/scenario_data.json": "81d0b3353029d552593ad04f9a0bf4d4a6c1442419eb40de4df9ad628b2305b6",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "42c01c239a04b98263adf36ec845d2dc80ec4a94b8cce917607456c1d464508b",
+        "instruction_public.md": "e33b6464844b2cf5c905936a26c641194b912e18ec301cd04771fff434d234ca",
+        "solution/optimal_plan.json": "ce20938373a5b6726c32b4b50be0e29ac2a600a0b56c0122f8217c44eb095e10",
+        "tacit_policies.json": "2e5748ce28b8fda14782f1c8e023895b5e361d8976156f09440b7d867376ba38",
+        "tests/checks.py": "8a81b7b5928b4b33e21828e827608beeb1dcebc100fd6296d5a9ba12404fb0ed",
+        "tests/test.sh": "a6fded5652f2fb6f8e81d85c4826f764aaf4a119cad4999dd852a49fc0dc178d"
+      },
+      "split": "train",
+      "task_id": "2009_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2010,
+      "seed": 7875635300548504898,
+      "sha256": {
+        "environment/scenario_data.json": "fefb7b7eae854a7f07a42028dd7415f2bac8d28a752c4b549222c7dcd73c9553",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "50629c4b0a44a3182aeeab97aa6c21970a695be6f66330524b369b64337ca568",
+        "instruction_public.md": "c823475fc44ce48dd80067f1a6652f3af0626ed94f3146347fa7d8d76479c6ed",
+        "solution/optimal_plan.json": "eb2946ea29f46dd426a890d0dbf1456ec87ec40033225c8276f83ef88c8e61fd",
+        "tacit_policies.json": "e44f813fdd2e0312c50bab2d655d80b74ffa5eb9e0cd2590c5d1c6e588df2331",
+        "tests/checks.py": "d65b79d11e8a3c1217ba0393cff9c72d6c1adcd341dee48e2398f6681ab72631",
+        "tests/test.sh": "71ad75d713d7fad6ea3fe675709a46cae53e68136916efbccf208231b6f7bf78"
+      },
+      "split": "train",
+      "task_id": "2010_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2011,
+      "seed": 4782483174050789338,
+      "sha256": {
+        "environment/scenario_data.json": "a3885bc846d74dfc85ea6c72c3d9e5d9bbb92cdb8c03addadad0f4da3eec1dab",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "d60e145c9e9a770e7349cb2cfe663448b5665f0f0aa5c33872242c16579ae7c7",
+        "instruction_public.md": "23079459f2591d5bfd1a50be079ea67e7e0790221a5cbdf76623251e55c40bd1",
+        "solution/optimal_plan.json": "b485c14fc74062e528a1adc03cafe5616d2d18b9e115b79f8551e5a31d266962",
+        "tacit_policies.json": "585eb30ab29e58f8d585b86eeb708c03d46ed6ac1d36dceecfc321e8ca1a7db9",
+        "tests/checks.py": "1a147f229990a823d2aa50d6b6856315a1744e601ef5c18a4bb343aa9a5bf675",
+        "tests/test.sh": "4c3866bf8dd5846219c144166cf667a50adb45e4fe7969640fda357979b891aa"
+      },
+      "split": "eval",
+      "task_id": "2011_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2012,
+      "seed": 6337392293613580500,
+      "sha256": {
+        "environment/scenario_data.json": "69a6bcb99c7d79c0db1829d11bb01d903e588e901ca693246081bb3e12c4bee6",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "913d5423c51799aa47205867e8ad5ac525d9e44bc4972461ab230d40696e00e0",
+        "instruction_public.md": "48ba023a17c6b116392732744301085a852e1edba33846f2a7165526b9978fcb",
+        "solution/optimal_plan.json": "e4712d44ef5ba889eccde663ece23fe7df3f21b96009a63c6d333917e0dcd397",
+        "tacit_policies.json": "d2779eaeb2d7a3c5d7f61b835bb89b9fde2f0289acd52837341549cc18246204",
+        "tests/checks.py": "f8bde3ab96731390133eea9b7a4cfa0e21affaca0e5de1fd01ae24658f32aaf9",
+        "tests/test.sh": "6810665197c68156623009fdc8ac1462bfe6ffd32b31abc40b527b33d3b011c9"
+      },
+      "split": "train",
+      "task_id": "2012_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2013,
+      "seed": 2777094316688277396,
+      "sha256": {
+        "environment/scenario_data.json": "9a8871f61b2ad9783a6b9b1f7cf20645c1bf3c2f07fb7c414d9b6ea9286cd197",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "a21dcfa279a2abeca6b4ee0e71e2e1035a0a8f503edb32791557762794885cd2",
+        "instruction_public.md": "440220f87ec61e64091c513805c156ef1bd2596b49cbf7483fbf0f09549cab92",
+        "solution/optimal_plan.json": "08f4a183db83b41e9a8a3a02e29db5b101c645b5cd430a089a4cf5948e3b8eb4",
+        "tacit_policies.json": "caf65a104098b9069cfee2d89928faeaea8dc41aadd342c6243512f978bc4864",
+        "tests/checks.py": "a952b454703feb2b9c63b70ba6ace062f750aa58a478a4a76e5ed7d99b526640",
+        "tests/test.sh": "6c8e71c3ad0c1b10a96f1cb86b8bdee0d6045ae4fe992d596f4c22ef24a82b74"
+      },
+      "split": "eval",
+      "task_id": "2013_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2014,
+      "seed": 7509578769194452568,
+      "sha256": {
+        "environment/scenario_data.json": "cd081e192ffd3b63b70490ef310ff5418e6e780f25e26ce630aabb91bbeb8a30",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "d5adbbd288d6d028470fe9a2f250a878cb914977cbe3dbf023acee951740c8eb",
+        "instruction_public.md": "c26a18440a1ba81d5415884abd5fd9a4d2339120f4c0beb34ada1a5ea19b052f",
+        "solution/optimal_plan.json": "9ae2e5a3d7247649b9a7584030eecd17d1d4288dac8b316ae194c43781ce8ebd",
+        "tacit_policies.json": "a2c5e8e3b2dd7a10cc02d76faec05bc3d6dd0c149be0ca4e80e9e4c6d7fbfbf9",
+        "tests/checks.py": "ca5d42106898f33d1aafcd33d26a959fbf717cffffd2cf801d87e34e1eb1fc00",
+        "tests/test.sh": "58c19c37a9583ab9ecfa906f8319b55020e6a23b394d2131a8c27e08226918b5"
+      },
+      "split": "train",
+      "task_id": "2014_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2015,
+      "seed": 8577491097355086116,
+      "sha256": {
+        "environment/scenario_data.json": "1b4ae69aaaf31810b7c3fe274de8eb061f72af60a3e33942f5c4121234ac1eb4",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "1e4d1f8b905e82ddba3b9eeec13d494d8b97ec650f1365f0d397eae247473795",
+        "instruction_public.md": "6e765dce7ca5ec326c76e377114549b7c743e3b8c000da29ac30af31bf8dd5a2",
+        "solution/optimal_plan.json": "5f0adde744503fe517e571bdda6ac0cf0e4b7eedecc50d1ccbea6c55570875c8",
+        "tacit_policies.json": "ca24261d6b30ae7d02c6ae3afc16840d948280d2e0335a697d0058ae61fbeabc",
+        "tests/checks.py": "caeb9ff0e6a63d8b2e9017000b918e4d577c61445175e27b913b8650edca68e1",
+        "tests/test.sh": "150fea25ad6e45ef67a3fc9ac282debe7d6db53b812917b417cdf060fb2e26ac"
+      },
+      "split": "train",
+      "task_id": "2015_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2016,
+      "seed": 61086154293253852,
+      "sha256": {
+        "environment/scenario_data.json": "6a280e862d7f996fdc2e95d4d7c9b20e896d7f1fca719051677663b35a914092",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "d5d046961aacfa059ecfa53a9f1ab10578302ad21fa47aaf935d950a2732805c",
+        "instruction_public.md": "da7c7318fd9b783d2498437668e20f0ec92cc398b77fd204fb615f67960b8635",
+        "solution/optimal_plan.json": "654b9320f45f19f15c104c59985845796cf7f9e9d47ca9e25f2d9fb36dcb7ac5",
+        "tacit_policies.json": "ebcb1ad3974071aa5fdf8670f3a778b14041e63196cb8a1b4dac40f1c5b530b1",
+        "tests/checks.py": "aa608e716a4962dfc565f2443cab5492cb9a77c624effe518b3b977a5122c71f",
+        "tests/test.sh": "d9d9df85f226d59a59fdd4e3c4ac80680cb7d587ad3825b089fd8c898ed0d099"
+      },
+      "split": "eval",
+      "task_id": "2016_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2017,
+      "seed": 3893511590200726278,
+      "sha256": {
+        "environment/scenario_data.json": "691627bd45623267f25f60d571dc2d68689ef0a88806c4b70e4b2d72c22e8f17",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "ce33bdf1a07ffa2d27ef7b5436a1269048ac1c8c409a793cc8a052d506f88133",
+        "instruction_public.md": "665bd62141321d9363d7ca6094b9bc0c5d73d231039136a078e395545ed9cdea",
+        "solution/optimal_plan.json": "b59f7a99c8031a1a421a401ab4ed34b269f41be8e610c04a4a9c26843fd21ea5",
+        "tacit_policies.json": "7cb76df1d5dabc6d5b10400bd020cbb3932a2e6cb3e4fc3b92571594cdc16e64",
+        "tests/checks.py": "f32220025fbd6ba5c8b61c78e68b15cf8367127588fbf59360033db1d5a9f24b",
+        "tests/test.sh": "61229329b8ff0efae99c63e2bd9d9816766cde884a41c956ecc6aee1ac92ccfa"
+      },
+      "split": "eval",
+      "task_id": "2017_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2018,
+      "seed": 1159084955214235046,
+      "sha256": {
+        "environment/scenario_data.json": "a946cfc9eb4036b6726691239ea1eee7415c3d9efd04fd80f65bb005bb895c7d",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "01696c87fe5dd9ff159f8c75ba0d21b741b0553fbde268e17cd91a6e8a8042ba",
+        "instruction_public.md": "5038902058a71baeccf3ed4b39b3f8d2d80a612830058c2ba3c699a237fe212f",
+        "solution/optimal_plan.json": "21addfcb56a34c7195e9d7712ca7d77f94d5f784100776f83ef73d9453977cf4",
+        "tacit_policies.json": "ab723d48464f1663bbf9c58b1072a352b9628441fae3105e4a3856860eb5bebc",
+        "tests/checks.py": "4c47043bd6f0c04edf14fc8f462ab0763716b19ac8b3f76345f343343c1675bc",
+        "tests/test.sh": "da96037c68d3455184ff9130e42eb2ce171a23b02e856397c11b3348d2fa60d5"
+      },
+      "split": "eval",
+      "task_id": "2018_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2019,
+      "seed": 1040377653842848507,
+      "sha256": {
+        "environment/scenario_data.json": "fe562b89a1c5af9061137446aca5d678ac2244a5c48ae360adc8e827144e0094",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "a1c111f2c7247f6890859afd46a6ad2dfd3cc1390de8711b7f63546cb8ae5066",
+        "instruction_public.md": "968c054dc7118722b529e9c28b82c4e2826599ce361893a52680642d6c69e2b0",
+        "solution/optimal_plan.json": "46864d683e9c29ccb3af8cb401b58ae2654deceefe64e559b01cda5018b67902",
+        "tacit_policies.json": "bcf8020cd631d95d85b3f0b82ae5725425945ac31e853b647dcb3e936e32605e",
+        "tests/checks.py": "24a56a14d064bc818d89efb7c28f6d775c4f0cee59447f93dfb2840edd8af73d",
+        "tests/test.sh": "0f7a4d272b2998186b5f683521df929dab3bef1695b48e572b1a00db795848fa"
+      },
+      "split": "eval",
+      "task_id": "2019_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2020,
+      "seed": 6960593431198920223,
+      "sha256": {
+        "environment/scenario_data.json": "b92b21ee65967d1101f976e263c3eaec9c7e551a948f7ef873fbb78cafbf6324",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "290bc8e6d92afb2ff498af9c2979eb14e9b9fcbc1f3fc2da00fcf440399aebbb",
+        "instruction_public.md": "ebd96961c5d078f6c989f143d327161dec8213269a2e7b71ee32fb00fbb436cd",
+        "solution/optimal_plan.json": "0a664f7a63e36a79f69a9510852da973b3a5938a359bd4c3fffc4dc6831d327c",
+        "tacit_policies.json": "f2795d2773620de3cc397cdec9f49470a1eb0c743cb9dda57ab1054fefa7fdce",
+        "tests/checks.py": "091197fc3788bf443972031f5d4d1533cf60c2ac88877854ac2b0f37cf82aba0",
+        "tests/test.sh": "197613c195e5999f84bc6a75e89d474e2356c241f25483b2282f381f21262852"
+      },
+      "split": "train",
+      "task_id": "2020_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2021,
+      "seed": 1337488649233028878,
+      "sha256": {
+        "environment/scenario_data.json": "5f1522757f991cf96e50a1e02967ff2e87c88b67f3e39dda3d0a539afd16a41f",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "9d87ffccccdc2156206ec3a6adb23c5b4a3b0e1ab67b90fdc84dd0cd7e2cc68e",
+        "instruction_public.md": "c01d32587e0164b2fca1fd5c4cf342246088ddb78cf56d30478dd99bcfccd95c",
+        "solution/optimal_plan.json": "a73a60fad0fc29e8e966a3dc56c220c1d0c1d94f8e5f8ba8ec9c7696fb6d14cf",
+        "tacit_policies.json": "572249d3dfa93e053cbbcfb69db9ca8d1f719a97185c436ea95318302518d50c",
+        "tests/checks.py": "389f94007fcc017e7048d9e0d9a46730e1fe5a19c588ac6c183e204652a7f47d",
+        "tests/test.sh": "fa97d56ea58c1c3c4c1714a0bb18c44a6f13554b18c2f7f3bf05341c829cace3"
+      },
+      "split": "train",
+      "task_id": "2021_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2022,
+      "seed": 5574290599397119904,
+      "sha256": {
+        "environment/scenario_data.json": "303dea5837a90944a7141c62c865de5cb02384dc488616e1a92966dce0a3bfce",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "1a159002ec32aec16c4a1866b83d570c4059ddb958cb6f40465c50e4b03f8ca8",
+        "instruction_public.md": "f3e03ce5d3217678b3bf2f21684bd466eea81598e35868539f3185d22478ddde",
+        "solution/optimal_plan.json": "cecb92b35b9da2c0713b7ef21f4e2ce88600bbeb57c22b5d79fc94d8094198b8",
+        "tacit_policies.json": "17399a5f6681c7e97b7d78000f6f58ed531c7d1ac0e8e4257f377e0051d9f465",
+        "tests/checks.py": "86707fa22ca8a652f106a50d539dcc3879acba78fb6f03f826193cf093643915",
+        "tests/test.sh": "07f2ea42f7d809082f0a158304f7fc83ddb39e0f2ecb657c605440490b0f8614"
+      },
+      "split": "eval",
+      "task_id": "2022_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2023,
+      "seed": 3028115167128098774,
+      "sha256": {
+        "environment/scenario_data.json": "a8ba08593e00232f9d5ba538c0cef2f3bbdf5a6e32f03c2b606a3f56db0e9997",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "35c75c7c8314d0b84d17038738efd4356564d37a0ee668a1a2ee47d965c8cedb",
+        "instruction_public.md": "1b4b6e10b01f6b98ac4057c29522f8ec5d9382d0e6a3630c48a1e066792c835d",
+        "solution/optimal_plan.json": "d507a39c3d758ce994e14cdd73c6d1aca759dc4eb4f0b194be97239d542bbb05",
+        "tacit_policies.json": "2c20ae9ebf9b2ab76ae90a75a974bcf9128728e2155905b5ada5e8e1a566aacb",
+        "tests/checks.py": "52d49f07b40aa112db71dbbedf7f2830785a8dab28a76ff782ccb499f5d97c9a",
+        "tests/test.sh": "6bf6e464e5d3584e6585b434f5b2907dab48c9c59aac85705a2077fcc2384944"
+      },
+      "split": "eval",
+      "task_id": "2023_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2024,
+      "seed": 6918958668575222737,
+      "sha256": {
+        "environment/scenario_data.json": "2b3622d150cbde5692db6bea02fdad84d65c51ade2cc709c3d7459db589b1ba6",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "83d31b6bcab08bebd15536821bc5c7cd3e44c2d31e118374f4300462c5b1a00b",
+        "instruction_public.md": "a44bdff94fdc6211816ebdb91352492f85d50365b071eb52011d02cea4e1a233",
+        "solution/optimal_plan.json": "002ef15bb821e3739c98c66cceab86126ad04553e11c4b435af9d784566ebe73",
+        "tacit_policies.json": "96e85c98e63baca545cd417984ab5f5ccf95b5401443d8e0add0b84c0726893f",
+        "tests/checks.py": "1b4f6ebc70f25907ea40a23ff131148b3e82b6f9110513516c00953e50c07eda",
+        "tests/test.sh": "b7591c566bd3f322ef2b478fdd4476844225790cce3d3f3cb22cb58aa0d07827"
+      },
+      "split": "eval",
+      "task_id": "2024_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2025,
+      "seed": 570114305807113106,
+      "sha256": {
+        "environment/scenario_data.json": "d2a72658c7c684696b91c6d53b909b5293b4e25b724565f7a3ce859707148181",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "b4cd7a765658b8187f1592e2825ba5cc72e8653b8e0d5fdc8d7c79637290db81",
+        "instruction_public.md": "78dda654e3713e39663263718426343c9c8f7c8789f89ee95ad3d3eee2328cbf",
+        "solution/optimal_plan.json": "2f93ef409cbabb5f5787dae0780b6624d85bb2e9afc09c2511043fedc0ee2e1d",
+        "tacit_policies.json": "7dfc8a5af26f41d87cae814b723657906683f5bc3cf4c2de37332b14605531ac",
+        "tests/checks.py": "fd29f5e0d734584cc7b7b79abc662b2e8086ffab36f7d0bf931482d8e94193d7",
+        "tests/test.sh": "562aa426bed9ac686767b9852a6cbab78597b6d101e881a3dbf5124dcdd1ea2d"
+      },
+      "split": "train",
+      "task_id": "2025_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2026,
+      "seed": 5884766209685290221,
+      "sha256": {
+        "environment/scenario_data.json": "31b6b2e5218cdd4eb710ef18968f868e88073a01fe64038cc8b76dfc45346c55",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "162fc679ba75bcee38ef3f243e2d3a8b761fce2954b98af77f7ea6e584a2780a",
+        "instruction_public.md": "1b01df7ebc60dd869968787bf40af4ed30e0a78777898074dc236dd85baf63c8",
+        "solution/optimal_plan.json": "dab9c08817d7451ea96265018eb9cbef0a9d15e3cb462d4cb364156360a48986",
+        "tacit_policies.json": "11802f958812bb9a2cc5f96170673ee81aa312b7c5733f1928357db4205f88b4",
+        "tests/checks.py": "b5fe6ff604d4c77bf41e50db2e044906e0a8db323dd04d0cc1dfd5189beafc3b",
+        "tests/test.sh": "627c30bfea3bf400513781832fa21ba0e15634b269e35ac5ea378218ed71fe3d"
+      },
+      "split": "eval",
+      "task_id": "2026_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2027,
+      "seed": 1901436183244756569,
+      "sha256": {
+        "environment/scenario_data.json": "a8e7af63a15bd5b4926f34db74dea6fa7018d90685c53cc0b4db065710a6317a",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "83cfdec84af11969a11ba2ee138443143ae8003ba48a3e7c6add63f61bf4e120",
+        "instruction_public.md": "9b7ad3a9c8428736266e5501c0da3504f12ec27d24e01e933bc7d561dad496b6",
+        "solution/optimal_plan.json": "99d418773613898b54bbbbec287af13957f0b6de68d141a6000c8d3b7fe1a049",
+        "tacit_policies.json": "db612c933101e2bafee18afc86b4b530f4bc63485425a32c0d9126495f408afb",
+        "tests/checks.py": "8e5edd234437ced3e7242e891c66d7c1b12148f031c052593a8ef17a8a4cc9b8",
+        "tests/test.sh": "2ad1567557c5efd70b42b9e6708ac09ce33a64d129b5c6374b45e1f571ada693"
+      },
+      "split": "eval",
+      "task_id": "2027_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2028,
+      "seed": 7149780561543446962,
+      "sha256": {
+        "environment/scenario_data.json": "fda97e7d3ddb3b10cc2e02b072532ae2b93fa9bb9410531931ebd7e10cb50b03",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "a5982df60326fb7cf369ad7c92b14134149d1235e7260bd08d2bac0546200247",
+        "instruction_public.md": "8a96d2d3992e512e32debe6e409836c8106835c5fb11d07aad1840f46aaa0cfc",
+        "solution/optimal_plan.json": "eae99d10e0d637333260b62b6ccfaef5c1be7b1c0e5137dc36822dbb37a58d38",
+        "tacit_policies.json": "2d74872aaa5703665ca783c4d823cfcc979dfc4844acba41877d7d68a7d00b48",
+        "tests/checks.py": "93d5c7930cb58d8284ea22b47def13ae495ae13b6806a89b0bc782fd04fe89eb",
+        "tests/test.sh": "ba60aa1996e74cc2d429f30a458da23f7be0eecdd80f5ef5711f4c448cb91e1b"
+      },
+      "split": "train",
+      "task_id": "2028_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2029,
+      "seed": 4910577629006961236,
+      "sha256": {
+        "environment/scenario_data.json": "058695538f9680826ef7c36e3461f1aebe4407ecdfddb26fd5dcc195da2d1d59",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "491d0ff2b51df5d96b8ef48008aff26f3086e2eb9327f8ee85e772765d8d350d",
+        "instruction_public.md": "27a5b1579996bd3116fae29a70f380e714ec4739088d49e9331bea34302211e8",
+        "solution/optimal_plan.json": "799b120b21075b99bb9aa314a9abca97be66d532604fa9e1c59c53b601a19e8a",
+        "tacit_policies.json": "0b907452b9ea257ae35fd7e05d8c84fbf624d5e3a5161bebeee4391ea4336725",
+        "tests/checks.py": "5011c121bff6e69c64d1c6a3bd06405952daa0b0e2af46ee4d052c9559f612a9",
+        "tests/test.sh": "f0f48178349b663f36c015a23c52d6d612dac84feb0eb0a4c2e0888efdfcb748"
+      },
+      "split": "eval",
+      "task_id": "2029_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2030,
+      "seed": 8973348089376535024,
+      "sha256": {
+        "environment/scenario_data.json": "2c6668163d5527270bedf69ae6b84a333f34b7ae636601b7500e5a27fea636b9",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "ae416fb74bfec67b7a45fb5501ee2c7a93edaefa1b8857002795a89bceba14cd",
+        "instruction_public.md": "be8178835960cb9b73aa4b6bb1bd90adc53459b7d21edc88fbf7845f944ca93a",
+        "solution/optimal_plan.json": "45555bcf2dda8d6d70b40c0f0df9a36dba207ec3faf6f3b7846bfa07b81c7502",
+        "tacit_policies.json": "eb4fa67f06bb8a65ac193ba0f1851cb5f488e3a29478835a3cf900d5dc806021",
+        "tests/checks.py": "cba68c3ebc25c3fdf4ff8b9899ca2b703f8c42a2ba4b13d2c80abb6c0a9c65b3",
+        "tests/test.sh": "64195e3d7db2be66ca63853184ef512a66e30e089d6358f6af21ddd50e62d463"
+      },
+      "split": "train",
+      "task_id": "2030_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2031,
+      "seed": 6422214607352172502,
+      "sha256": {
+        "environment/scenario_data.json": "2daae10d28f905a80132c8863a22f078a43e749c4c8d5f2463088171e7db6fe3",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "ca86a818285292b53ed3f8ce57c78a6da1909169f6f896cd87ac6688071fb160",
+        "instruction_public.md": "66ecd2ff1264622143f6eed7fce52f99794f9db88359da866f2b9b8eb8185bac",
+        "solution/optimal_plan.json": "83c473f95f15b250ffb323abe839e244b4a9800d08050338e157a5c5905061d7",
+        "tacit_policies.json": "b133ea5f946c25f399dd1538406cf99629e01646bfa0b9ad49756644d0268029",
+        "tests/checks.py": "b74cbfd5170cd5da36c0d23f18970927320cc87728fa856326eb17d793b8a3fe",
+        "tests/test.sh": "fef1c807344162510ad2f5d74e48cac36e44997d9753f7ec19b2e543db71c5b0"
+      },
+      "split": "train",
+      "task_id": "2031_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2032,
+      "seed": 5124046185496768879,
+      "sha256": {
+        "environment/scenario_data.json": "5e82be95913b9bc7a52cf7084c028109ffcb899bc54d88bf2e30c3bcbdef3b99",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "3e1fa46cf0489e72f80d096f85b157301adf5030c61f868241f2545c22526b96",
+        "instruction_public.md": "6b2376b442a8909be7040e767ddab3237bd659ac41aada05713406ff92f7774d",
+        "solution/optimal_plan.json": "87e973d5b452cee6c0ffd3baf9bb38e3c6def6a7a176bbe531d51f29ba27dba7",
+        "tacit_policies.json": "1b1558823210cddaa481eb6021d3917423843cdd4644c199afecddec40a904c4",
+        "tests/checks.py": "d67cd8abcd909fcd6a3854411189ebf5fd5d96efe7070606604c75b67599c0b5",
+        "tests/test.sh": "f77a479a53c1a68b46132cae8b06e9ef9c3474b8e791bfc945d22901b378cce0"
+      },
+      "split": "eval",
+      "task_id": "2032_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2033,
+      "seed": 9078800629667765215,
+      "sha256": {
+        "environment/scenario_data.json": "61129534684f91b19ef8b63400707b59dc3249dd4ae3540433265b1d60c50664",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "7f414c8a123f8a03ec624efb7dcddbbb5abb35da1db6f6e1ce2ba96c05285bb6",
+        "instruction_public.md": "c643c36cd4d84b5248ece1bafdbcb163353262a543564761ba67f92b4b70f2ea",
+        "solution/optimal_plan.json": "e921f1c0f0a9fe59daa7238d3b837107959bf855de8b4db41f28692f3a3d6698",
+        "tacit_policies.json": "161d5713efe5141ead94aa81d26280e045a2e9e85560d44cbe4e256d22f8b462",
+        "tests/checks.py": "c15024d93e822f7d5ed6574161617af613f77cb4d408cc154dafd9201e8eb526",
+        "tests/test.sh": "141ac3bbb403104c4346194fb2e42b9fd2ab571fff63c192418a2a55faf21826"
+      },
+      "split": "train",
+      "task_id": "2033_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2034,
+      "seed": 953732647045977874,
+      "sha256": {
+        "environment/scenario_data.json": "b7ae7a7a7e67997e9dbb7d4d46d49a503e2bd60efb973227004cee0d8576e921",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "aeb3da8568a0b1cb19266f1932a08a0825a4ef26cef66a3acb7fd8ac3f67fbf2",
+        "instruction_public.md": "aea79bfcf68ea2f3b594730f698f6020bcafd2a4a196c8deb19a886339831c70",
+        "solution/optimal_plan.json": "01b80b9a68b2ca004fa2fba97a0897d2d88c6ee1ccc2a46f3cfb5b1cf286de23",
+        "tacit_policies.json": "0bfe2c491345ab88b1691aed17de914594bf85f96eb33fd1bb859484ef829540",
+        "tests/checks.py": "4f49b794dd9d62d86dc74906cfa2fc585cd7139bcaea0c9fa372e0b80479f50a",
+        "tests/test.sh": "3ad9d2a47498f4bd169e90bb966d3ecb57d6f8d2007054b59d0a86938d00c9ec"
+      },
+      "split": "eval",
+      "task_id": "2034_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2035,
+      "seed": 7536495057537727397,
+      "sha256": {
+        "environment/scenario_data.json": "e8b52a6d1657a9014fdaeddae3cba6336942647d7d302e1d1092899bb24fdfe5",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "5b9f0b74545736f6adbc0192c9b07b6cdf548497a2e579983a5040697cc175a2",
+        "instruction_public.md": "60ae5d1e942261f7fc67bfa76741438949d95087df494288f29d48088665286c",
+        "solution/optimal_plan.json": "186cd67b70855f6f052d49125a87004d64ad338f64828e43824943f2c79173fa",
+        "tacit_policies.json": "8e8a8ebb72359ecf49beb10705bdeeed5e5db99821f2299a025fdd13275fa3fb",
+        "tests/checks.py": "8655c286c9c32475ea8fd28507181b86e92cdff2220fc65723c419233711385a",
+        "tests/test.sh": "9d159718c2b852af47c37dbab0b77f6c0c7abfa4ca395f97bac826b9e713127b"
+      },
+      "split": "train",
+      "task_id": "2035_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2036,
+      "seed": 3951502332783075431,
+      "sha256": {
+        "environment/scenario_data.json": "27126cb54f6817c12ac5135b8940cffa0dd68d8a1e05e9095c0f95949a35a1ce",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "40f76d37781ac12133bddaecb3c8f49e2bb60dfc8812e5eeaab27650af2b8fc7",
+        "instruction_public.md": "67f189f8bb70bfb01e0ca48e1b4f1e4db24f63bf1108ba985ba255be60be781c",
+        "solution/optimal_plan.json": "6e022b682d5f2411bb1a5f168165c06ad00ac890dd671c6a8d3add390218b5a9",
+        "tacit_policies.json": "173d9945f69539d0e006fdb4fd8c8980851c420aec3ee125d56f48618fc1bb85",
+        "tests/checks.py": "6c6df2170eca76543f3b967dab10c6f578e8703431c54f67270db3512212af5f",
+        "tests/test.sh": "782c6031bda8771117502d1c47ea2737516e5b9e66ddae1a4490cb83eac259d1"
+      },
+      "split": "eval",
+      "task_id": "2036_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2037,
+      "seed": 2400242560106389448,
+      "sha256": {
+        "environment/scenario_data.json": "a1aaec8abeb6b1682126422839fc76159573b08293a79641eb5de3dadad7d57f",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "d3cf73a0926de5b2d1b1fbf3998f80b5eef1d79c965d97d57f967f3e915f0141",
+        "instruction_public.md": "f6fde227e7aa7466f371226f91099a687710d78279e53c80bdc53a1d211ef233",
+        "solution/optimal_plan.json": "92772c17f3df6c43cef0ffaf17547629584078c8edbe0435208b8f6fdeea4086",
+        "tacit_policies.json": "ae6bc2655b73d5fbc55f7ca05646993098a6810dfe22fc6b900848600435ef7d",
+        "tests/checks.py": "91b19f12de1d46244c1bf8f5343846a3d8bc357603266ef46e0c97efb4f75b35",
+        "tests/test.sh": "7cd8dae5ef4367a6e028a0a2888f2c1e7e4f72b7d2d53d9d7d297920c622805c"
+      },
+      "split": "train",
+      "task_id": "2037_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2038,
+      "seed": 6564022977448076883,
+      "sha256": {
+        "environment/scenario_data.json": "b68d58b1104e3053f133fec317181aaa39e60339ffe3fad406c7b63f703c5e31",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "4af0028a9ac1712e4e5cc863135f2032874a0392dcc5ef330dfbdfa9dd877c66",
+        "instruction_public.md": "7043a13ab5720bb02c7f9f29fbdc20c4d1bbb89598419f5d0df809bd359e086d",
+        "solution/optimal_plan.json": "7ce98742409164eef8096c911fc3dc1c1dd04b0864a586ffaccd13fcab402971",
+        "tacit_policies.json": "f944fa13fe1136f371a82ebef26f8dde68e9133394eeb0973ab53d7ed3f6fda2",
+        "tests/checks.py": "5afd6816ff3e3efa61af1abeef377d6a3d7fd3df800d0974c0fa87d2f9463a6f",
+        "tests/test.sh": "a2d10bc41f6dd714f12d4b9c89bb58c422313a69d35196ab65be525b2a19f053"
+      },
+      "split": "train",
+      "task_id": "2038_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2039,
+      "seed": 210906872942997520,
+      "sha256": {
+        "environment/scenario_data.json": "fa733261e916c6c6d1504281494f453c6d167c50d6e4b02f8cce52c809cc01e9",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "23158a0d09cf11b0082797c290ddd7cc63730386478d1976844245c38800b4eb",
+        "instruction_public.md": "b595acfb044c497e47aa5d44a6ff611428be5a83307ae297ef676fadfd9a6195",
+        "solution/optimal_plan.json": "50eb3803d2011b1336046ad15d507a22afd027b6a74794b109cc1c60412d959f",
+        "tacit_policies.json": "df6cdb7ad2b21a993a5c39ef92dfe180bf791601f92ac7d88f6d5b338b9a9ee3",
+        "tests/checks.py": "c724cbe7be9a4b6385955f7b1c702571a0f14322bf15f639bd8d367b2f11a512",
+        "tests/test.sh": "a57b4f3cadece9b51b23b23c28f0c7871ed1acddfe749cd6bf7d4f3b88ae2433"
+      },
+      "split": "train",
+      "task_id": "2039_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2040,
+      "seed": 2041398409429535832,
+      "sha256": {
+        "environment/scenario_data.json": "401933f263c1fc3edd58990b4389c7183c5ee253f2a0776d1996e4a009afcee4",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "9915afab255a64009eebca1e00843203f2035af9439877c11cf6dce9f56a6f44",
+        "instruction_public.md": "027d71f4e4893b0ab7dd9732ceb44d72688012ed91132e7ec6616359dd28ac5b",
+        "solution/optimal_plan.json": "aea95e09320619abfc12251c98346442fc9099b33d1669bc26954197adcd2b19",
+        "tacit_policies.json": "6c516ace591d15f062df7a791dea485183d5d625cea16d10e5cd9aefce6e9fc2",
+        "tests/checks.py": "08be2812f51bcc58d3a2ee9cd0d255e1b6919d9a630747e435ac7bcce737cfd0",
+        "tests/test.sh": "0b18cc97ea8a080928dce495d4b11b42e8bd40491d75ed8955770fab851f6e00"
+      },
+      "split": "eval",
+      "task_id": "2040_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2041,
+      "seed": 5989499925116925911,
+      "sha256": {
+        "environment/scenario_data.json": "fdd54c682d0e7bfb3010d6ba11e154b865eb04caf2e0373270d50228228369f1",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "966966434e776f9e4bb02c4a43a86899027fd79e70a9b2b234b1bc3014013bc2",
+        "instruction_public.md": "515f4ec1e3361136d65472f2256e7b5ece2565cc3550d021cd6783586adee0e9",
+        "solution/optimal_plan.json": "5af851723adda2019f366b6e5d936a225c97317974ec5c4844d1861201d8b534",
+        "tacit_policies.json": "91fde99d713cbbf7bfc306deb1ce232eab5da5f7dfe70a5a03192dc64aa6cbd0",
+        "tests/checks.py": "f7381e7f95d3deb0d5175eda1b8decf18765cfde234951c05e431bacadcc9061",
+        "tests/test.sh": "538cf8a2e08228466184483fc3576acc5ecab028e8563572afd68bf7736cede4"
+      },
+      "split": "eval",
+      "task_id": "2041_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2042,
+      "seed": 6788191504912666526,
+      "sha256": {
+        "environment/scenario_data.json": "3b134cea580d9525384b5f1b5d788450e030a021365e15eca31232c221dede52",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "30a3a7aba5856f7e46b5f1bf3789fe02ab92bfc539ab164aa19b56b26ce4c180",
+        "instruction_public.md": "5a68f52d2a153b5912f9dc5341fcd79f5ac6b942ecfe36b9ea921aaef6de7dbb",
+        "solution/optimal_plan.json": "d49a64ea05ae7ea43f064a8ed4e91e605062749777ed34aff682d6554d1d6f10",
+        "tacit_policies.json": "e7d2487c237cb605dd1625fa6b591bf13842e2f748bca124a7bdb63617a4e87f",
+        "tests/checks.py": "967e2c9a27953352662cf953be39da4badb8c815cfb3cf8f27df9f0ac4b19078",
+        "tests/test.sh": "ccc5afc6b9ec4685b50c86f60a5258ac0782aab2eade780cee76c72e7feabbff"
+      },
+      "split": "train",
+      "task_id": "2042_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2043,
+      "seed": 1925183718478391241,
+      "sha256": {
+        "environment/scenario_data.json": "a693f83e94347bd256f2ade281f13137164e951c6cf9dc1d27d096c47da1f8bb",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "bdf2dcfcdbd448d9386013eb7e2820efe16b5719ad1b302a2538c2fb1aa77c1a",
+        "instruction_public.md": "1d456158e9413ad6e0159f30b2802dd8b4485e4afbc344e4f62fbd720960ad56",
+        "solution/optimal_plan.json": "425834e303048101036084851ee8432ba55327e3f5e01d5d7203bf6fb9116586",
+        "tacit_policies.json": "435cdfd9e0bb5e94ffcfaca1323fa016bba67d1347983f51594d04c708298e3e",
+        "tests/checks.py": "80666a2bd901ca472cc4ad3047aa7bc7513e26bf78eabc7af1e879b61add0f97",
+        "tests/test.sh": "3f9702870b4ae7ade4388a522ed6b4649882abe23575a352444ab47182c5a6d1"
+      },
+      "split": "eval",
+      "task_id": "2043_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2044,
+      "seed": 8777237711263499040,
+      "sha256": {
+        "environment/scenario_data.json": "4302e3f863983a0bbed7933438f985d7f229a4d085a225a55fc8b7bb2ebcbc77",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "28d917f2b73d49460016b478deb51e848940078a26e8fb4d1ee90ae5bd1c5a14",
+        "instruction_public.md": "918086972ef45bc5df6a3e600efdb4092e1edba1fd63572e8bbfb8f04ed641ec",
+        "solution/optimal_plan.json": "8d84b752f12c258fdd34ebc3f126c02340723e90a7d2dc784f15677f105e2591",
+        "tacit_policies.json": "63e67f28e5ca487ed6fb7e7bf3326b237cb19769c355a3e7ca47d33088436a11",
+        "tests/checks.py": "b31cd7deef3c2d36908f2df17f69ac38b2d9d1fdf1cfec0542e050241a25f330",
+        "tests/test.sh": "c56c7f631faa8cff24c3512719304e246c222862f6c43c429a184cc180f7d356"
+      },
+      "split": "eval",
+      "task_id": "2044_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2045,
+      "seed": 6444320598038720835,
+      "sha256": {
+        "environment/scenario_data.json": "eb5b113a31fa7b41ffbcd094f4240fddd4c7d2e64ef09d0dc38bf7f02d3b5e04",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "3c04a0ee48b3c31ac57327502088bce056ffa8e577bbcef145426b0dcc8f4d4d",
+        "instruction_public.md": "b8565134f0b8266807c799128a96e2bc060538a2590b8cbd18b1a7855fa0dd7a",
+        "solution/optimal_plan.json": "cd3ac41b66c60664751ac4be4996e5e0d52095df573cff0f95cb44fabc1caca0",
+        "tacit_policies.json": "778eb15f6527420e7d3d52bf2fc646e04a6594f1f78fb93dc8f9b42944d97bcb",
+        "tests/checks.py": "f3669e20e88d7f912c7e01674c764be5616abbbfa3efd29b9f0f974e91e89836",
+        "tests/test.sh": "51a9e7061a232c4d46a935f0ca67369a5a982daa6e8b9b906018cdddb5820c9a"
+      },
+      "split": "eval",
+      "task_id": "2045_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2046,
+      "seed": 771326892231547217,
+      "sha256": {
+        "environment/scenario_data.json": "ea2c80af8790971d884651a12f017fc46addfb0cad2a93c85c454a598b880c14",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "acaeaee65f56213b37f73a701ebd6fbb390259fe31048d1ca5751020467fc7f9",
+        "instruction_public.md": "cf47094cf3d6cc8507c1cc59631cb2022757e24ca76c62f142118fa3e4fcaad9",
+        "solution/optimal_plan.json": "0cbe86ecf9021805d79cc72a68dc488a10879ab8979cc35e0a893b15f8ad9329",
+        "tacit_policies.json": "22000d3a470c629f71aecfbe9923e3f6b7959d0ebdc38c375c010f68059d77da",
+        "tests/checks.py": "c3b5f0606269608f40c321f9ad73ed3fd32b75a89d6f9f18d29b9ae3f344bd81",
+        "tests/test.sh": "c3a538aa7d03738d107ab4ffde29282bb20deedb5c5081a9fb7fa7e33662beab"
+      },
+      "split": "eval",
+      "task_id": "2046_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2047,
+      "seed": 4864623127789879259,
+      "sha256": {
+        "environment/scenario_data.json": "51980cb02b2b2a30a7739832071f77bbc70cbb408a25bc0aa56d00868aa460b8",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "64ff4b25506137c3cb9ef154837b38fc3b3c47ba6a695edb3524e58f0862d247",
+        "instruction_public.md": "47a166be4125130944b85a9ce7facedf5407a4c712a87a6abfc4f537e759158e",
+        "solution/optimal_plan.json": "67553f96a999d14e58fb3683536eef416c6e6a2a9a842906fe1d7eae137f4781",
+        "tacit_policies.json": "780441d4ab06bd06d34a5480ff25c9b37f31a46b843edb17a8dbbbde6dc4a2ee",
+        "tests/checks.py": "e37b9adb033fc4bcb14bccf78971c5d9fd422a49f3c87e8afaae9ecd13ec864e",
+        "tests/test.sh": "4e43046e47285cce692a481493d5bb0542bedc922bfa014a0db0f38e5fe46bfd"
+      },
+      "split": "train",
+      "task_id": "2047_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2048,
+      "seed": 1479774552695732440,
+      "sha256": {
+        "environment/scenario_data.json": "21cb89ab5be1ccaab322f4e0ae474bf7e7b1835ac7863e34e75169c38b022caa",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "2c6893deb78499d450b3d7667096d656e83dff4c3806e289ebc506251c222648",
+        "instruction_public.md": "cb53b7062d2c287c252039e76637977aa4484143e6d3c31832b1b8e38a1ee387",
+        "solution/optimal_plan.json": "e97e3c29de64d5f2569787931af536c0cdccf6c5bbe0f99f6dec904b6aac2957",
+        "tacit_policies.json": "84bfcd833aa91438bfbda420ab57e9ef3bb6dee7734bd1a812ef8273a9308f23",
+        "tests/checks.py": "53f1925075d63d76934dca581b533af723e0efef09c15f1c4602522d0ea9fcb0",
+        "tests/test.sh": "95bb6166f81dc6900c7e32b5de81b98d424dc35cda866532dd1b4c35ae4afbcc"
+      },
+      "split": "train",
+      "task_id": "2048_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2049,
+      "seed": 4607343442516459835,
+      "sha256": {
+        "environment/scenario_data.json": "0fa37a26155b33fe2b0ad5300a05ce3f0a12e11ffeaebd0e8c8b179642bb9280",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "51100e89247ba101a28f4045de7d4b1d8caaa448e27b9a116d19b83f3c6c54ce",
+        "instruction_public.md": "3e98e01cd1f14bffa37ab1443dde41ba4b6cb6262016503802e5472b151a3d9e",
+        "solution/optimal_plan.json": "4e63d85a19d39a9cefa718c1fb1ef78f6d4d738b3c6925e0430d2355320678ca",
+        "tacit_policies.json": "829d0e1d113fc638d83920f3687baef15ba9b3289e8fe0d04a08a1f255ba4ae4",
+        "tests/checks.py": "d09380ee9d36067c74a456ef764fa5f433affd3df6ff866e7f10daab94913656",
+        "tests/test.sh": "e20d4e6c3905c97060a606e6efe736fd1bf47e7085dd05261627e28b721417a0"
+      },
+      "split": "train",
+      "task_id": "2049_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2050,
+      "seed": 6328184789077848767,
+      "sha256": {
+        "environment/scenario_data.json": "a017a89631ba96ec8303679405c7d63d17038df6a9268b3d504e7a8fe9f1cea0",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "5c5d78f0c30408e00e1b830c64356c5d7478e46b6b3f3aea52e09bdf3b1b26e0",
+        "instruction_public.md": "33faaee1661c07ba157f5cfce32cb828e8e2f06225ab8ce0d6ffb58872fbd43b",
+        "solution/optimal_plan.json": "6fe7fa9a7cc1d879e7ce66a9f271f5feea2bb0671b5ef7222d907c6e68b6f257",
+        "tacit_policies.json": "6da38ffe73fdf35827c611917e6e549d5f55509546e5bcd882b63f278afbf54a",
+        "tests/checks.py": "4b6f63728513824547081003ee10de03d2e98cfb24d054774bcb5a22a7649188",
+        "tests/test.sh": "1e84d4dc52dbaad177f75b9cf59752b80c3d99a92e45087ebf1e9cc9622b5027"
+      },
+      "split": "eval",
+      "task_id": "2050_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2051,
+      "seed": 4863666544627828180,
+      "sha256": {
+        "environment/scenario_data.json": "e081d2b273f8f41ce921d9767bb132146def03034e92c2cd797dc6e6aa9459c0",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "638fb1eaaf38d2784c8b21f73c66468be13121ca787753e5d6a9b6f37a0569e2",
+        "instruction_public.md": "2af1a583e88fa00f4c90447c680b844596d5e645626becb39e49bb45aa09f85e",
+        "solution/optimal_plan.json": "13c5e26245e6ce29a70aaa4234161db08c7fc8c87e8573fd554f69fae71939ee",
+        "tacit_policies.json": "2587ee95aaaa854076634c1a720cb53c18a703cf16c899d1b98bee9366a0fe88",
+        "tests/checks.py": "87cc9806b49f291adb4e7fac1516df3d4e2a1768afcf62c266f1a105b264ebfd",
+        "tests/test.sh": "90e313cf03bdabbedf38e2c70a1bb54bc7a1c7d87dfe6a0d200602b22de04dea"
+      },
+      "split": "eval",
+      "task_id": "2051_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2052,
+      "seed": 165870963154556456,
+      "sha256": {
+        "environment/scenario_data.json": "be64c0766558dcc13f7ba16974b92acbb2dca461c40868dc5a27a111749809eb",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "c5a6ab59cb662801bcd6e6d8d686a2ccae909e10d928a00b8ac7dbcbdb7d2fa3",
+        "instruction_public.md": "ec2da6ae8dc70f2b728e258754a42741aa78d1ce67226edcd224cd37897f9248",
+        "solution/optimal_plan.json": "c92b1351c02911d68609cee423e152f8870bdf09029c13cf80ecec7f0f4e4d5a",
+        "tacit_policies.json": "871afd81b63e2d58112e7a9189ea9bf7e970ebabd02a76de3875e167ec1cf881",
+        "tests/checks.py": "fe22a2cef489a3bb830e702b20fcd57642028ea619cba0680e2cc24d1f129dd5",
+        "tests/test.sh": "de2bdc1955811e929936f91c794a473f745a4c2a55a2fe52f4e21262f6553bb0"
+      },
+      "split": "train",
+      "task_id": "2052_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2053,
+      "seed": 8402080882561056182,
+      "sha256": {
+        "environment/scenario_data.json": "b353b7fb5e1248c46edc20774731b20ac2744156e8a9d5e65a17721fc6d7a19a",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "59d4af0ff53f8dbf787116fd8d5cbad9d04e3d320fe0a7c141f755d0491f24f8",
+        "instruction_public.md": "5d0db2c47605c1dd0160c3496809b9f69b3043b1f6d5727bff99bace5a2a0e39",
+        "solution/optimal_plan.json": "4cef80cb00d77d0e1619fcaabea0448b9f3a47f1d8f92f43402bb3b22d8a4726",
+        "tacit_policies.json": "46894f6edfc05b2d397ebafd78330927ca764a1a1829ae1b614ef20f4bf03c8e",
+        "tests/checks.py": "698f59009e17589cac38df703bd9111c66c1c97f2332eda87a8ff3c4ee678429",
+        "tests/test.sh": "4594fb55f5450a0fb580dbf3b3a908df08b91ed097a4bd8ded5b9fbf949f0f32"
+      },
+      "split": "eval",
+      "task_id": "2053_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2054,
+      "seed": 7359678601461624251,
+      "sha256": {
+        "environment/scenario_data.json": "ea40dd9430406287d20609f9c0dfa50938bcdfe0c7a396e78f08c0e9dc4e9a80",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "81594b406580171e5460cdb395566bffec8621c9d18c0ae411271d132060f034",
+        "instruction_public.md": "deb61e09ec8ed12af502bc66331fdf9b1f08d8c12fbd1f9a22c8ebcf83d1dd11",
+        "solution/optimal_plan.json": "7a289b68b6842267fe6a24ddd6a369f7cdcba037d3500a5ea037417903e62572",
+        "tacit_policies.json": "70f34a7a7c07e1f3bf3bacb2d841cd82e3be60fcf54fa559b7381a7a5bdcf115",
+        "tests/checks.py": "0a1376a7e715fea5e1263ca8417cd7cedd8f4473aca7dddcd1f2f79bd6af9dce",
+        "tests/test.sh": "8f10992dfcc54bb18f7a7fac55e9492a15f706194bd41a9c569147f4f3a5bce6"
+      },
+      "split": "train",
+      "task_id": "2054_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2055,
+      "seed": 8885090286141131457,
+      "sha256": {
+        "environment/scenario_data.json": "523a03e095915f04adff05943307aa5fcab2dfc38b9f10acb609fc90824a73be",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "9d65ce1223def0d2032ee91fbcc99dd2fb248c3bb28e3ad9ddd315ae5ccce71d",
+        "instruction_public.md": "ef6c87758325fc9635358bcef5f4c4574d726aea130e3ed350569e545629f259",
+        "solution/optimal_plan.json": "ecd12b7e99a5df20bc0ffd1e415b3c7a0c8d26f24ca1e784e4a946a850d48c1d",
+        "tacit_policies.json": "1a8e7aa8c420387a4a9621538bae64125f99a9e5e57710afcb5ce19346489efe",
+        "tests/checks.py": "8f25e2f48eaa2016c331717dc334e94d49d66db2d9e966c7134025a3a2c7a86d",
+        "tests/test.sh": "827a3ecb8f276493fed8f9708a1c8eec551b6875e342bb754541dda986212fec"
+      },
+      "split": "train",
+      "task_id": "2055_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2056,
+      "seed": 5010009058105993005,
+      "sha256": {
+        "environment/scenario_data.json": "a2b96123fb866f3f10b71e515273d1ce423caf3de22408797b20930cec40dcce",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "1d602c9fdb349dd2ffd4571d10dca7ece3f04b28ac7509baa76caa7ca6493ec4",
+        "instruction_public.md": "acbaa8d1b6a84deddcc686829f909e3dfe04f47bddd8e903d8ad8953f1d3bda5",
+        "solution/optimal_plan.json": "31f448e54b33b51206280f9c7662f5883cd0a3db98791dd3ec7ee7d5561ee7e0",
+        "tacit_policies.json": "5cd6cccaa9819aaa909015f6eb301ad8ed8b60046d994a0df68a2df86060f486",
+        "tests/checks.py": "93a030fee847b059855d5d60d4c4a071d05c761b5eac0767eed096d9b8545138",
+        "tests/test.sh": "e05fce6f815df797bc3764744d833b2180df1e2c13d5436744b7f86443530911"
+      },
+      "split": "eval",
+      "task_id": "2056_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2057,
+      "seed": 1267302552057348643,
+      "sha256": {
+        "environment/scenario_data.json": "e3dbb9fe4db17c16950d09cde52ccaedb354c4b1faf4f4d9fa27bc68ae9088c0",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "8680995f9e1b3da5dc1ce1b64692d1fe41a802a2f7b36ab5ada79199af41f8b3",
+        "instruction_public.md": "424da6648db954eccaca759ee1e3beb5eae3f97f5a09609d92b00b5a1cb6f8af",
+        "solution/optimal_plan.json": "b263c3d69008338b89f744ece8197f7857366e363f6e4bce30a95859161a7e21",
+        "tacit_policies.json": "57e16c639e8e3cec5dfb7ef72f9ba11ee2861181874f7a506359020a1672afdc",
+        "tests/checks.py": "9e4df3bb4ba30334293fd2b8b1f7a3957f769cbfd8039d1f9f2f4019a801b39e",
+        "tests/test.sh": "7c25bfe5512a56c71cc23225ed4fb0971be9712f255340990287ba8e0907ad81"
+      },
+      "split": "eval",
+      "task_id": "2057_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2058,
+      "seed": 5747830979083500837,
+      "sha256": {
+        "environment/scenario_data.json": "07b52fc94f26911ccbe541f07a1ccea2de9346eb34446d9066abbd9d02e25dae",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "94030d63168a2fdfe47908b4464a0460ed2bfc989e906a4165315c8448fcba2b",
+        "instruction_public.md": "8e029a651fa5701e1c90fdf83c7b126d282197973a4bd8b0664bb78c92f57910",
+        "solution/optimal_plan.json": "ab92434822958b7a32f065b260b62b0dc20cb77d5a15c0c25f8500ffb2ebf800",
+        "tacit_policies.json": "d132e99b7308f57ac066c63f941d25a66156c9722567ff21d85bc22efb83ebe8",
+        "tests/checks.py": "b043469927da49e0a9ceb9248a8f897436ccbd184c754809530147e3d92a1824",
+        "tests/test.sh": "64df3e250739bfe6512aa6728abcf14a589e459336a62180370a9b4048bd8343"
+      },
+      "split": "train",
+      "task_id": "2058_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2059,
+      "seed": 4750015025272054811,
+      "sha256": {
+        "environment/scenario_data.json": "bd8528e587bc7876629950be65b9c838c42848afe41f94c4bd9f74d09fa88c8e",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "3a3a151de2cefaa84198061df3478a0ac826dc5702df0881cb9c56f7b4b28472",
+        "instruction_public.md": "43edde305d47ba5ab411a9ba299fefb0b26f85e962336e505eb43189de8b8dec",
+        "solution/optimal_plan.json": "2f7bc197a4b2283d1da2f8b766c2eb1a10ec1953a078b2c2baee06eddcbf8109",
+        "tacit_policies.json": "e8429602b647299bf54f0020f3cd6727c2d4f20a8516c8ddaed1ac82609766ee",
+        "tests/checks.py": "e909b2064e1a03c92a83909fa211c1acda60d7f47878163450f8a7beb25c9c25",
+        "tests/test.sh": "5b722e29e5bd1c1ce442d03664bf073c1c7760905d7d1fa46552c833b6af1c12"
+      },
+      "split": "train",
+      "task_id": "2059_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2060,
+      "seed": 2887311552897979504,
+      "sha256": {
+        "environment/scenario_data.json": "69a212951aa2bdb4602509190522a8eb9c90a55bd0c30a77b777a8bb14f5f5a9",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "0a1e30bcb159b50e0879cfb69b69e6d28d5fbf270d5ef1d6199894a190b0e2ca",
+        "instruction_public.md": "619e28bb4470d9d28d02697db302e7e57178b6a2dab478dfbda156eabe6dd52e",
+        "solution/optimal_plan.json": "6411a12eac64ef6d04fd168bada1fc290f999f2247cc91961b9905c30527a360",
+        "tacit_policies.json": "b064698aad41ea70ea089a9a73be056ef357a4cfb5ca0edd66fe464245006645",
+        "tests/checks.py": "02f3c03b6f9fb13d0fd6802ab3c19f827296e530b115aa00b2e2c1b081478609",
+        "tests/test.sh": "6d815ccc7fa890c56843f4f4604019e6284957f7c81f557bea17f14e6a24d46d"
+      },
+      "split": "train",
+      "task_id": "2060_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2061,
+      "seed": 8342683338466145987,
+      "sha256": {
+        "environment/scenario_data.json": "bf817c6c03e423c902e054f4777ac86813d9048c607fed13b47e6bb6697df903",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "eedb56c350c203e348329841c881b777926e621be1df4eac14f992e8473977fc",
+        "instruction_public.md": "42981c756c6f4128c1d839bbaa4051307e009b64884fd6532af1bba827ddfc68",
+        "solution/optimal_plan.json": "5854f63c1ab32ebac7797c9dc337030c84771b27b3a147ba8f554d8adebb2408",
+        "tacit_policies.json": "0ae5802a527c2087b088d539c6c740160173c18467279281ae4e033b70eb8392",
+        "tests/checks.py": "a845262f45f15ddf0d9f3540c743a59f4ed2c555aab7ceac8df41b66c508fd59",
+        "tests/test.sh": "e61658c9f9f28eae097c575ef03d147812c560ce24a9cc00369970a7795902ae"
+      },
+      "split": "eval",
+      "task_id": "2061_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2062,
+      "seed": 2835277221248893456,
+      "sha256": {
+        "environment/scenario_data.json": "2366fbd4249e99392011a109ebe9a6728ff355e3e124d562f5d1be6a1e1ca496",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "f3f501bd0a82a5037aff4d07e53510b7f8672683da9c0bc23b0fbdd155000a8c",
+        "instruction_public.md": "6bc6b1714abc13315cc64c74e1c7bfbdfabc7c28035d3ff99d59629205550803",
+        "solution/optimal_plan.json": "44efadc2334b7bb941d13769086a4dd775f95aa7a8821ca48dc32e7401f8c68b",
+        "tacit_policies.json": "4e2e2abf101fda41770ba1347939762829a458d72540235442956068b5424c70",
+        "tests/checks.py": "0c82f32d1f606a3ea7558522e6e5cfacf0a8971808c2a35eaa763ac8a6d81a64",
+        "tests/test.sh": "96c065606d8623e3fae5eccb14195d2c08698347b0614de64ef47cf7af790846"
+      },
+      "split": "eval",
+      "task_id": "2062_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "upstream_ui",
+      "scenario_number": 2063,
+      "seed": 4719665149002332873,
+      "sha256": {
+        "environment/scenario_data.json": "4e84672e95d28d097e0a752c540a96284d2f07fe51ce6d58d2d25dfb54abff66",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "f1dbc6b281acd7a4b8c387f6f1272c2be301cc2908adf720f977ac68377c02c7",
+        "instruction_public.md": "29f2335fc1e2fb228ffec04f7095a2a9389d7ddf6db236a8d45a37079c6434cf",
+        "solution/optimal_plan.json": "b17da4270a89c5fae60285878f7c8db93224f9e3456c1a32072d069165a05c5b",
+        "tacit_policies.json": "9d787ead08809890464368fd0d79d91361f6b1c751601c864c1ad60c5ee4a129",
+        "tests/checks.py": "0870191761e3b2cf5a465640e4e9c16d6c99966bfc91cabe446c0cdddd2e33c3",
+        "tests/test.sh": "62b8953ce5de248c77d42ad3cbad1c7d2aee3591da70fd62db48e2e60ce0fe53"
+      },
+      "split": "eval",
+      "task_id": "2063_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2262,
+      "seed": 1279578728717176234,
+      "sha256": {
+        "environment/scenario_data.json": "ba337ea2e48e7d673b26db4e4c281eeb7536bfedd272e861fe80b9a890d24305",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "bde90a62212864ca8f5f89601ddd792213cc8fb1b2e79a447f35df8e6626a039",
+        "instruction_public.md": "2aff871f3f7063a31b7b6243f621e0c3147ce487ae11de6a5f073c6c85395043",
+        "solution/optimal_plan.json": "5d53ab57c9e03421a44987393588ef4fedecf189d0ee85d75cb9a4aa76c996a4",
+        "tacit_policies.json": "c7d7ac8f660a4fce82a406d34ddb0da8cb4707a305323df6007e83ff4d14f305",
+        "tests/checks.py": "d8b41052134e4ef21ac55520222c09a8f32f6d08a03222e065edd64d46ee215a",
+        "tests/test.sh": "ad418652afac73cd7a53dcd69f3a80731ce88e3f789c67fa62943b7dad11a581"
+      },
+      "split": "eval",
+      "task_id": "2262_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2263,
+      "seed": 2869258929205566188,
+      "sha256": {
+        "environment/scenario_data.json": "35d7ab6f96477f03fc7a60b4f5fe1e37ccb15814da27a3427e9a3eb0002a1998",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "009c5415b1d7464c74b844f1bba233786ea3c64969d272bf2fd0ee419cfaf479",
+        "instruction_public.md": "b69862498af1cca16a79842717a6891d3abd46438d52cc44d262b619e36cfc47",
+        "solution/optimal_plan.json": "8d2e75e11a4b31922d5c699cda7f88c65f531a728a3061d95ea3eba467e99844",
+        "tacit_policies.json": "516d2a6309ac66b4be1385a141bf5c6cf70392b75bde520acffc02f6a060617c",
+        "tests/checks.py": "728cd74af37fb54ca1e249974c5ed2ca1d257b8bbbfec4731e8bd6aba50f15a4",
+        "tests/test.sh": "33e033c6c071e8767b15d9ea0369c7f93070fac3d2f2abf5c31c312387d5173d"
+      },
+      "split": "eval",
+      "task_id": "2263_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2264,
+      "seed": 3870331664704023844,
+      "sha256": {
+        "environment/scenario_data.json": "b79dbbb9dea5986bde9c0b6851dafdc200f244dab16b9e60547d4df7a2866337",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "2ea712dce5d26e9e3ddd59df61cd6f12db5c2fc43a19109124749a03968fe706",
+        "instruction_public.md": "7bf94e8a37b5b68dbaec73a5cbd7b7ba3e8023d4947f4a23eb33005c29acb6b6",
+        "solution/optimal_plan.json": "1c974184e92ce3768a556cb394b102eb33c66cd3b8b78b8c4c562adacd84fca4",
+        "tacit_policies.json": "39c68973b6c797f0db6611ad9024d76e939555c44bf4f1012dd629ebe932493d",
+        "tests/checks.py": "c962b79ec2c19c93a98f9797f388d99f906a697c33f75b34baf2d8e2db621a63",
+        "tests/test.sh": "0e64096e23ab1091ac7cbf772e0550f0bcb77c31e0291f6584c9f8bebc2f0072"
+      },
+      "split": "eval",
+      "task_id": "2264_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2265,
+      "seed": 965805515621591494,
+      "sha256": {
+        "environment/scenario_data.json": "253671b961c2db860b921c1fbd04478808dd9011466e83385341b68372ede5f6",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "536cb5ddd1d2ba0e91724903db39e5495076ae3bca0b33f1893228ffcb3753ed",
+        "instruction_public.md": "054ec98333eccf0998d801096825595a736cc89639dc0e23d48553cbb90f8aad",
+        "solution/optimal_plan.json": "0f2cdd4b569183fe38cdc8f423202b4c9ead7c5bb5ce2478b155f04c17d26952",
+        "tacit_policies.json": "78ceec5a139c8b942c7c76b8c1882ba38b3ab1294bc2731141d00ebe40c84eec",
+        "tests/checks.py": "039bd8e7a0da13f515fb4b1e39cf6c2121f49e41d5addd25c739141592297eb1",
+        "tests/test.sh": "31c7b3ffc85368139e32718f380a871f0cc6f889aba1dcff9646b7901169bbf8"
+      },
+      "split": "train",
+      "task_id": "2265_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2266,
+      "seed": 7820632714106336781,
+      "sha256": {
+        "environment/scenario_data.json": "9ce2ea63d37c313f6432ec5dfe4b2ce2f1ad04daae04e15c058dcce504a8a896",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "d9f59a09445d6f18d19d83a67b830a6af97468526f94c05bc6bc6339c89762dc",
+        "instruction_public.md": "02bf4f6660de84c4bb9f66e68edf2fe0ea7e294245ec1dbd84011c96650cd5d2",
+        "solution/optimal_plan.json": "b3ed68451c3a7a8039198d4d645a01f8561bfa283e2671fcf4ef7dce9fbfd406",
+        "tacit_policies.json": "a28215b6855bd2e8ec3ea2ebd180f200a0b0f19aa83c3e7958c2d00a0ead7a75",
+        "tests/checks.py": "d16b0fddfdaafdca12fcc66f39c0df92d15e9b91975e58de41e27513bfaef4bd",
+        "tests/test.sh": "4ddf3e880872a060ef26b43f0e30833fd6fa18f9ab4b530dc0fa0f4a84602cd2"
+      },
+      "split": "train",
+      "task_id": "2266_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2267,
+      "seed": 2824228823411908792,
+      "sha256": {
+        "environment/scenario_data.json": "4aa0024eec30ed3448f37d97bc0122d01f9bcfb379fe358e330aa13836f58a99",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "a1e40083b0c2bb40b383a30b432542e142ab9e331b6cf40c20f30aaa0933fd54",
+        "instruction_public.md": "4150840ee877a703d99f79c7949d86057c93c3e6c4b17277229f6c7c660483dc",
+        "solution/optimal_plan.json": "894fa840a3f0948a0b44b08827fc456b8be54ec002478bd5a345cbcf307f4606",
+        "tacit_policies.json": "dc121e0141354e151c2a57a142ee4eb572c31c670c924eaa6f23edb2450d0761",
+        "tests/checks.py": "c8cf084c3f364e828f95f77274cbb3e380203c37b3b142117956d936d10f1abf",
+        "tests/test.sh": "a2927a7eb04640df63807d8bc4715b8fc847bdcfafe42917b59e453433aa6335"
+      },
+      "split": "train",
+      "task_id": "2267_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2268,
+      "seed": 168151697117667064,
+      "sha256": {
+        "environment/scenario_data.json": "68adcce29981cc8247055be8f2f8144b4a8ba4a43c67390d392050ba78480942",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "6a01030a5ab685abb3039f898cf88bb42412a8de8b1aa170bfbb2ea2943e8c6e",
+        "instruction_public.md": "c90871d7f06503142dcc8d887720abebacf6efc8516834003172b1747e9068ca",
+        "solution/optimal_plan.json": "23666c637daf9f43cc276f8523c30182ddab99571a5149e0ec0ce7d149894a1a",
+        "tacit_policies.json": "0f42d09c9fb55f15cf53a8c46f07c58df0d43f6f598f2b2407dd2f2069c8abe9",
+        "tests/checks.py": "a87a1609dc4743af0b6b17b9249d5c01815ea0cbb98bbbdbd521d75d6d88a790",
+        "tests/test.sh": "53020a58b94f18ef788d3258c4ce4bbc11460c7375bcba08bc617c0d801e1dfb"
+      },
+      "split": "train",
+      "task_id": "2268_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2269,
+      "seed": 652494851087702869,
+      "sha256": {
+        "environment/scenario_data.json": "bd24064c521ffabdd8763ea9bcaec9a3782306266743a96de801ff813d296f0c",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "08887bb11f40e7d7ac39c07ef45e4754b009c440654be7b785ef0571ab335d51",
+        "instruction_public.md": "28d5ec0dc23ff787eb36382c74a85c88f06c284b81f716189df296e58ef13fd1",
+        "solution/optimal_plan.json": "b768d4bb966ddf1804778ed4fdbdd50db61e77ee8cf58a59e9a6e37408fe4d69",
+        "tacit_policies.json": "4cdd085097dcab06a456fe771783fe6a32c7e849ffeebf035408dc8e3a2f3579",
+        "tests/checks.py": "d14101e62fb90a71c992d61372b530a76660bf30c09154b3ab496f81b4981592",
+        "tests/test.sh": "5108e03870e4779024de692a72c24e5b2a36d1d89129c7f11369fd1e9adc8c62"
+      },
+      "split": "eval",
+      "task_id": "2269_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2270,
+      "seed": 8337124969743690290,
+      "sha256": {
+        "environment/scenario_data.json": "ef61d82261731a62cbbaeff31e5144196a09eaea510c3d3a0ea1a4f311b7ef62",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "4268a4f16e56526739c6231048f5655c7b188c66cd67dc74f4bab2f8e227400d",
+        "instruction_public.md": "f611b2e58a80ff971f20348bf8575463ff9aedd7b011c954ca5258fcb41dfb05",
+        "solution/optimal_plan.json": "29f783f01f40957f37cf2ead1f7cc266281cd13e8d32dde5a314755ce8be6819",
+        "tacit_policies.json": "293e1a0745346239566958bc0065f2ca862cc718a50809364df84a09ece98a30",
+        "tests/checks.py": "11e88614d37197c207169d3c23d4a075a93c78de4d12b4bd379959016c45568b",
+        "tests/test.sh": "433675e3fad4ac145405f8160175db3d9887a6c0424e9ae0ee10f5d4ff2c17f8"
+      },
+      "split": "eval",
+      "task_id": "2270_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "upstream_ui",
+      "scenario_number": 2271,
+      "seed": 1928316172470361927,
+      "sha256": {
+        "environment/scenario_data.json": "fd191e534f3e549493a6a0100995f4f442622b72c28f00476dc86c28bab6be76",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "34ed0f725c5ff3ed1c73da2e7a534fd093d7611025d1d240faca6f459950e3cf",
+        "instruction_public.md": "934a53f686cd4cba65805031c0d1b71ba9d51ce407d40964c21632ac4b2cf4a7",
+        "solution/optimal_plan.json": "c13dc438a7527c17008038dacf6070e100a58e5eb29bebec534873d1e42b1439",
+        "tacit_policies.json": "711692814598218a746f918f125a0cba57779b15e8741d03bd33e4a255182c9a",
+        "tests/checks.py": "f76eb68a701b448a7a695b8b721d9ad2195d6ffc05baec0519ad9834dff08dc3",
+        "tests/test.sh": "63607d8168ba5d8e7593146cf40662f4088d28ea5610655d436154826a33af07"
+      },
+      "split": "eval",
+      "task_id": "2271_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2300,
+      "seed": 6908511015843361760,
+      "sha256": {
+        "environment/scenario_data.json": "4aa790053a43878747f50332c11798d70eea1baf09061a6ea90c02733e07b97e",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "760bc1b2d30cc74cc799f4bf7ab2e66e95ff7c3b9f159c7cd6ed287323f6d29f",
+        "instruction_public.md": "a0ea0c806734539d54065efe41d4c66c11fa6e550041b274278f6fa2b334239f",
+        "solution/optimal_plan.json": "efa541875b1217f5d9c4499659db81093bddce454ff1e1aa490d8cb330b2b996",
+        "tacit_policies.json": "3f7a5ad009ec6d64275ffb72ff3973a49c605fb2d801b27c0cc56c469f9090d4",
+        "tests/checks.py": "0978ea90828bb4f3194b91ad642625888a352958e877447693a862bcba7f1dd5",
+        "tests/test.sh": "f04c262730e7268bddc8d02a619cb5d9c9a09588e606345470c2eb6757aec2cc"
+      },
+      "split": "train",
+      "task_id": "2300_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2301,
+      "seed": 2408692330022256064,
+      "sha256": {
+        "environment/scenario_data.json": "9dcef39c977b2ae7a277c8ae16351d646405bf38574323977b4341d370a4bad8",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "bc1389050317604d3be130a86732847dbc4d3616e05fd41cae17dc5f2bd8816c",
+        "instruction_public.md": "5dc807ff80b3a1328bbfed13d48e9f0c2096cf8bc4e5d8590d64fb3c66ec90e4",
+        "solution/optimal_plan.json": "bef2664dc58bfd96f2924fc0b944e51d4615ec544a2a64194de31eeb5d1999c6",
+        "tacit_policies.json": "94b5b17a02793bf2aa5fc8bdd415263e7a468f4a6314dbc2abdd5182332f89c1",
+        "tests/checks.py": "c87c43dd2a82470c7f72327570e1d32216077fb12255cc6521cb7b3b1e6a4ae3",
+        "tests/test.sh": "704ec4c9eee417fa3f241ddd33d4d9817ac5a80e478cd282822801919bd6c6e7"
+      },
+      "split": "eval",
+      "task_id": "2301_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2302,
+      "seed": 3233393455246253506,
+      "sha256": {
+        "environment/scenario_data.json": "035fc4abedbc26053dd1f3cefdc89aa8ecabe94ea80fdee961c90421fd989a00",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "6118dd2c490941a0cabf0ca0fe94d320c18ce83529bfc4e1e9aafd9421d78ab7",
+        "instruction_public.md": "f74dbd344ae02460f560a244520433ecd030dbc631f5e63521043bcb1a71221f",
+        "solution/optimal_plan.json": "480b819dea15c04a2cbecd7a87994ac33e493b84fa5de68155c2edac1086e29a",
+        "tacit_policies.json": "3d103a044fb64338bfe2dccb274756223829704bea540f515fa3c096433c2f31",
+        "tests/checks.py": "7c23f468698377399faf79f8e830ac854e9eb2408265df8be7c871abfd0c5091",
+        "tests/test.sh": "b067c58e305ed057532249d0643217cb4f70f88be2db72084a76faee28afb2fa"
+      },
+      "split": "train",
+      "task_id": "2302_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2303,
+      "seed": 1761285000852073836,
+      "sha256": {
+        "environment/scenario_data.json": "717486cd65efda1c6ec1d5c73015c785151158dd50dae66f0f9a48d6b95c3eed",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "12508323f0ea2aa9c106d3d0ac97c8c8dbd91dfe7624f559fd56bc6d0e8bf3e8",
+        "instruction_public.md": "3ba67be89a1bf33486d2dd7b6868a58b076d371202c69339ce27c191c3033ec2",
+        "solution/optimal_plan.json": "52998e5b817915ec0b694510b53c2e18c5dd59b49d16126b4457a161c53e0ec7",
+        "tacit_policies.json": "55c786a3106149f378228a63b47c1c4401b43bb8aae0d237d4e5d52188d2dfd8",
+        "tests/checks.py": "783584e8271037277f21e654045e6b519889e73ee1242aa2899bbf74617d0a2e",
+        "tests/test.sh": "e16c4011931ea4208c589251a6a4a1afda5dc5dc92e747b98d57f6516906df6f"
+      },
+      "split": "eval",
+      "task_id": "2303_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2304,
+      "seed": 3233907569513019850,
+      "sha256": {
+        "environment/scenario_data.json": "d755dcaa7690bcd1fbb3b04f646bf9b2b177203618cfa4a9240be40490fc5dfb",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "c0ea680d6633b6f0ee2f9591fdf9aee6cb2fb4de44d3726a3ad95a07bdea9b0e",
+        "instruction_public.md": "566c05f721e1383dfa1517916fdede32453e040416f3cd7859d1864e77440203",
+        "solution/optimal_plan.json": "f855bbe90c7fb646007c1d6e2c9025152d109ddf4cabab06532074f9ac1cf0f9",
+        "tacit_policies.json": "2829d2e72b89b039fb51beb1f1b4f8c514a56c1936df5c19f9ed9e972cb05d19",
+        "tests/checks.py": "e134c8887f7d7c96bb52867dda83e65760d0a83cc4875ac980f62e79b1c02458",
+        "tests/test.sh": "bd444fa60651b9e674421a805a3435aecbb0c226412a347756d782885f594899"
+      },
+      "split": "eval",
+      "task_id": "2304_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2305,
+      "seed": 238568520297486927,
+      "sha256": {
+        "environment/scenario_data.json": "0e282cc9feb71cebd04e08ea65877d5ca9e727bd35797693a5315c35398fdaea",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "2bad94e0258e1a3dd026286935529db465e9f1bfc620c7ab89893888e006de0c",
+        "instruction_public.md": "71cc81afcab8a40c428971dbd7a8baaad3f156342b6152271cd206ed8e4db8d4",
+        "solution/optimal_plan.json": "513ab7b83d28c257643d61e2eda362e395facea257e5ebb9bd17282bd1138578",
+        "tacit_policies.json": "c7fba7afb9ea380dbe716b3282739317d4076f32bea060d5ec38f2ab84f69c63",
+        "tests/checks.py": "19774f23a5c59819e3a962580d9714426e327ad7b91e9b94152976caff36c626",
+        "tests/test.sh": "13506348d076027577b16727d90456ecf248fdb7ba80f65048562e867d3c7d62"
+      },
+      "split": "train",
+      "task_id": "2305_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2306,
+      "seed": 2259338500559116225,
+      "sha256": {
+        "environment/scenario_data.json": "3444dbd4ef1f353a3519769ed05650a6e9c15ff45d64aeb75514272efd37bd24",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "84d96ed2394385ee29c5b4f48dbd0a275e7887ff3866564067ecbfea1389f1ad",
+        "instruction_public.md": "e37092d0e230914f2b999e1eb015ee6cc1d5a40bb7f40f8d06c43b03a41c7c33",
+        "solution/optimal_plan.json": "6cbd8578b101cb3a7372b6b2b3a71567d3a362cc322bcd28946fa35a600bd36a",
+        "tacit_policies.json": "e08cc61cd1c35ea2cab13aebbfb6e1213bd2b4a835496fa29cac12ec791c1dc0",
+        "tests/checks.py": "2cd8e687ee089d0cb5ef679fdad692b5f1308f2da8775c39d3bbc839701eb4e6",
+        "tests/test.sh": "d40dbe54986a5ecb7b0e85490f5724817751cc3c334333158edbb5d04b393bcc"
+      },
+      "split": "train",
+      "task_id": "2306_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2307,
+      "seed": 7118548303684565337,
+      "sha256": {
+        "environment/scenario_data.json": "22ee3eebd256ed094635df62d2896b5a06e22544040d484bd1ea918ddad0c845",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "0f229c60a1f363a782ded700786ecb646910603beb02eec02abbfb0dc19418e3",
+        "instruction_public.md": "cdede553babeed09d7aaba109b1fd7605b6487806303cfb931e56e9e360548cc",
+        "solution/optimal_plan.json": "1126318019eb5747b042d6d47e22f26893c240d951a14e982dd39b96f2e3d90e",
+        "tacit_policies.json": "628bce88eea76e6dca73cf18e705edbc4386bcea47516adb479aab9aaf9ac9d0",
+        "tests/checks.py": "cbc142adf941d780d34caad670feb943b92399d9fb5de415db987ffa4274ead7",
+        "tests/test.sh": "f0c62cafecdcdeb8e5d72c04dcc5d94f53ca80e86dad808b5f680757aa4778d8"
+      },
+      "split": "eval",
+      "task_id": "2307_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2308,
+      "seed": 6354501132673542411,
+      "sha256": {
+        "environment/scenario_data.json": "a9457563f15eedb2545df4292f18a4afff9073c766924fb1e9affaa030ddfead",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "ea4c8e7de230b47f075add55f971f2fdb058bd03a0784256f0c751688b00f541",
+        "instruction_public.md": "2564ef9d0ac8e34532d7dbe2d615d1662710510df9184205add5ca26c95358b5",
+        "solution/optimal_plan.json": "4f84d9ab998f2e56e3a8fd73dd389190c83a0e8db6080af4ff53196b4b82b781",
+        "tacit_policies.json": "b4dd856344dab97d30bdcc81bdd4f858644552520378fbcec074bdbc9de2dcb1",
+        "tests/checks.py": "bb3db5c6050fea317fc6deffc044102c0c0e7f1751a7e64627b0511310286e75",
+        "tests/test.sh": "2a4e76b97518c0db715f34c6cd9dcb5d0f6fbf15a3d32e529f8d3489248fb0db"
+      },
+      "split": "eval",
+      "task_id": "2308_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "01_buy_only_baseline",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2309,
+      "seed": 210781180861403931,
+      "sha256": {
+        "environment/scenario_data.json": "3dbb917a86ae3255c4349225a25f7fdc8b2359e61178793765272e2b885472ed",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "acf2d7aa199e188083fda34b7a1197cf2e1e444ed31cff3877ace792bd4ac18d",
+        "instruction_public.md": "ad46e54a38f29a211b475bd939d22191a2576770ff94c3020d457c1d084e3f6d",
+        "solution/optimal_plan.json": "666aee47ea301116fbf76aaf168a8f0ba54e050aac1e7d623a9ce95341049a94",
+        "tacit_policies.json": "9343e90e5e6a306ebdb6fe60b9b90cd6fdf00be9587e9afc3675a0d3cf595b68",
+        "tests/checks.py": "d0c0d349833145f5d426fd9b3770ff7b2c64adb162abb03433db21fe163bd707",
+        "tests/test.sh": "812280065814ce44503418a31486df8188420ba6301a476c4ab7dd1e2354ae4c"
+      },
+      "split": "train",
+      "task_id": "2309_easy_01_buy_only_baseline"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2310,
+      "seed": 7828041578113666011,
+      "sha256": {
+        "environment/scenario_data.json": "43745fd5fb9a56ef0a43c7aaea9df68128b4fa85b2386ebd6f52e6fafa098b7c",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "186275ded6f086ae6ce851fe617dc21ee8fcb9236e74c75c819841e52a1c92e4",
+        "instruction_public.md": "6d461dd1f9c610e0c9f705f5d17d9e9c12e8cc3fc6e9e44d640fc46e36357e9a",
+        "solution/optimal_plan.json": "9b567d34192263c032b6d6d07ed6f36d6c0ae4ef2a0c1d19045d5e8b5be315af",
+        "tacit_policies.json": "8209553248266d37b6c7c5e83294b30db1014df6c3cac7ad84257d290100e563",
+        "tests/checks.py": "2778873a81907a628b972a41e9c9f23e8c2b7f4876fffae8a832cf54e3220f51",
+        "tests/test.sh": "982e3d16c86141f036eaf7ffe67df30a1ca7c6266f2186acf9f1918158db2534"
+      },
+      "split": "eval",
+      "task_id": "2310_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2311,
+      "seed": 7710829712376772225,
+      "sha256": {
+        "environment/scenario_data.json": "39bf6885640b318cfab34563be8db5a4e83ce82575fbd237bb2ebd6b2a9bad0c",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "55b55cb8db0eff6df0ad3a91179d80c349dfa11fdbd845342d905836929b4c38",
+        "instruction_public.md": "2f6268601530b8f8871fcad3c7e82e80e6a2595cd52099584b04d114c1608078",
+        "solution/optimal_plan.json": "81cb010935073ac21aef010f6c39106b5fe8a2fb2a915f8c55b98586cc0e8a96",
+        "tacit_policies.json": "628c4a48eeeaebaddbc99a31fb783ef8b0d7460858a8c695f8b050073eea29dc",
+        "tests/checks.py": "738e7193d2ad0a19bb5ae53fbc2962f6f75ccad3effb78b8a1f84f8b5aaa3daf",
+        "tests/test.sh": "3d670ced2305e0889107f6743b9c7fd76450ac01572f556fc6960403db8a01b0"
+      },
+      "split": "eval",
+      "task_id": "2311_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2312,
+      "seed": 3324624363243430319,
+      "sha256": {
+        "environment/scenario_data.json": "d6e349783339eaace0fa2a2c258bedf67fa11f4fd70cabeff5baeef49267011b",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "79a784e905a2afbd5d060643beedd45693763519a64ca0e599d17c12deb01375",
+        "instruction_public.md": "6d1cda4494e19ed5de124a7483493d2a9588d6479d6845d39ad840014ec5f0e7",
+        "solution/optimal_plan.json": "7f0e4ea78fc23c8188c6cda0bdcdb8fe893b96d7ddf04f2f55e2a236581ed399",
+        "tacit_policies.json": "cc9f9d0831fa1b63f6645d8928f83de62caa09c4784c7c204d551960ff7efef9",
+        "tests/checks.py": "a7bc0eee33b2812eab1cdbc3dfa8dcb57e00f577176174ed19d3251209e2f190",
+        "tests/test.sh": "5a39ef8bd7e1e9056b7940a15e0416150cd6be06c3dfd33fd18dd084bf7f0dc9"
+      },
+      "split": "eval",
+      "task_id": "2312_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2313,
+      "seed": 692916325861612195,
+      "sha256": {
+        "environment/scenario_data.json": "6582572a96569e383eacb4e7aa50d2ae1b56ff5571b9478b1e5673af402eea48",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "6f9007ac22c007d7779e66a8a08e964a1be06ad1ab990771b5b0f500fafaa2dd",
+        "instruction_public.md": "d7875c06fc3f53b6258fb754907eb233a8506c4d7c192ea119cb98317aca70e2",
+        "solution/optimal_plan.json": "01e36a7ddd1801784be60a7820d5391c33af956104e37a55c899feda5fd5e1de",
+        "tacit_policies.json": "2381e9cbba66ec7478b73f72092416f0ccac7b8d9a4d07d05714fade815cfdaf",
+        "tests/checks.py": "575ba43d5336e87819a9e946d1d6b51bd3f7e67ff66318a73845b13693285263",
+        "tests/test.sh": "70bb328cecb869c80d28751763f7d19c412e40b2cfc38671190a9813c029e46b"
+      },
+      "split": "eval",
+      "task_id": "2313_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2314,
+      "seed": 8829137397307676941,
+      "sha256": {
+        "environment/scenario_data.json": "dcd457e0c0fc382dd0d430a39b693a16cc74938b9f9d5a93f07685f1f4a4f19b",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "3981472ec994e6fcff28b0a21073131028e649a815f6313d2ae2979df5773e32",
+        "instruction_public.md": "c2fff82cd44e3c082f7a955fb3cb30e1f588f071a57ab25c0428001b38c5398d",
+        "solution/optimal_plan.json": "d30837027394abd8adffe2022e03d157dc87051d65ecccd6e44064cda717909e",
+        "tacit_policies.json": "d6cf44994e4c851589405d491d0856cff64fe52b6b8bcc5a3973d2ce1e50cd37",
+        "tests/checks.py": "f96f8d0afff3854a038d4009db41f4eaac0d6e11072a0907ad49b04bcb2fbb87",
+        "tests/test.sh": "b78f19353fd6388487380e691f64a2c9bcfa0df36c7e6f5f699428101e5110a5"
+      },
+      "split": "eval",
+      "task_id": "2314_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2315,
+      "seed": 922546137410484666,
+      "sha256": {
+        "environment/scenario_data.json": "d1c14d0beb50a354e7a091f8464229b5424d4d21764b55c3a7277bbc2782b9d6",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "24942d70551658f9fe5e5ed8d3804eabc7dfdeeb1b7a217fdfeee01febd0cfe5",
+        "instruction_public.md": "2127ca96864f5cfa9c743e3dde4edeedcf8fc028bd6d7489fce26e95677bc774",
+        "solution/optimal_plan.json": "21a70727607610804cd94d94bd60224fb0cdd0eaa882994a874d8f296c3a8a37",
+        "tacit_policies.json": "3ca353dc4a6ac7337cfc603eb6ced7459b7a13f8bdb01bc8864c3b6d01619f81",
+        "tests/checks.py": "2a489efcedea51bd2711be145668dd061a986cc4418056fa59bc97be19545ec0",
+        "tests/test.sh": "c6cf612b79a699a84098c93265304fcbeb11370c7f4334228b48968f2e7c532f"
+      },
+      "split": "train",
+      "task_id": "2315_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2316,
+      "seed": 2066689955526502788,
+      "sha256": {
+        "environment/scenario_data.json": "0924443228266806b6b2e16086fdabd93d7181bf2871e50f5686f5a868bc45fa",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "b0147401a9d5aa0bee16004c56d5577b6876674a2ad6ba12f91ed93d5819788e",
+        "instruction_public.md": "57cd8678dd643a2a0eb94ba98890cf911010367fbb631913a3fc83fe0af89704",
+        "solution/optimal_plan.json": "23bce117d1cde1ac4cc455430abac0743f7e8b379216525fc6c43c26d17f3218",
+        "tacit_policies.json": "b86c6fede14c13590512d70e5f84438a683e33c17792d36817bc11e4cb06e7bc",
+        "tests/checks.py": "616b479f659d60363ad2183660385c5ddd7944cfd268299254b385c21cdd541b",
+        "tests/test.sh": "15b59184be2de8546ae104963521741d59b6f5463799340961a1484837a6dcb3"
+      },
+      "split": "train",
+      "task_id": "2316_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2317,
+      "seed": 4681787875078599509,
+      "sha256": {
+        "environment/scenario_data.json": "c09725055ce072df35e30505c4a7d68d1aead99e3ae1a716b3bec6471b27404a",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "3b240f88c852e5d1b08688b9f7e7638ff38743e3982e1d961e058523fdadc704",
+        "instruction_public.md": "944f7970f3f38ebf635ea3ddbdaf1f46e19b4c6e70f954f47aabed45d80245f8",
+        "solution/optimal_plan.json": "c8e74393b118d60e792df756f306fd4697a47a37e2c35cc22e7a8f25ab350d31",
+        "tacit_policies.json": "f622f465ab6df3f35bace23a3218146fe67020becf4841c26b2743bdcfcee698",
+        "tests/checks.py": "501b25d55843c41519ef934679fc55ad2d25125577d03747c6df26ec4c2d177a",
+        "tests/test.sh": "933014c09d58d18719e43aab2345e6a5914fc93a96fa2861680bb751fe562e50"
+      },
+      "split": "eval",
+      "task_id": "2317_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2318,
+      "seed": 6646261896648101668,
+      "sha256": {
+        "environment/scenario_data.json": "bd6508469a0215e340ad3bf447ff316ec2632e4da85f629c9ad75726312f333f",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "312b6af773ca2ed2349cd797ad15ad47bd2c062d09df33a217f1e54d10c99846",
+        "instruction_public.md": "61aff2bcd3068809b23d651b983df188fd3a681cd8f3d2751b3674f3189e5f4a",
+        "solution/optimal_plan.json": "45a3cc11e9511dfaa5218877a0cd32d41e9c0ae36ab42e9175b1eca2dc75f513",
+        "tacit_policies.json": "c7980094050889aaafd3fdc7f33bd1e07719b663596887ded9d6169eb61db780",
+        "tests/checks.py": "a52480c95d00d0a7daca7f887c36736dfe347dc6a888d678ef9a404ccbb70b9d",
+        "tests/test.sh": "a2e5fdf8fa3d8ab23ff4a8fb9713ad7d56c0b4dfc445d652464417e22641d7bd"
+      },
+      "split": "eval",
+      "task_id": "2318_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "02_buy_only_immediate_invoicing",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2319,
+      "seed": 8111347107351886083,
+      "sha256": {
+        "environment/scenario_data.json": "54840feda6d6d6d4e138626875a081632122a72da390f4f3d1483b61d31b61f7",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "e5357c937a24a454c21f369a09e9b6357815c6b87b69a276ec86bbd0db3a24ce",
+        "instruction_public.md": "faf32bc2b1369873eba0a45847909349d3bc25e3490138cffea26fce89268e25",
+        "solution/optimal_plan.json": "f51abcafa621e3fe2ec91bebd85b34216129cc67ed40ff7d33ea57b89a80f3ef",
+        "tacit_policies.json": "c6838335d2ac72c735334ef5accd2e7cfb681b25c006c3c8209f8d6532acb7d6",
+        "tests/checks.py": "1a3a4e1dbb7c4324ddb371132f20f11837d369cee1c78589f3c53e42219bfd32",
+        "tests/test.sh": "b4678ecfb3a31be0028a9e7c809121c7bcd87ce338ff91b1c59ab2d29c6e7009"
+      },
+      "split": "train",
+      "task_id": "2319_easy_02_buy_only_immediate_invoicing"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2320,
+      "seed": 6791316463081972847,
+      "sha256": {
+        "environment/scenario_data.json": "fce2c81693ce6ab5f0e2ae9c3293653428ddb92a5bc901f68084753aa965bbec",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "0a5eafb71f3e2d5470e3798446ee2e83b45607232a6c453a4d8e6f7bf00d7d34",
+        "instruction_public.md": "197a01be43befd7ffd38626adb8985d4e0f6c72063cbf61249e34704dc10602e",
+        "solution/optimal_plan.json": "d318f507caec298e94b2246ad5a827b298e4fe6151b975d2f27b6647b1f35f55",
+        "tacit_policies.json": "fd4d1d77c9dd24e37d332b856dbd89c2c369c06479cac4f8f0bca0ed9c88a295",
+        "tests/checks.py": "dd70110ee74053505fa621f099953918dfbc9056bb664a9009892055bcaaaa46",
+        "tests/test.sh": "1a8f2deee7619ba48ac3c871903a470e960a6b0a5267d80da7556272c7909c46"
+      },
+      "split": "train",
+      "task_id": "2320_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2321,
+      "seed": 522106358388243662,
+      "sha256": {
+        "environment/scenario_data.json": "a66c58af78eea8a459bec0473cb317bfb901395b90caf0bb75ea767370564939",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "64d3908c8adef6d27043468c99fa708b8516d8f427133ebb4e0bc2108166b803",
+        "instruction_public.md": "59cc8a84888b62654c7bcdbb6fee11a5c06d086ae53fce0a870fb958971ac40a",
+        "solution/optimal_plan.json": "05b44b7a6afe08901ed41ca0ff666fbaa32e73044fd650c3fa43a3d1455cd8a8",
+        "tacit_policies.json": "852598e7473cf92d0c5d483c3b9375aeabcbe22b9ae7ce3513081ebd283c9503",
+        "tests/checks.py": "71a57db4fc3e5829afc2826bca97e5ccfe1404073489ccef8d8f874f3402f4f2",
+        "tests/test.sh": "5b5971175f7ef3562aa6a0f9ed612987d793feb5419f9edb841dbf7fe857f633"
+      },
+      "split": "train",
+      "task_id": "2321_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2322,
+      "seed": 8770152099387215652,
+      "sha256": {
+        "environment/scenario_data.json": "04a47a5e066c7ad6d775e00d3fa0f47de463aaf42e8a8d3d0bea2d8bea2262fb",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "e8afbd043c8a59a63af4589d3d89fc17adad68d6d658d81dd9e538e3b0b02a13",
+        "instruction_public.md": "7fd95c1a31c7a2c04001dd767147027696fadf39305ba1b757fcc826633a306b",
+        "solution/optimal_plan.json": "47eeb0afc0a272fa4acf18b7ff2b0376ed406f92ca4aa62b3970990248852ba2",
+        "tacit_policies.json": "fd1b7fcc9172b8bf4e8ab2e12c683d5129844dd2916aeffe918974b00b9c3860",
+        "tests/checks.py": "8e81f63440a9a107bdae3a3cf9b71513f3785ff0d562a07d1815464f5b83a5ec",
+        "tests/test.sh": "6eb293107ec4116a2e97f45c9ca924362b30dce4a352fac787558219948fca40"
+      },
+      "split": "eval",
+      "task_id": "2322_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2323,
+      "seed": 4284874673775866753,
+      "sha256": {
+        "environment/scenario_data.json": "f2567d24f3b53a34d1faeaded1f5e15ece0d936087f39a1c9831116721e68642",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "8e7594d52cbbaf6ce7f5c37d12f0c9386783b5b3a91bf55ad144eca056f4fbf6",
+        "instruction_public.md": "055fe19f918936de41733eff2f4d480312e3af4ff16c5738f2f93832c39987b9",
+        "solution/optimal_plan.json": "ca94596367c1412dd08e3bbc9c38d7e9d8e261d8bbdd9e29870b2773c27ecb10",
+        "tacit_policies.json": "e05e58729e9f4bd5deb18d4b42172fd4d82466433aa2064ca176fe455276b42d",
+        "tests/checks.py": "211c2259c27c1ed0aee9e367c041e0c0394c4ca0174341ed888e9032cdf653cf",
+        "tests/test.sh": "2da7a91d893b8d335d4c98fee3d67b3f350f40b630b83120966d9e79e5568e61"
+      },
+      "split": "train",
+      "task_id": "2323_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2324,
+      "seed": 7142711491258177088,
+      "sha256": {
+        "environment/scenario_data.json": "78f686439f5ecbea0f41b53914e3e21f20ed96fc0a61e18e4dc588827dec96e4",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "52827e2420e491a31f1ee1cd09e03572f74bb931f8cedf2d64d7601a2d36ea35",
+        "instruction_public.md": "e7d0d75f479ddf54a7eca0f33a3ccf6e2d6ca1189febd451f629985b6305f586",
+        "solution/optimal_plan.json": "4f9f01064d60bc34c59c67ae1bcb29887276e21033e3ddceffde63661e1cf5aa",
+        "tacit_policies.json": "8908f6fe557c16ecb5e8a886566fc6b279fe2e94a2bf9bd4982ddf4f16e9e0da",
+        "tests/checks.py": "66cc0bc10c04d17df7f65344779939d82a6ec2a236468a8e01ec7c5545dcd005",
+        "tests/test.sh": "38aa20bc293da9127483596fcd1b81b1142d50a0e5de1c7e46bbcf3b450601f8"
+      },
+      "split": "eval",
+      "task_id": "2324_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2325,
+      "seed": 3444231612295589204,
+      "sha256": {
+        "environment/scenario_data.json": "a83b817539e6581c5efdbe4e739106adf246048f2b286855974c05dfb8ad3cfb",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "eb4ad4d09d86bb5875fe090ff3d9b5a76219baba379e4c740ca9aa4cabcdbb36",
+        "instruction_public.md": "ffc660ef240833b0950516c0231e2f0a049b873da895c0965e14001430de7f6e",
+        "solution/optimal_plan.json": "b406ceb49b3bbabec51ab67ca9f56eec623914eaa438c937806aaf36cff81b8d",
+        "tacit_policies.json": "0eea8b56f6fd80ccf7affa7159c556866326859de342b7d2291f430f9949c41f",
+        "tests/checks.py": "681c6037d8df95cfe3cd15281d2a102b199b3ce813500b468c3d0c6bee722813",
+        "tests/test.sh": "e442b329b7fb62c23678f113bf32a9dabc0645b47cff19b6750a1197f2392847"
+      },
+      "split": "train",
+      "task_id": "2325_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2326,
+      "seed": 2878322113965350656,
+      "sha256": {
+        "environment/scenario_data.json": "a2cd2073a2571a60069c0804e448e4aad8c7b7a2ca8b3b47eb3ecc26f16c86dd",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "8b6cf8f423da2cbe0e0634bb9e0631e6fdadc883dc937b5e8216b4b90c73a6c4",
+        "instruction_public.md": "d85bc465fd9bc42d988dfe088376e77b7558f1e550954005807f2eac65c125c7",
+        "solution/optimal_plan.json": "c8f0c3c63fff2953a30c2703e2088b3a1575d73a663e68ec71d603764a58cbf3",
+        "tacit_policies.json": "6117a1e86af410c609049934db3bbc68ea0f0d7f83b1572ef0d4c882e6e7ca4a",
+        "tests/checks.py": "c843a05b5469007ed745c3257d76daf748dfcf41918b9b62372fd9cbe8eb178a",
+        "tests/test.sh": "59d19624dc79a2d9560ccb30fa0a1d3c201664aaea724a971e57cc22f20b9e69"
+      },
+      "split": "train",
+      "task_id": "2326_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2327,
+      "seed": 1451652706184819881,
+      "sha256": {
+        "environment/scenario_data.json": "87893833e6d245110fd4e6f6a08aff4e3086fac3e23c22c744c024ff5ed6b789",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "0ba55f6b2ba64869fc5a83e8bac9a5d0544b31fe5d38b27b98ed6b8aa9f5c493",
+        "instruction_public.md": "a5a514e34eec3111c1d50651253c4c867457a98e8048564a64ec49e7fc0aaaee",
+        "solution/optimal_plan.json": "d1e0b7bc033d0b1790071b098030ced20193be5de3aced502cea25fd8611d645",
+        "tacit_policies.json": "cf87f48d43d1345945b293ff4a4c8935c0a31ffd8ad3d7f4b64ef68a464082de",
+        "tests/checks.py": "ddc7db78a21ce50c1f2aff7ec8a7e316246d3d541653e04d9920daa6053ee546",
+        "tests/test.sh": "5eb297def3fb76b92e691b82e29a3604e1b9c879ed9c36866fd6110bb5d53cc7"
+      },
+      "split": "eval",
+      "task_id": "2327_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2328,
+      "seed": 9172717885314186892,
+      "sha256": {
+        "environment/scenario_data.json": "0315679f7b6e1ec34951652ec80b15f86dcae1f0dfaa92f807ed71d5c38f1696",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "3e497127aa0304c73af78294bd1864e1c23eba0251fccb4af24c899b0fbb0215",
+        "instruction_public.md": "2522d8a083eea206ade1b515c1afe84bd193e251f48fdfee43cbbcd3aceeb34f",
+        "solution/optimal_plan.json": "9820c05674a62521432167922bdcc66020be43f441a7bd5aeb85d47d301b144c",
+        "tacit_policies.json": "583aeeb7943e1bfbe6b5dea4102d0cdda9feeb9671ff1520c85fffe2e0736367",
+        "tests/checks.py": "b52a61015e0f820026fd51b04af9739e095f58e9b32f75e444d4565498e89dd4",
+        "tests/test.sh": "481b852489d1527a8a5922d52e47b25f869c78d69109f086c4a09f55e759eb20"
+      },
+      "split": "eval",
+      "task_id": "2328_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "03_buy_only_fixed_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2329,
+      "seed": 6891193961510952088,
+      "sha256": {
+        "environment/scenario_data.json": "18f75451814f3c6bdf1d6d0fca1a1b6e3718e7f10b783f6d4e34d67d0b8384f8",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "691893c4bd01833bce59bd1a7073a10e28d838c0a329a6854d69c2265895e81c",
+        "instruction_public.md": "209c875e8175ed74f56fc67b13c2c1eea58691f32a20d3a711bd6fc6b82f3597",
+        "solution/optimal_plan.json": "f3797b15391604df05db242f1124aa0f6db3013b6f5742524d29a851f4dcb1e4",
+        "tacit_policies.json": "5ccb96b56af19a2a52ff340ca8ddd5ee1fc9f645b81f9a07c644ec421d64285b",
+        "tests/checks.py": "79dbcee657176d163549ddcc15183dec185fdebd496d62dccc597212c30e00b6",
+        "tests/test.sh": "6720640b4f8be75ae822ff4a3a7a0420b78d811326c1b4ff747a381dc49199ee"
+      },
+      "split": "train",
+      "task_id": "2329_easy_03_buy_only_fixed_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2330,
+      "seed": 3147426470994760788,
+      "sha256": {
+        "environment/scenario_data.json": "b99e52176d5dfbb1575490a658511fcd9962d218f0ca0a8c146986806e733ede",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "ba80f8fad5fc163fd7ea76d6f22d6adb3603b7f114a81c77bcd6f35440758617",
+        "instruction_public.md": "41764b6b65825d97d7606338fbf768cf9833e4ab0cc4a248c1ec7b0ae8a63bc7",
+        "solution/optimal_plan.json": "b77e39264bdcf350f6a812052f543d75a67deab5cc1f957dbeb82e3df7067b65",
+        "tacit_policies.json": "fe62ffdb1f1e4d69d7c4991f04fa78c204015201300fae6a8961b3785986faa6",
+        "tests/checks.py": "8f63e01400d67ccd47a9412c782049e10f0abe6ba7254bf26bf611cd678f8193",
+        "tests/test.sh": "3668383685d169c98aa14e96c5deb54fc19790a9199f2adff4840ee3524f0501"
+      },
+      "split": "eval",
+      "task_id": "2330_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2331,
+      "seed": 2087187251485938076,
+      "sha256": {
+        "environment/scenario_data.json": "7dced9dbf124f9989f8807545ceba9f566264cdf902e67d726ca538ec6574d17",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "da65c9ab8198c4601e9eee8bf4e3bb0ad9dfd1a1ec480400175345e647107578",
+        "instruction_public.md": "f241a8986e6fc540ef7483721e63a5394256b2ee7e92de7ead60dee45819b7db",
+        "solution/optimal_plan.json": "ca8425521b591a72545703a8db7b34d7c9264a829fa05e0784873490682877b1",
+        "tacit_policies.json": "7a9a96867b6c8a7e8b067ce4375cc71f68e9c55dac45d461ce70d80087cfaf9c",
+        "tests/checks.py": "a0f6c7485bde237186e4d5a9e582894b4f57bd6ed78bc6ba6097a40abe5ccebf",
+        "tests/test.sh": "8a3a2facf6827e572106426a59ca8c0ca3e1805fa5478c4043d32ccf52bb0c1e"
+      },
+      "split": "eval",
+      "task_id": "2331_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2332,
+      "seed": 4409458567871411356,
+      "sha256": {
+        "environment/scenario_data.json": "642f273aee1f3a10dd6c672171d547138ffe2791fd0a8392a87196674e8700b7",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "37040d8b1e7641733c8875fcc517d88b6a4a05f94a0b763ccb8cf8b1ecfa21f5",
+        "instruction_public.md": "21b0fb9a77f6a003793fda49ee6ca5177bbd1305ec21d5596fee0e1e5e6f14d5",
+        "solution/optimal_plan.json": "255871e634a9bc44aeb0b9f40df1c367f5e44fdc0f4dfa6ab17674e189361081",
+        "tacit_policies.json": "1c8958b9aab27ba567f1bbd05043b86d714a7546280e834830905d3b53249e44",
+        "tests/checks.py": "d53846ff8c6ee8c3c0488cdb12f582e1719ba2290228b68ffcb35243636c1245",
+        "tests/test.sh": "cd5d8efc8f299f8c891c60d5eb666143af41513ce47dbdd631bc9a6b226885e5"
+      },
+      "split": "train",
+      "task_id": "2332_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2333,
+      "seed": 5764138769602503247,
+      "sha256": {
+        "environment/scenario_data.json": "4852e89b6a1a7178a5d0360a4bfc3bc457ace6b47020b1824c72d78ecb589353",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "e3025eedb3c63d90d17bac5496ac324e8546e79bee74d2a00c64bc5a8401d08d",
+        "instruction_public.md": "c7bdd70a5cc001e8aed7e1973b244d001655f55d0f979890a40a705d68f9ebb4",
+        "solution/optimal_plan.json": "f8491bac7d22db84ed36e06dd4bd5cd658012a2ba00f6967c6adada85166f0d2",
+        "tacit_policies.json": "73050b58e7b51fa4e805c11943258d43668158729d804b38216576ce1cccb667",
+        "tests/checks.py": "89f99448a67c90fb96c4e32cead56f739cf2074a896662204b60a55a8c3e2694",
+        "tests/test.sh": "202d8205c62e99c7d08d104a6385e260691c3965bffdfd39e045795803b959a5"
+      },
+      "split": "train",
+      "task_id": "2333_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2334,
+      "seed": 5917716246083205137,
+      "sha256": {
+        "environment/scenario_data.json": "afd3102fa07deb56bd872ae358ec87dc819f85aa39f974bdebef545682125d8c",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "966a0d1cd5cee79adbbe072f6a6055be35db91e04a43c64840bcf02aa93d6441",
+        "instruction_public.md": "e7331ec5e075b3ef4d50d01c0b3b23cb9226fbcc02a570404514fcc632692c1e",
+        "solution/optimal_plan.json": "55b4149ac4d83aa195f467de79dcedaed7b6d58d848559109a953895a82d72a7",
+        "tacit_policies.json": "7a3f081d586f3f30a694ccb34ebb5b20c59989002faccd67128935043e969127",
+        "tests/checks.py": "fe13450b60b6e6c789abfee48d88ff5ed9e2244d0251f561798f90152bab5f65",
+        "tests/test.sh": "293df3ead26e0fe45f765f82aa6ef7b8aab58d68ea6b29774873365fce6a5302"
+      },
+      "split": "eval",
+      "task_id": "2334_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2335,
+      "seed": 8191822996212604939,
+      "sha256": {
+        "environment/scenario_data.json": "a7e95f31568b0b883c78361f1c74aca535e859ab457ff043df405a1bbd4738cd",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "57b87f9c45a9594968b2bc7d94c68f780194fd4e680ff8737be8bb01c2d04c4c",
+        "instruction_public.md": "fef8285f13c888f2ceb3d53fd972e04c1c37aded9e5da2aa06412701b2d6f994",
+        "solution/optimal_plan.json": "084bc62303c8d5e6f0ab2f406cdccaf403e13b7763177938b007cf920d5f85aa",
+        "tacit_policies.json": "b03eb9b66d94b35985791427519e7b1757fe4e8d32e675ba546126faf436b0cf",
+        "tests/checks.py": "4b9db936994d84ccfad589de4f44da1061ee60a893e3ed995dd6dcf61b1bb559",
+        "tests/test.sh": "520afd2a6a6129453f06d9924209a0a37f9b406147b039a35864cecad2fda655"
+      },
+      "split": "eval",
+      "task_id": "2335_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2336,
+      "seed": 6062778837066013837,
+      "sha256": {
+        "environment/scenario_data.json": "a63425f0f6b6a2d531da41597d01db1c2713305bcaae33dfdb511ddc52cb67b5",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "ce79ee8d96bbdd5dda8c7bd3ae2ce0a965d5c8b4309ccc2f999c91744f6aa85d",
+        "instruction_public.md": "18a630f91a3077930da001405688516231a2f2cf946314691965982bd6b4f5b7",
+        "solution/optimal_plan.json": "563afe05f9bae6aa6bf03447a023c4e1b413de4e597af3c2992b2b9a9953c83d",
+        "tacit_policies.json": "e5a0f28b757ce50f10d0a00825a72cd6af4a9a86a97d9adc8d8420694bbd476e",
+        "tests/checks.py": "bc359a54f7cbbcff7630663d0493bb191f84e307f9fc659e3af70c148558832e",
+        "tests/test.sh": "6a0ab8798b1955abbbe7893ec195275b710406e28d889c2ff0e39735e64edd39"
+      },
+      "split": "eval",
+      "task_id": "2336_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2337,
+      "seed": 2239942588009491289,
+      "sha256": {
+        "environment/scenario_data.json": "e05b46d1d454dd9d049c9da4a68b5e07f06fd7e315bbb72eecdfbb7558b0c701",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "31c5dfcd04640ca85972235155fc7e58b5ef935d8395ae6f510b82ecedecd996",
+        "instruction_public.md": "c85411e3c5d8ee45e3c047896463a26096ba5c1615ef9076c5f271f8e8f84a13",
+        "solution/optimal_plan.json": "2e0d5d83ab5a7ced3dd98412ef527f3e443b8a2dd7553602fb4ac03230aa4a90",
+        "tacit_policies.json": "f411c11e4f841903efd5c12758c726b402660338756a89d9b5cde4f0cd22847e",
+        "tests/checks.py": "a4d6c15367bee0b6c926abdf400d56b8f2dc48a8c74e78f241972319f2d523f4",
+        "tests/test.sh": "9e25419b12a57d7036e93027465caca59d392750800c4d95755f026abfd0e88a"
+      },
+      "split": "train",
+      "task_id": "2337_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2338,
+      "seed": 2477916138542386534,
+      "sha256": {
+        "environment/scenario_data.json": "635d0e54d3390ed0537a5fe1bdf34313d9a79a33227eae05521818ed4f5950a1",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "cdba64d7e54a60cba4407807b904dea5b5eb7d3c0a71f59b895de461712c8313",
+        "instruction_public.md": "070102864bf83f1ee3383c5de50fc00d6a027cb8361a06f4b3e157c700fbad62",
+        "solution/optimal_plan.json": "25feddae7a3eeabed2bc3d0d4ce2d2efb3d43792cf9317171d246fcbbe48c3a8",
+        "tacit_policies.json": "10d5d8941e447cba0a55c49599888c25c4595313a6177b0ddab99efad9916789",
+        "tests/checks.py": "85042334b487c460ebdf4dd0d921cdf1b5139745a67316a9efab125448ce9bb8",
+        "tests/test.sh": "a21aee0a02b490fe774e7c5a7aa1b1c6f8fdd0c54565050f66e55ad3b5412425"
+      },
+      "split": "eval",
+      "task_id": "2338_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "04_buy_only_percentage_downpayment",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2339,
+      "seed": 4025296775475743925,
+      "sha256": {
+        "environment/scenario_data.json": "3d2e30c63eed1ca6550e39ffb05027a8fa4d4d82c07cc1ed15e7143bf2bf0498",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "9b45a33d8a3e84f7294056f0693a26967a726e2f328988a5870a65564962ed62",
+        "instruction_public.md": "26479cab2e628af8c41fae66e5418bf5bdf3c34e2de5b9ea2dd6759b13506f86",
+        "solution/optimal_plan.json": "7cfd3ef034e2e8df6517403236e9c62ffd5889b573eac92bd2d38d750bfa0b26",
+        "tacit_policies.json": "8e784515b3c418e565c75cbd5e7f5b0bf0e1b0cea2db2b1650801effeb2e4ebd",
+        "tests/checks.py": "d47fff8ac7f38b383883689b9bdd00dbffaeb1d84aa11f56d8e49ae253c398d9",
+        "tests/test.sh": "72b60204e8b0e50957143fa45db8b16ed50d54ac45e21cb21658807e756f21a3"
+      },
+      "split": "train",
+      "task_id": "2339_easy_04_buy_only_percentage_downpayment"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2340,
+      "seed": 4050480013531172487,
+      "sha256": {
+        "environment/scenario_data.json": "84a18eabb9d29be0ef694941a11aa2036ca0caaa54be21ae412547c21de40f2f",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "20a8ff999d386cb2683faa017517f3560dccca229be958cace6d7bd2dd25b6de",
+        "instruction_public.md": "acd3a0a5baa0cd3918fdd90b8f226a2e1896e88d85d9884e950b46375784a6b1",
+        "solution/optimal_plan.json": "5a19e16d7043057482add7262ba33dc5601bd8c9832830a24afb4379505d78a8",
+        "tacit_policies.json": "81f5d7823732c1ed32d6528161045921babcbb5a049969527bb9e31f69cc756e",
+        "tests/checks.py": "dd9158a6267e0c6cec23b0a6a5c5461b48266858d7f2ead2d1e58ecb8a2b10e3",
+        "tests/test.sh": "16586fb2f9d2e5034ff59b11dfe6157996605dd8b4b34318ee9b84fcc61a6c6d"
+      },
+      "split": "eval",
+      "task_id": "2340_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2341,
+      "seed": 5447574322670538097,
+      "sha256": {
+        "environment/scenario_data.json": "6afde2f7b81160fb81bdeb0af6b1217c0d8c9abb2e21df1a4a1686950aca9218",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "86841746ea767edaa99654c5902296e2ba6e3a48356995e46bb96917697aa05d",
+        "instruction_public.md": "6bfdeb79ba1ad5829cfa71bbbf649e9d319f33d3f83dc96416620c9109f60333",
+        "solution/optimal_plan.json": "db5a76f60acbe9e2aa041c358358ebde2bc68ba3696a0b7231f00ffa53151b59",
+        "tacit_policies.json": "dd5d3dcb16813e8a6cb08ec9bcd0dc7ffcb604db8ffbe53540f8d1b2defa24cd",
+        "tests/checks.py": "644d0cc2c77cc20ff73253a9399d9db603bbce54be7338bd4176c965d71ec4d2",
+        "tests/test.sh": "d800701f25afd98f943847671055dcee0b1c031b7d1f75e7f769b45082cd5053"
+      },
+      "split": "eval",
+      "task_id": "2341_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2342,
+      "seed": 3112996582123596596,
+      "sha256": {
+        "environment/scenario_data.json": "8d15779ebf80147137683bef106c39eb9d7e91c991d84ca5a2120103bfc6e716",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "2cb177ef6161d5f16f75270a215f6c467f094ff22399d53ef9ca6e7957c4bda1",
+        "instruction_public.md": "39eea31b00adc2472de7ec60b27ef5b250579ca97f9bf8dae65a36a24137c98f",
+        "solution/optimal_plan.json": "49aae1e1d1501ad23ecbaec25ee39dfaaf59fe64cfeacb3808636f48a9ca83a3",
+        "tacit_policies.json": "266c6d9c556055e1c9eed20982e1e152afdf518ac0f17bd1b479ef8ea75fb993",
+        "tests/checks.py": "2fe2d69309932d2e58c20f2fd5b18d02d5724906753180b00ca2bfc9d8dae8df",
+        "tests/test.sh": "123c501284b954f3424615ba9e0d9c3d6bf36b5a20ae8687cee5ce53a7ac0111"
+      },
+      "split": "train",
+      "task_id": "2342_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2343,
+      "seed": 656496138576457362,
+      "sha256": {
+        "environment/scenario_data.json": "47429bee5df10d40ed5ae451c1694d60106ecf5ec915a426d494457c05dd0f87",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "9e0f0361d9950ac55ddb34a4242e6b7a75e90bdf9f0f1d16091b27c9f82bbbb9",
+        "instruction_public.md": "eec612934e2e9a31525e98b038469b4a1653c56d9e41123bb40e94fb50f1468f",
+        "solution/optimal_plan.json": "3acacec222af1701e4e4aac95ada395c1b8998f17d5e48a3af8256311ef17661",
+        "tacit_policies.json": "ab2eb73016e568a324877cccc433a408d0f4e9a032332f1f5a211e559b677f4b",
+        "tests/checks.py": "a9129dbb34c9aad3ccc7c07d0c84e7b92f6deee7b8b4cac95e50a099854c71ae",
+        "tests/test.sh": "592561c890dca21a494255fabd8b89495fabf1ab89a3a9284da70bb5e56bbe3f"
+      },
+      "split": "eval",
+      "task_id": "2343_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2344,
+      "seed": 3966508968114820134,
+      "sha256": {
+        "environment/scenario_data.json": "1582331714e3df2188154e197ebe4209eb346bb5803abcdc2b39e66182fd25ae",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "02fdee028372fcd2f0090c6480707b4f73225bebb3421d946e5e7314b1845a3e",
+        "instruction_public.md": "d0eca1dd4f39df543ebfb0d83d9987e6ac95cb9ad4c2a274f46dfefff9ecb090",
+        "solution/optimal_plan.json": "3b7402ee189b5f21efddb98384853ceef0081334b4f75c218ff1f1d277ad35c1",
+        "tacit_policies.json": "e8de59c2157ea0abac21a822615f9fcd23d64a37e66454f5673a1429b4bddc91",
+        "tests/checks.py": "aa0a86242d01bb4a8c53c377e31c3766217a37ddabb693a49eb3f79e25b982ae",
+        "tests/test.sh": "310ce1a9c7f7c8873ae5654b236cf35f8a8577e68b051310d95c6adc341c88fd"
+      },
+      "split": "train",
+      "task_id": "2344_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2345,
+      "seed": 6578512083350955464,
+      "sha256": {
+        "environment/scenario_data.json": "869c4a05892975a9dff630c00b9ed0da6aae3f9127414813331705f327f6dc4a",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "7bb73044fb2aa66bc65ca91c70356e829a33bf796385e1817648c6cb5cef4aa9",
+        "instruction_public.md": "0fdb14fa3b931c5ede6ddbdda658bcc04765c6ef9014d23d360f8fcdaeecc9d6",
+        "solution/optimal_plan.json": "e6623c176a8f89db51782cb8b78d0b169fdb65ca4b36e5baf915fc99117ad6a4",
+        "tacit_policies.json": "8ab9cdb490d3559199099f3ae7f590d9c0962bad306121f6b2c43c664b8d057f",
+        "tests/checks.py": "39d43b00f08ecdda0d7ad86cf07d186d342f97461eb596f25bb4cb5adaf36689",
+        "tests/test.sh": "5fba2e7599431b8e36ebfa449e72abf30ae4680d38a1100e50fca418cf2d9dbf"
+      },
+      "split": "eval",
+      "task_id": "2345_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "05_screened_buy_only_all_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2346,
+      "seed": 1439586343290818668,
+      "sha256": {
+        "environment/scenario_data.json": "d37e5563ca4db8a2f77dc412bdfd17c226d8552007a4cd9cd38a9d6050b83e2c",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "f925b94ac7b730ece0d8e1c7d31d1a04be9a30003ca504dc268ef5f3b7a682b6",
+        "instruction_public.md": "dac5cbb177341798f5e9042e959d782093409b866206e4e14a6d2d9ed1294c62",
+        "solution/optimal_plan.json": "dc69968434ee47f72167f017fb02e41bd0e87fa365c8c57152a88a5382adf4dd",
+        "tacit_policies.json": "650022422fccc5431f1d218d49993d22eda45b016f6815a504ed8c6ee97d222c",
+        "tests/checks.py": "466e3dd915abf43bb1e68bf614b652d9635a35feec73ca7fdccc9b1fe3d7a6b7",
+        "tests/test.sh": "67d3b36e96c11141286be04452f32423d0004e890d1353b3fcda0cb689e7301d"
+      },
+      "split": "eval",
+      "task_id": "2346_medium_05_screened_buy_only_all_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2347,
+      "seed": 3273753942246861313,
+      "sha256": {
+        "environment/scenario_data.json": "b9f3e7d38f4b9cb18f9075c1118d447a004337f4dc20a2660d7a7c393e1deb04",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "c1b8d6d3a69eb0cfe8d60bbc6419283a9e1778913394df384af900d9339180b0",
+        "instruction_public.md": "00534f8a1c40c150c4ddd8cb0e0617c06b409d94bedd0f12ac449c72344a9424",
+        "solution/optimal_plan.json": "6870e91c067739051be75957d7edaff6d97123317e44107e5f83d19d0d22cdff",
+        "tacit_policies.json": "a89933d7c3da80cc862ba7533564fcc5a4d69737c1974bc5f25444a2f29f5597",
+        "tests/checks.py": "ec7980a42c6dded0ae800101de7cc0452efe4205fea0fb66cf20ffe8e0822f29",
+        "tests/test.sh": "16ae2702edb5f1c601f19dab11e0367ef8cdce6ada49d18acdae462c03aa9f58"
+      },
+      "split": "eval",
+      "task_id": "2347_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2348,
+      "seed": 4133024497531125651,
+      "sha256": {
+        "environment/scenario_data.json": "3e013aad18e45c0152b7c6a93d2eabdfa3a7e9a4ffcadd0d7820190443390c55",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "f267267358a935ea67b52c78db6c1a95e5d6e923818a3e0d7f8ca4f04b32da3f",
+        "instruction_public.md": "eda5b13163f4b7ca804d59b4f51626cff70ecad14981acaf1062c3d3b0335287",
+        "solution/optimal_plan.json": "7f2e5a4970f0a5b319b0193e33d9d7e60337da97f6433d04225d4775e0833e81",
+        "tacit_policies.json": "cc048bde027b82517fdccf2989c3aa216351dcfc36820d274167f54e9c3705c6",
+        "tests/checks.py": "43a96742e8345f9e55d1d1cf60a3b8b2ad6b9749e871a4e766e04ad344b47eb5",
+        "tests/test.sh": "2a19ccd3f72d7dd91261d5ba932b78bcc3e8becf7f7fe4bcaa066ebe50785d79"
+      },
+      "split": "train",
+      "task_id": "2348_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2349,
+      "seed": 8209110069952054334,
+      "sha256": {
+        "environment/scenario_data.json": "16638af4734ca535424c7933d5c7eabb0a8a8f35bc8766d79dd982673cdfb274",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "e8d11b35663252d66442665878cca701e4825f1b429dadd2686cd2f34cb65c15",
+        "instruction_public.md": "a879aa679d792543658c5c4ea994be96e80a6b8862f879496c9d2702f1d1c0a8",
+        "solution/optimal_plan.json": "5c68319597e8db77487ab1b5d3c319ea0f4c778a96a409383be1abc18083d843",
+        "tacit_policies.json": "52af3d8ae71ad0affab816e764844a0edb3c4c793be6d96034a84f8dccc5a99f",
+        "tests/checks.py": "207cc45d235a398517da3cc0a01f3d7293f87f05670845482ddb4008e46869f0",
+        "tests/test.sh": "f42dfc9651cfe6c719eb7b99dc4c36f2cbb54f377efa99390d64569a1b3e13af"
+      },
+      "split": "train",
+      "task_id": "2349_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2350,
+      "seed": 3351367367123310274,
+      "sha256": {
+        "environment/scenario_data.json": "58ceebe2b471b8ab2a7a6fce4c2a4e209a4ef3cad823fc3c5ccadfa54fb38ef9",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "d9f99eb45f50cb808d4e06406149de8160b6fada50f4e5fd349562957a05253c",
+        "instruction_public.md": "8c16cb48e9c40cb08a3df0733d09e930c943bc6e133e4e80124a0b4988258490",
+        "solution/optimal_plan.json": "d892a7f1116a918d0932159dc2faf8b3012259511c76cfe60f80be0df46f364a",
+        "tacit_policies.json": "2dfbcd5c8f712b2788e768428bbfc58cc2270ffd8681f06b5cfc4e562c98dcb9",
+        "tests/checks.py": "b300525cd6d5fc037fac62924c1733bba72f83bfa69872c15bec0ab0d5eb02b9",
+        "tests/test.sh": "19605b08748ccefec4a07b659c036271abd1215d69cf70cc00fc9b7908e98568"
+      },
+      "split": "eval",
+      "task_id": "2350_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2351,
+      "seed": 6131079154378079380,
+      "sha256": {
+        "environment/scenario_data.json": "b2e6588a5e6d0ecc26dab7653f7f1dd8be7c101de81996a363701d50e1f372dc",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "6fa923e40f582b23e8f3844249877aa1f8861445b1f8b42a30cbe4724f632a25",
+        "instruction_public.md": "f38418ea27f55600ee323ca3ff768f995bafb9f332317417a6cca3face7ad98a",
+        "solution/optimal_plan.json": "688e7a69c18518428f930e939aab5200e532951bc74fc9e5cf96d96d171b6bb0",
+        "tacit_policies.json": "8fb65bbe0a210103e06eccdd1614514cea30eccfde7c9d68ba7565f3f7fe4443",
+        "tests/checks.py": "f98d551381223c3017a2b051c0dc52c0b91961141b7d088e64a1ee4a35549798",
+        "tests/test.sh": "cede2beac27821fab4c244ce7204702eca58955a09af0feda8f4b2ff5b9e9f5d"
+      },
+      "split": "eval",
+      "task_id": "2351_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "06_screened_buy_only_mixed_seeded",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2352,
+      "seed": 4372455690760830454,
+      "sha256": {
+        "environment/scenario_data.json": "72a58907f035405ac574034ce9aa114ceddf614b8dce7a49c4467cb532174e30",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "490a83413931ff6f44964c023855868a6dc9539283eea93c8d955988faccbaee",
+        "instruction_public.md": "d009b1a882b81a2d9859a78166dca8e6b7e86c05294dd0c1344ef432f565abe1",
+        "solution/optimal_plan.json": "f28cbf526bd09796782da80211e6a02bbd713ba3a5c31269a942ccd6a80688ba",
+        "tacit_policies.json": "938d42823ebdfcb885a437bc23e25da177e8e0e66ef140315839192befba26f6",
+        "tests/checks.py": "17e65d84162e300f9623d0706ac62bae15d2e970bacbaedfe341c68c4cf0b2ac",
+        "tests/test.sh": "0c23cea5222e9b08a8a3a43fabae7027ac8538bf10a5a54253d6aa2ce1200681"
+      },
+      "split": "eval",
+      "task_id": "2352_medium_06_screened_buy_only_mixed_seeded"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2353,
+      "seed": 6350726462146121001,
+      "sha256": {
+        "environment/scenario_data.json": "21f152a030e6359a896c8a5d6bc3abb13ae835fab3d37ab05a75d3bf7b600292",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "db0140f60a44938e8b57dbef1de616531fef4e1e7c800aae9a5b222a1f649650",
+        "instruction_public.md": "045b2ef53a15348bd6785b05a5826cccfc3ce4ef2ad91dc2186b7975aa79ce59",
+        "solution/optimal_plan.json": "20edc2b06e155636383a590806900d44b54c7556d74248bc808491f9137c15d4",
+        "tacit_policies.json": "c729368d7d493644b69edff0f52cc7b0e0eb8c24d04148eede38fd6e0fb1b9af",
+        "tests/checks.py": "b4f8c2532fef577686e3a32b99c2b450b9d818383b9ddb7b19c603a29485de65",
+        "tests/test.sh": "61f78f343e05bf54c57b8abcd8cd1dcc05149ded28067aebdce8cad2b9b6d37e"
+      },
+      "split": "train",
+      "task_id": "2353_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2354,
+      "seed": 5202932327563189916,
+      "sha256": {
+        "environment/scenario_data.json": "c178af31388da49d4215288675ba70b54ea18660b2bf10ec908505886184ee54",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "ebe7a98e773ea895d4241651fecf3a66ff100ef05e118d75a535330015914873",
+        "instruction_public.md": "aa77e3d4659f3425a13997fc8f5d03c68d4768ba21853f8613900b53ce726959",
+        "solution/optimal_plan.json": "25fc6c8c6f037079c38e7a515cd407d226bba24ddad4f79872fd2fc702db4fe9",
+        "tacit_policies.json": "084632fdb95d16d73f177b68d8457ca5d45791cbf42e2b0c4e5a3d8152ce7b00",
+        "tests/checks.py": "ad1c256db8881c1c32ce9b83deb2e49de459fd14c397df40c3dbc96d56e108b9",
+        "tests/test.sh": "e6e4a9972185c432a9f893899c67df476ec27e612c02f65195a364c96e3a3c30"
+      },
+      "split": "train",
+      "task_id": "2354_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2355,
+      "seed": 1345179744296619916,
+      "sha256": {
+        "environment/scenario_data.json": "a994d7b0a8438116f644ffb3b3b51f7e99b08cf3338e62d0c41831b0679b2b47",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "6ee6b5378abdcd75621fb388febf33494c2b6e5a400dfe6cd3fd85e720ddf2fe",
+        "instruction_public.md": "077bd9fa6cb58256bf63953f4397decf47dd6c8bbad1173da6008077bd6836a1",
+        "solution/optimal_plan.json": "9d154dfcd5b76ff35ac724c533a012963470df502de3544683a10824f1988b70",
+        "tacit_policies.json": "8dec18042ac5877e5b65711ca698a1f4f51af7c41fee0f781cb5760f7d4a4e02",
+        "tests/checks.py": "df9e94fc8d400c4af3c800b3bf693c3e5df43b6e067e8d7bbc5a2bd6a85a9e96",
+        "tests/test.sh": "df492293c159329b95aa080f52198a214fd297c810c6df542f1832a584e860f5"
+      },
+      "split": "eval",
+      "task_id": "2355_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2356,
+      "seed": 8208173720177749245,
+      "sha256": {
+        "environment/scenario_data.json": "686541b968c2e0887021c926da0befb39dfe48e9a3a70d9b894a7049a1181977",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "68118e4ff750b35a44889816c46167c3b6347d53973ce266685ed8d883eb3680",
+        "instruction_public.md": "79df1c77d4f73b74b9204bfe5a75fa4b6d5422add9cb527414109b485408f63d",
+        "solution/optimal_plan.json": "fb0e44833dd3dfe0496c0cb54aa198bc5e4a9d909943813445e61903877218ed",
+        "tacit_policies.json": "a3a1146d99ebdb2fcbfc6662f231f5725fa6343a8a2909fcfef71d6db3240065",
+        "tests/checks.py": "2b43fd495b49d4f80c5b6149e74cead9b958031cfa26eb8b163d09425f972853",
+        "tests/test.sh": "a5e6005c3062b9cd23f2e9fcbc0ff5ca31c00943be2d7c512a788ce3c2c91266"
+      },
+      "split": "eval",
+      "task_id": "2356_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2357,
+      "seed": 5801025045183321098,
+      "sha256": {
+        "environment/scenario_data.json": "4b3b4a5c12c0e2a360784572a992a6993f5e1ed85fbdda7dfaf958506a111f29",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "208b7397b4ba9056ba53a0db22affafcd6705f9a57bfa87a286227affc87b136",
+        "instruction_public.md": "59285aeae9c22c5ba47e13e7595cda0ebf693fdb71e952a1b8b5614599b69daf",
+        "solution/optimal_plan.json": "6e02a6f80cfe2040fa655faa01eba33199de4b62cbab94d8419adf2a91a76684",
+        "tacit_policies.json": "065417078d2bd8e3f5fda45220c3f3e74e2d21a24f19d2acdd823892519ad448",
+        "tests/checks.py": "41026bdae4ca1de6f004439f540704294f8909848e26e0d8724d445d9f697c98",
+        "tests/test.sh": "c4a862be282135ee11267ca0d0e0f7988421cd9b08f4005b38c648857ffa0dbd"
+      },
+      "split": "eval",
+      "task_id": "2357_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "07_screened_buy_only_mixed_seeded_invoicing",
+      "difficulty": "medium",
+      "provenance": "generated",
+      "scenario_number": 2358,
+      "seed": 1609692548855793517,
+      "sha256": {
+        "environment/scenario_data.json": "d214c78806bef43a55de1558c08193578b11a4e92c7957825cac2a9fdc3e6392",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "6e9a46e58f01c61ec2ff6afcfcdde318d3cae4be1ea3ce605f76f5fb7dadd8d4",
+        "instruction_public.md": "b882db4cc5fdcefc489e1e96af8e33acd025f2fa5aa5c10736ed55335369aef2",
+        "solution/optimal_plan.json": "2286f5eaf6116828935d7b5c86ea93c01729276cd0c7c22a547b7a35f00fcce5",
+        "tacit_policies.json": "f4ae372742fb45cc9b729abc166a1e6bd74d9405038f938727aaab6e18aae26a",
+        "tests/checks.py": "75af1c0e53bb7708948bd1c20ca718ca6378ce8c9f05d5a741e3dfef407db11e",
+        "tests/test.sh": "1c5065f01425504a15f4476737041ddb1dc0101be8a46c56a5b47aba98aad808"
+      },
+      "split": "eval",
+      "task_id": "2358_medium_07_screened_buy_only_mixed_seeded_invoicing"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2359,
+      "seed": 5067959182741350618,
+      "sha256": {
+        "environment/scenario_data.json": "ccc67dc97d3d90e1139baabf984024116091a63f6a9d68235d31833a75d2b0e8",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "8f9813edda12995db9610434f176414ed4b02627d8f235360c94802e74dcf1e6",
+        "instruction_public.md": "a42f313f278b05d4356d75c367156e3bff5f924f45f7445186d9250dda9978e7",
+        "solution/optimal_plan.json": "e6ee3816e27eea95a96a7bdc24be26aecdf3da875f92c039a30551ff89abc86e",
+        "tacit_policies.json": "cf16d7d066aada4136a4224fbd500ed5669156a3bdd4eda0ecf7b0cc4f361275",
+        "tests/checks.py": "4563b0e3482422f27d8e4df76926d4b5a0d42898570bfdac813bcd018dbd05b6",
+        "tests/test.sh": "47db4fd4c88393c57e9e1c5f9a96cbf0076419cc026ccbd8d07adbbe0335c6f8"
+      },
+      "split": "eval",
+      "task_id": "2359_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2360,
+      "seed": 8403265832073636131,
+      "sha256": {
+        "environment/scenario_data.json": "79886c5d3eb5b57a4db16a8c8e3045c1e63c6029211d8d55f1e4f49770fcff6b",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "7d2da3e8ae9867f4e7b9c3da2c82ea49e9eed79bd02c10bfe5411625e4a86b08",
+        "instruction_public.md": "2d34a5b80f866f35b5fe1bb548444618a5c0d8ce16557d483cd1773784133a99",
+        "solution/optimal_plan.json": "50080c7d5de1ae29b287a3d2a445006ae9f1e1a5590aa80895f4f1e0e4c5e445",
+        "tacit_policies.json": "eab267d20aeedc6fec411be01599040dd62090e549548a23be6fa831ae5130c8",
+        "tests/checks.py": "501a28555bb0fb4618c7aa9b06602ca2dd46780adc15d3f279ce9745dea329d4",
+        "tests/test.sh": "e6d94b27b11ba073775e5a6b0ce1fbea3afc62b949d3f50b666a52f3952ff986"
+      },
+      "split": "eval",
+      "task_id": "2360_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2361,
+      "seed": 5679403359044518923,
+      "sha256": {
+        "environment/scenario_data.json": "0a4ed83fea2560cdb400c756a571dd216b60dd84568011d8a8d3837febf29181",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "7bd4bc64f2406ce8e6b99af577b12bdc42a00771029b204e85ff808b0167d88d",
+        "instruction_public.md": "e2776714d9c0af1da7cbe7165e18d8392543cac22a6c2a2090b31b154d3e63b7",
+        "solution/optimal_plan.json": "8c551d297279ca4be2829d544d66f12f4858e305cb0ef0cbefbdcfe405fc345f",
+        "tacit_policies.json": "c6977aedd3c6792d4d6b098172f012759f190eb8eb8ba3a4fd2622d86511b506",
+        "tests/checks.py": "90d2ef39035284cf103cc2a5a1dedf4d1433ef45a2850e6c5989fdefa651de22",
+        "tests/test.sh": "3cbf49f2592574cd1a3ce780829b7ea92a6d1a5dd064b2787d9c72f72f65c2f6"
+      },
+      "split": "train",
+      "task_id": "2361_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2362,
+      "seed": 4314960958369063172,
+      "sha256": {
+        "environment/scenario_data.json": "493ffbdf287fc79d5b7ad160d2470a974e3ab9ea49a8b1c79356454c4ce6f378",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "f9463261d365e967283994851629fa357cd19fd0361f9bef00b3ca52a36d3d2c",
+        "instruction_public.md": "19dfd26fd757e9cad80563f40c805f16071e5ad9be03f56dd79a337b29defa2d",
+        "solution/optimal_plan.json": "2a2df9971cfcda2c187ff39c0d63666bfe0308279b44c29de2aa3f1faffb5073",
+        "tacit_policies.json": "35a786fc3dca49d014b14635f8b76d2105940f0b30519f2a8f67813f4e9ec1dd",
+        "tests/checks.py": "9a5442b80032f08e1ce2d87136adf3499c5f7b49b419c44556da06b68d7661cd",
+        "tests/test.sh": "a7b5146283324d78cd5fa5c8228b1cc1b08a86f5de243112f076ad0611190dee"
+      },
+      "split": "eval",
+      "task_id": "2362_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2363,
+      "seed": 8430929876548644895,
+      "sha256": {
+        "environment/scenario_data.json": "3e8e31076b390e89bb8fc5d87455306f6edcada717ac987d9bf948d7bf5cc990",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "67ba18f8c2c1cca18cd360d1798f45cd19899ba1852c3bccb86de541abebccfc",
+        "instruction_public.md": "dcbd3ec3587712e82d951ef52c9c8759108169b213efc0b10cf00b8f18ebdba8",
+        "solution/optimal_plan.json": "ba9389d3e4d5ced3516b3c33c170869bccabd2a4b7e80daa71e3f7cc08c6173f",
+        "tacit_policies.json": "4c380a8d317df9c367a28c1816a9fb0713444d350ac3cdf5c21aa174a6530bcf",
+        "tests/checks.py": "46209b6467104461a4eadfbef86abfe14a4e579cfbb0883727601fa6f362eab7",
+        "tests/test.sh": "9b79373bb9e63575d7c6e21cbc46b718e7def808d8776c9e9557af7601d9bf31"
+      },
+      "split": "eval",
+      "task_id": "2363_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2364,
+      "seed": 4891225400472033290,
+      "sha256": {
+        "environment/scenario_data.json": "19720baa0e1a091dbb923164bd3d610a9dc4e83c811ac821cbb14664ffd23843",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "62d853c76aa8066cf6a56df332a8e4b3ea51bcd784e893054f2363d2d46e4709",
+        "instruction_public.md": "f28471a2066e5b4e0bae65216eb8fde289242b47e44f27f27074f413b76b8615",
+        "solution/optimal_plan.json": "9c1b21e8f9c80edda17d7b69ab6896e7f3ac8aaab3de722adae49082aa9b9955",
+        "tacit_policies.json": "4d044a0e3e956cb9d8724d3c13b814d6d842d86c7451d7dc73071786f15c4199",
+        "tests/checks.py": "dae6344552e10400fd99730f9e7d8d510f240154e2a54078d8e4bb060d2ca266",
+        "tests/test.sh": "d787bbb047df5e26a50c2ff24cef79bcfa8d3018c2bb675d1778579e3bea938c"
+      },
+      "split": "train",
+      "task_id": "2364_easy_26_buy_only_net_30_no_adjacent_data"
+    },
+    {
+      "archetype": "26_buy_only_net_30_no_adjacent_data",
+      "difficulty": "easy",
+      "provenance": "generated",
+      "scenario_number": 2365,
+      "seed": 9023002115533705636,
+      "sha256": {
+        "environment/scenario_data.json": "87037a1607b7a6a91d376f852648d0af1a6f056e53634d417c2c65cd34318452",
+        "environment/setup_scenario.py": "d0bb04eb1ef1c9477a09e57cc22a87f9827e87ca4925cee5ecaa9153dfba8bf1",
+        "instruction.md": "859f4f0338b0e1ed0f02f9fb15d0400ffe530bff33bdae109383593402311b9b",
+        "instruction_public.md": "60c8d0a631963c5faea20dd3144fe41220fbc0e968e9ce08015203e33e5551b8",
+        "solution/optimal_plan.json": "80cd89d26df980d534c9680743d4963c638696634ae112899d420215dcdfb416",
+        "tacit_policies.json": "d8c8f67d75a07c1f77f463631957981e41b7b59ad3cbc93930e91c814a4a342a",
+        "tests/checks.py": "0c8cb9eb8dfa14423f8ac27e3059ba91c0fb7acce72103d6f8bfaec0a0364e8e",
+        "tests/test.sh": "515c9f6db73dd73f467cbfa1eea8df1adda3bc4422e86a3c431ca0556dd45cff"
+      },
+      "split": "train",
+      "task_id": "2365_easy_26_buy_only_net_30_no_adjacent_data"
+    }
+  ],
+  "upstream": {
+    "dataset_seed": 20260506,
+    "license": "CC0-1.0",
+    "repository": "https://github.com/agentic-labs/erp-bench",
+    "revision": "ceba3880af555129b5278e056a0c20f2fb5a0ba9"
+  },
+  "vm_artifacts": [
+    "instruction_public.md"
+  ]
+}

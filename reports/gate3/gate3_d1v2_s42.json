@@ -1,0 +1,37 @@
+{
+  "diagnostic_task": "non_eval_two_turn",
+  "groups": [
+    {
+      "group": "G4_s42",
+      "served_model": "d1-v2-s42",
+      "adapter_sha256": "c1f1d5a0c6b8593faea2f49defe98eca9528b075578130b1b628e8f054b3d491",
+      "turn1": {
+        "arguments": {
+          "product_queries": [
+            "Gatekeeper Diagnostic Panels"
+          ],
+          "sections": [
+            "details"
+          ]
+        },
+        "reasoning_chars": 151,
+        "reasoning_preview": "I\u2019ll look up the Gatekeeper Diagnostic Panels in Odoo to verify the product record and check its pricing and cost details against the four budget caps.",
+        "finish_reason": "tool_calls"
+      },
+      "turn2": {
+        "arguments": {
+          "product_queries": [
+            "PABCDEF1234-DIAG-001"
+          ],
+          "sections": [
+            "seller_ids"
+          ]
+        },
+        "reasoning_chars": 190,
+        "reasoning_preview": "The four requests total 40 units, and Odoo shows 7 available. I\u2019ll check the product\u2019s supplier records to see whether replenishment could cover the 33-unit shortfall by the requested dates.",
+        "finish_reason": "tool_calls"
+      },
+      "passed": true
+    }
+  ]
+}

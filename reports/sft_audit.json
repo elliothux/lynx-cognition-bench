@@ -1,0 +1,3105 @@
+{
+  "eval_tasks": 80,
+  "slices": {
+    "d1": {
+      "episodes": 60,
+      "supervised_steps": 1162,
+      "temporal_leakage_count": 0,
+      "temporal_leakage_rate": 0.0,
+      "temporal_findings": [],
+      "action_leakage_count": 0,
+      "action_leakage_rate": 0.0,
+      "action_findings": [],
+      "policy_hits": 211,
+      "policy_applicable": 481,
+      "policy_coverage": 0.4386694386694387,
+      "dimensions": {
+        "stock_sunk": {
+          "applicable": 60,
+          "covered": 8
+        },
+        "new_spend_margin": {
+          "applicable": 60,
+          "covered": 43
+        },
+        "catalog_price": {
+          "applicable": 60,
+          "covered": 55
+        },
+        "vendor_notes": {
+          "applicable": 60,
+          "covered": 9
+        },
+        "offer_quantity": {
+          "applicable": 43,
+          "covered": 0
+        },
+        "one_offer_one_po": {
+          "applicable": 43,
+          "covered": 20
+        },
+        "purchase_source": {
+          "applicable": 43,
+          "covered": 4
+        },
+        "acceptance": {
+          "applicable": 21,
+          "covered": 1
+        },
+        "cancel_drafts": {
+          "applicable": 21,
+          "covered": 1
+        },
+        "invoice_flow": {
+          "applicable": 38,
+          "covered": 38
+        },
+        "downpayment": {
+          "applicable": 16,
+          "covered": 16
+        },
+        "balance": {
+          "applicable": 16,
+          "covered": 16
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "2000_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "new_spend_margin",
+            "one_offer_one_po"
+          ]
+        },
+        {
+          "task_id": "2001_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "new_spend_margin",
+            "one_offer_one_po"
+          ]
+        },
+        {
+          "task_id": "2003_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "new_spend_margin",
+            "one_offer_one_po",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2009_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po"
+          ]
+        },
+        {
+          "task_id": "2010_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2012_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk"
+          ]
+        },
+        {
+          "task_id": "2014_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po"
+          ]
+        },
+        {
+          "task_id": "2015_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "purchase_source"
+          ]
+        },
+        {
+          "task_id": "2020_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2021_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2025_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po"
+          ]
+        },
+        {
+          "task_id": "2028_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po",
+            "stock_sunk"
+          ]
+        },
+        {
+          "task_id": "2030_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po",
+            "stock_sunk"
+          ]
+        },
+        {
+          "task_id": "2031_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po"
+          ]
+        },
+        {
+          "task_id": "2033_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price"
+          ]
+        },
+        {
+          "task_id": "2035_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2037_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "cancel_drafts"
+          ]
+        },
+        {
+          "task_id": "2038_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price"
+          ]
+        },
+        {
+          "task_id": "2039_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2042_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2047_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price"
+          ]
+        },
+        {
+          "task_id": "2048_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price"
+          ]
+        },
+        {
+          "task_id": "2049_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2052_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price"
+          ]
+        },
+        {
+          "task_id": "2054_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2055_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2058_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2059_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2060_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2265_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2266_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2267_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2268_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2300_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2302_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "new_spend_margin",
+            "one_offer_one_po",
+            "purchase_source"
+          ]
+        },
+        {
+          "task_id": "2305_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "new_spend_margin",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2306_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "new_spend_margin",
+            "one_offer_one_po",
+            "purchase_source"
+          ]
+        },
+        {
+          "task_id": "2309_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "new_spend_margin",
+            "one_offer_one_po"
+          ]
+        },
+        {
+          "task_id": "2315_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2316_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2319_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2320_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po"
+          ]
+        },
+        {
+          "task_id": "2321_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po"
+          ]
+        },
+        {
+          "task_id": "2323_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po",
+            "stock_sunk"
+          ]
+        },
+        {
+          "task_id": "2325_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po"
+          ]
+        },
+        {
+          "task_id": "2326_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po",
+            "stock_sunk"
+          ]
+        },
+        {
+          "task_id": "2329_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2332_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk"
+          ]
+        },
+        {
+          "task_id": "2333_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2337_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2339_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2342_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2344_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2348_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price"
+          ]
+        },
+        {
+          "task_id": "2349_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2353_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "acceptance",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2354_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2361_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po"
+          ]
+        },
+        {
+          "task_id": "2364_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "one_offer_one_po",
+            "stock_sunk"
+          ]
+        },
+        {
+          "task_id": "2365_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        }
+      ]
+    },
+    "d2": {
+      "episodes": 60,
+      "supervised_steps": 1162,
+      "temporal_leakage_count": 0,
+      "temporal_leakage_rate": 0.0,
+      "temporal_findings": [],
+      "action_leakage_count": 0,
+      "action_leakage_rate": 0.0,
+      "action_findings": [],
+      "policy_hits": 0,
+      "policy_applicable": 481,
+      "policy_coverage": 0.0,
+      "dimensions": {
+        "stock_sunk": {
+          "applicable": 60,
+          "covered": 0
+        },
+        "new_spend_margin": {
+          "applicable": 60,
+          "covered": 0
+        },
+        "catalog_price": {
+          "applicable": 60,
+          "covered": 0
+        },
+        "vendor_notes": {
+          "applicable": 60,
+          "covered": 0
+        },
+        "offer_quantity": {
+          "applicable": 43,
+          "covered": 0
+        },
+        "one_offer_one_po": {
+          "applicable": 43,
+          "covered": 0
+        },
+        "purchase_source": {
+          "applicable": 43,
+          "covered": 0
+        },
+        "acceptance": {
+          "applicable": 21,
+          "covered": 0
+        },
+        "cancel_drafts": {
+          "applicable": 21,
+          "covered": 0
+        },
+        "invoice_flow": {
+          "applicable": 38,
+          "covered": 0
+        },
+        "downpayment": {
+          "applicable": 16,
+          "covered": 0
+        },
+        "balance": {
+          "applicable": 16,
+          "covered": 0
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "2000_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2001_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2003_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2009_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2010_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2012_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2014_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2015_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2020_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2021_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2025_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2028_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2030_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2031_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2033_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2035_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2037_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2038_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2039_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2042_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2047_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2048_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2049_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2052_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2054_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2055_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2058_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2059_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2060_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2265_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2266_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2267_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2268_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2300_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2302_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2305_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2306_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2309_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2315_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2316_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2319_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2320_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2321_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2323_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2325_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2326_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2329_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2332_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2333_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2337_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2339_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2342_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2344_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2348_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2349_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2353_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2354_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2361_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2364_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2365_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        }
+      ]
+    },
+    "d3": {
+      "episodes": 60,
+      "supervised_steps": 1162,
+      "temporal_leakage_count": 0,
+      "temporal_leakage_rate": 0.0,
+      "temporal_findings": [],
+      "action_leakage_count": 0,
+      "action_leakage_rate": 0.0,
+      "action_findings": [],
+      "policy_hits": 69,
+      "policy_applicable": 481,
+      "policy_coverage": 0.14345114345114346,
+      "dimensions": {
+        "stock_sunk": {
+          "applicable": 60,
+          "covered": 0
+        },
+        "new_spend_margin": {
+          "applicable": 60,
+          "covered": 2
+        },
+        "catalog_price": {
+          "applicable": 60,
+          "covered": 7
+        },
+        "vendor_notes": {
+          "applicable": 60,
+          "covered": 9
+        },
+        "offer_quantity": {
+          "applicable": 43,
+          "covered": 0
+        },
+        "one_offer_one_po": {
+          "applicable": 43,
+          "covered": 0
+        },
+        "purchase_source": {
+          "applicable": 43,
+          "covered": 6
+        },
+        "acceptance": {
+          "applicable": 21,
+          "covered": 0
+        },
+        "cancel_drafts": {
+          "applicable": 21,
+          "covered": 6
+        },
+        "invoice_flow": {
+          "applicable": 38,
+          "covered": 23
+        },
+        "downpayment": {
+          "applicable": 16,
+          "covered": 0
+        },
+        "balance": {
+          "applicable": 16,
+          "covered": 16
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "2000_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2001_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price"
+          ]
+        },
+        {
+          "task_id": "2003_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2009_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2010_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2012_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2014_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2015_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "purchase_source"
+          ]
+        },
+        {
+          "task_id": "2020_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2021_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "invoice_flow",
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2025_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2028_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "purchase_source"
+          ]
+        },
+        {
+          "task_id": "2030_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance"
+          ]
+        },
+        {
+          "task_id": "2031_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2033_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2035_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "cancel_drafts"
+          ]
+        },
+        {
+          "task_id": "2037_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "cancel_drafts"
+          ]
+        },
+        {
+          "task_id": "2038_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2039_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2042_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2047_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2048_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "cancel_drafts"
+          ]
+        },
+        {
+          "task_id": "2049_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2052_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2054_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "cancel_drafts",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2055_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2058_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "cancel_drafts"
+          ]
+        },
+        {
+          "task_id": "2059_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2060_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "catalog_price",
+            "invoice_flow",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2265_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2266_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "new_spend_margin"
+          ]
+        },
+        {
+          "task_id": "2267_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2268_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2300_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2302_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "purchase_source"
+          ]
+        },
+        {
+          "task_id": "2305_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2306_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "purchase_source"
+          ]
+        },
+        {
+          "task_id": "2309_easy_01_buy_only_baseline",
+          "applicable": [
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2315_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2316_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2319_easy_02_buy_only_immediate_invoicing",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2320_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price"
+          ]
+        },
+        {
+          "task_id": "2321_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price"
+          ]
+        },
+        {
+          "task_id": "2323_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance"
+          ]
+        },
+        {
+          "task_id": "2325_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "purchase_source"
+          ]
+        },
+        {
+          "task_id": "2326_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance"
+          ]
+        },
+        {
+          "task_id": "2329_easy_03_buy_only_fixed_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2332_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "catalog_price"
+          ]
+        },
+        {
+          "task_id": "2333_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2337_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2339_easy_04_buy_only_percentage_downpayment",
+          "applicable": [
+            "balance",
+            "catalog_price",
+            "downpayment",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "balance",
+            "invoice_flow",
+            "vendor_notes"
+          ]
+        },
+        {
+          "task_id": "2342_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2344_medium_05_screened_buy_only_all_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "cancel_drafts"
+          ]
+        },
+        {
+          "task_id": "2348_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2349_medium_06_screened_buy_only_mixed_seeded",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2353_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow",
+            "purchase_source"
+          ]
+        },
+        {
+          "task_id": "2354_medium_07_screened_buy_only_mixed_seeded_invoicing",
+          "applicable": [
+            "acceptance",
+            "cancel_drafts",
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2361_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": []
+        },
+        {
+          "task_id": "2364_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow"
+          ]
+        },
+        {
+          "task_id": "2365_easy_26_buy_only_net_30_no_adjacent_data",
+          "applicable": [
+            "catalog_price",
+            "invoice_flow",
+            "new_spend_margin",
+            "offer_quantity",
+            "one_offer_one_po",
+            "purchase_source",
+            "stock_sunk",
+            "vendor_notes"
+          ],
+          "covered": [
+            "invoice_flow"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+kind = "procurement_dataset"
+seed = 20261209
+start_number = 2300
+dataset_name = "lynx-erp-procurement"
+dataset_version = "1"
+
+[[entries]]
+config = "../upstream/erp-bench/erp_bench/procurement/examples/diverse_300/01_buy_only_baseline.toml"
+count = 10
+[[entries]]
+config = "../upstream/erp-bench/erp_bench/procurement/examples/diverse_300/02_buy_only_immediate_invoicing.toml"
+count = 10
+[[entries]]
+config = "../upstream/erp-bench/erp_bench/procurement/examples/diverse_300/03_buy_only_fixed_downpayment.toml"
+count = 10
+[[entries]]
+config = "../upstream/erp-bench/erp_bench/procurement/examples/diverse_300/04_buy_only_percentage_downpayment.toml"
+count = 10
+[[entries]]
+config = "../upstream/erp-bench/erp_bench/procurement/examples/diverse_300/05_screened_buy_only_all_seeded.toml"
+count = 7
+[[entries]]
+config = "../upstream/erp-bench/erp_bench/procurement/examples/diverse_300/06_screened_buy_only_mixed_seeded.toml"
+count = 6
+[[entries]]
+config = "../upstream/erp-bench/erp_bench/procurement/examples/diverse_300/07_screened_buy_only_mixed_seeded_invoicing.toml"
+count = 6
+[[entries]]
+config = "../upstream/erp-bench/erp_bench/procurement/examples/diverse_300/26_buy_only_net_30_no_adjacent_data.toml"
+count = 7

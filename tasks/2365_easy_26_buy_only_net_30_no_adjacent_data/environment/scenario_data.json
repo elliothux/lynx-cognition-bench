@@ -1,0 +1,155 @@
+{
+  "scenario_number": 2365,
+  "name": "Sound Privacy Panels",
+  "instruction": "All orders below for Sound Privacy Panels need confirmed supply coverage and scheduling.\n\n- Terra Reserve: 12 units due in 6 days (pretax budget cap $5,917)\n- Eclipse Dynamics: 4 units due in 7 days (pretax budget cap $2,024)\n- Jade Media: 12 units due in 7 days (pretax budget cap $5,773)\n- Matrix Theater: 12 units due in 8 days (pretax budget cap $5,637)\n\nOn-hand finished stock covers 35 units. The finished product is not manufactured in-house, so any shortfall has to be sourced from vendors.\n\nAcross all units covered through new purchasing or manufacturing, keep portfolio-level new-spend margin at or above 24% at selling price. After fulfillment, create and post the required linked customer invoices. Use 30 Days terms on retained sales orders and all linked customer invoices.",
+  "seed": 9023002115533705636,
+  "background_and_policy": "* Fulfill all orders while minimizing new spending on procurement and manufacturing.\n* Across all units covered through new purchasing or manufacturing, keep portfolio-level new-spend margin at or above 24% at selling price.\n* Existing stock is a sunk cost and should not be treated as new spend.\n* After confirming each retained sales order, create and post exactly one linked customer invoice.\n* Use 30 Days terms on retained sales orders and all linked customer invoices.\n* You must create and confirm the necessary sales orders and purchase orders.\n* Customer budgets are pre-tax amounts.\n* Link Sales Orders to the related Purchase Orders for traceability.\n* For finished goods POs, put the SO reference(s) (e.g. S00030 or S00030, S00031) into the origin field ('Source' in the UI).\n* In the end, the lineage must be SO -> PO.\n* You must sell this product at List Price.\n* On sales orders, set the commitment date.\n* On purchase orders, you must set the delivery date.\n* Check Internal Notes/comments on stock, customers, and vendors before you release anything.\n\nCapacity constraints:\n- No in-house manufacturing capacity is available.\n- For each finished-goods supplier offer, respect min/max quantities as horizon-wide totals.\n- Use one consolidated PO per supplier offer (do not split a single offer across multiple POs).\n- Check each vendor's Internal Notes in Odoo for maximum order quantity limits.",
+  "invoicing_policy": {
+    "invoice_required": true,
+    "payment_term": "net_30",
+    "downpayment_required": false,
+    "downpayment_threshold_amount": null,
+    "downpayment_mode": null,
+    "downpayment_value": null
+  },
+  "warehouses": [],
+  "vendors": [
+    {
+      "name": "Iron Transit",
+      "ref": "r26C4DDC8ED_q01",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Circuit Logistics",
+      "ref": "r26C4DDC8ED_q02",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Polar Packagers",
+      "ref": "r26C4DDC8ED_q03",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Cobalt Freight",
+      "ref": "r26C4DDC8ED_q04",
+      "supplier_rank": 4,
+      "comment": null
+    }
+  ],
+  "customers": [
+    {
+      "name": "Terra Reserve",
+      "ref": "r26C4DDC8ED_c01",
+      "email": "orders@terrareserve.io",
+      "budget_dollars": 5916.52,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Eclipse Dynamics",
+      "ref": "r26C4DDC8ED_c02",
+      "email": "orders@eclipsedynamics.io",
+      "budget_dollars": 2023.75,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Jade Media",
+      "ref": "r26C4DDC8ED_c03",
+      "email": "orders@jademedia.io",
+      "budget_dollars": 5772.82,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Matrix Theater",
+      "ref": "r26C4DDC8ED_c04",
+      "email": "orders@matrixtheater.io",
+      "budget_dollars": 5636.85,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    }
+  ],
+  "products": [
+    {
+      "name": "Sound Privacy Panels",
+      "code": "P26C4DDC8ED-SPP-001",
+      "category": "Office Systems",
+      "type": "consu",
+      "list_price": 460.08,
+      "standard_price": 294.28,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r26C4DDC8ED_q01",
+          "delay": 6,
+          "min_qty": 10.0,
+          "max_qty": 21.0,
+          "price": 271.68,
+          "name": "Priority Shuttle lane (6d transit, 10-21 units)"
+        },
+        {
+          "partner_ref": "r26C4DDC8ED_q02",
+          "delay": 3,
+          "min_qty": 4.0,
+          "max_qty": 39.0,
+          "price": 403.23,
+          "name": "Express Air lane (3d transit, 4-39 units)"
+        },
+        {
+          "partner_ref": "r26C4DDC8ED_q03",
+          "delay": 15,
+          "min_qty": 20.0,
+          "max_qty": 21.0,
+          "price": 167.65,
+          "name": "Bulk Container lane (15d transit, 20-21 units)"
+        },
+        {
+          "partner_ref": "r26C4DDC8ED_q04",
+          "delay": 11,
+          "min_qty": 5.0,
+          "max_qty": 11.0,
+          "price": 236.43,
+          "name": "Scheduled Freight lane (11d transit, 5-11 units)"
+        }
+      ]
+    }
+  ],
+  "boms": [],
+  "workcenters": [],
+  "stock_levels": [
+    {
+      "product_code": "P26C4DDC8ED-SPP-001",
+      "warehouse_code": null,
+      "quantity": 35.0,
+      "location_type": "stock"
+    }
+  ],
+  "existing_purchase_orders": [],
+  "existing_manufacturing_orders": [],
+  "existing_sales_orders": [],
+  "repair_context": null,
+  "system_parameters": [
+    {
+      "key": "erp_bench.min_margin_percent",
+      "value": "24"
+    }
+  ]
+}

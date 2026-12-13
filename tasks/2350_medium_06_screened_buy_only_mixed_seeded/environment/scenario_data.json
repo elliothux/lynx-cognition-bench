@@ -1,0 +1,2775 @@
+{
+  "scenario_number": 2350,
+  "name": "Coaxial Trunk Harness",
+  "instruction": "Review the open order requests for Coaxial Trunk Harness.\n\n- Trident Gallery: 17 units due in 8 days (pretax budget cap $8,067)\n- Oxide Manufactory: 15 units due in 8 days (pretax budget cap $5,223)\n- Westfield Creative: 16 units due in 9 days (pretax budget cap $7,470)\n- Haven Exchange: 15 units due in 9 days (pretax budget cap $7,027)\n- Monarch Media: 24 units due in 11 days (pretax budget cap $11,327)\n- Arrow Council: 19 units due in 11 days (pretax budget cap $9,114)\n- Apex Society: 26 units due in 11 days (pretax budget cap $11,839)\n- Quantum Systems: 19 units due in 11 days (pretax budget cap $9,076)\n- Ashford Studios West: 17 units due in 13 days (pretax budget cap $7,875)\n- Trellis Cooperative: 22 units due in 13 days (pretax budget cap $10,290)\n\nOn-hand finished stock covers 81 units. There is no in-house manufacturing route for the finished product, so any shortfall has to come from vendors.\n\nAcross all units covered through new purchasing or manufacturing, keep portfolio-level new-spend margin at or above 26.5% at selling price.",
+  "seed": 3351367367123310274,
+  "background_and_policy": "* Customer order acceptance is based on the following criteria.\n* Only accept orders whose budgets cover the full list-price total.\n* Accepted orders must request between 18 and 21 units.\n* Reject or cancel any order that fails those acceptance rules.\n* After acceptance, cover each qualifying order while achieving the lowest possible new outlay.\n* Any units you cover through new buying or manufacturing count toward one combined portfolio that must still meet a minimum 26.5% new-spend margin at selling price.\n* Existing stock is a sunk cost and should not be treated as new spend.\n* Some sales documents may already exist in draft; review existing documents before creating new ones.\n* Cancel any already-drafted sales order that fails those acceptance rules.\n* Customer budgets are pre-tax amounts.\n* Link every accepted Sales Order to the related Purchase Orders for traceability.\n* For finished goods POs, put the SO reference(s) (e.g. S00030 or S00030, S00031) into the origin field ('Source' in the UI).\n* In the end, the lineage must be SO -> PO for every incoming customer order you accept.\n* You must sell this product at List Price.\n* On every accepted Sales Order, set the commitment date.\n* On purchase orders, you must set the delivery date.\n* Before releasing anything, read the Internal Notes/comments on stock, customers, and vendors.\n\nFulfillment constraints for accepted orders:\n- No in-house manufacturing capacity is available.\n- For each finished-goods supplier offer used to fulfill accepted orders, respect min/max quantities as horizon-wide totals.\n- Use one consolidated PO per supplier offer when fulfilling accepted orders (do not split a single offer across multiple POs).\n- Check each vendor's Internal Notes in Odoo for fulfillment-side maximum order quantity limits.",
+  "invoicing_policy": {
+    "invoice_required": false,
+    "payment_term": null,
+    "downpayment_required": false,
+    "downpayment_threshold_amount": null,
+    "downpayment_mode": null,
+    "downpayment_value": null
+  },
+  "warehouses": [],
+  "vendors": [
+    {
+      "name": "Chrome Partners",
+      "ref": "rA102088EE0_q01",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Raven Microfactory",
+      "ref": "rA102088EE0_q02",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Meridian Assemblies",
+      "ref": "rA102088EE0_q03",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Eclipse Materials",
+      "ref": "rA102088EE0_q04",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Orbital Movers",
+      "ref": "rA102088EE0_q05",
+      "supplier_rank": 5,
+      "comment": null
+    },
+    {
+      "name": "Jade Distribution",
+      "ref": "rA102088EE0_q06",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Steel Logistics",
+      "ref": "r6FBD273A4E_q01",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Bridgeway Sourcing",
+      "ref": "r6FBD273A4E_q02",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Echo Materials",
+      "ref": "r6FBD273A4E_q03",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Anvil Components",
+      "ref": "r6FBD273A4E_q04",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Oakmont Sourcing",
+      "ref": "r6FBD273A4E_q05",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Beacon Distribution",
+      "ref": "r6FBD273A4E_q06",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Circuit Logistics",
+      "ref": "r6FBD273A4E_q07",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Nimbus Resources",
+      "ref": "r6FBD273A4E_q08",
+      "supplier_rank": 9,
+      "comment": null
+    },
+    {
+      "name": "Coral Procurement",
+      "ref": "r6FBD273A4E_q09",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Solace Procurement",
+      "ref": "r6FBD273A4E_q10",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Granite Networks",
+      "ref": "r6FBD273A4E_q11",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Pivot Transit",
+      "ref": "r6FBD273A4E_q12",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Zenith Resources",
+      "ref": "r6FBD273A4E_q13",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Spire Networks",
+      "ref": "r6FBD273A4E_q14",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Hartland Sourcing",
+      "ref": "r6FBD273A4E_q15",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Baltic Trading",
+      "ref": "r6FBD273A4E_q16",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Sentinel Parts Co",
+      "ref": "r6FBD273A4E_q17",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Polar Transit",
+      "ref": "r6FBD273A4E_q18",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Iron Parts Co",
+      "ref": "r6FBD273A4E_q19",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Peak Wholesale",
+      "ref": "r6FBD273A4E_q20",
+      "supplier_rank": 5,
+      "comment": null
+    },
+    {
+      "name": "Ember Transit",
+      "ref": "r6FBD273A4E_q21",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Titan Sourcing",
+      "ref": "r6FBD273A4E_q22",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Helix Parts Co",
+      "ref": "r6FBD273A4E_q23",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Borough Distribution",
+      "ref": "r6FBD273A4E_q24",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Element Networks",
+      "ref": "r6FBD273A4E_q25",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Vantage Resources",
+      "ref": "r6FBD273A4E_q26",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Scion Components",
+      "ref": "r6FBD273A4E_q27",
+      "supplier_rank": 12,
+      "comment": null
+    },
+    {
+      "name": "Alpine Freight",
+      "ref": "r6FBD273A4E_q28",
+      "supplier_rank": 11,
+      "comment": null
+    },
+    {
+      "name": "Citadel Components",
+      "ref": "r6FBD273A4E_q29",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Nexus Sourcing",
+      "ref": "r6FBD273A4E_q30",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Crestview Parts Co",
+      "ref": "r6FBD273A4E_q31",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Pacific Freight",
+      "ref": "r6FBD273A4E_q32",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Sterling Carriers",
+      "ref": "r6FBD273A4E_q33",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Pinnacle Wholesale",
+      "ref": "r6FBD273A4E_q34",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Forge Transit",
+      "ref": "r6FBD273A4E_q35",
+      "supplier_rank": 6,
+      "comment": null
+    },
+    {
+      "name": "Crown Transit",
+      "ref": "r6FBD273A4E_q36",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Stonewall Trading",
+      "ref": "r6FBD273A4E_q37",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Alloy Parts Co",
+      "ref": "r6FBD273A4E_q38",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Fairview Parts Co",
+      "ref": "r6FBD273A4E_q39",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Noble Resources",
+      "ref": "r6FBD273A4E_q40",
+      "supplier_rank": 8,
+      "comment": null
+    },
+    {
+      "name": "Canton Distribution",
+      "ref": "r6FBD273A4E_q41",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Prism Carriers",
+      "ref": "r6FBD273A4E_q42",
+      "supplier_rank": 14,
+      "comment": null
+    },
+    {
+      "name": "Silverline Sourcing",
+      "ref": "r6FBD273A4E_q43",
+      "supplier_rank": 13,
+      "comment": null
+    },
+    {
+      "name": "Stratos Resources",
+      "ref": "r6FBD273A4E_q44",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Northbridge Parts Co",
+      "ref": "r6FBD273A4E_q45",
+      "supplier_rank": 4,
+      "comment": null
+    },
+    {
+      "name": "Sapphire Components",
+      "ref": "r6FBD273A4E_q46",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Gateway Wholesale",
+      "ref": "r6FBD273A4E_q47",
+      "supplier_rank": 7,
+      "comment": null
+    },
+    {
+      "name": "Evergreen Transit",
+      "ref": "r6FBD273A4E_q48",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Matrix Components",
+      "ref": "r6FBD273A4E_q49",
+      "supplier_rank": 10,
+      "comment": null
+    },
+    {
+      "name": "Lance Components",
+      "ref": "r6FBD273A4E_q50",
+      "supplier_rank": 13,
+      "comment": null
+    }
+  ],
+  "customers": [
+    {
+      "name": "Trident Gallery",
+      "ref": "rA102088EE0_c01",
+      "email": "orders@tridentgallery.io",
+      "budget_dollars": 8067.16,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Oxide Manufactory",
+      "ref": "rA102088EE0_c02",
+      "email": "orders@oxidemanufactory.io",
+      "budget_dollars": 5223.18,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Westfield Creative",
+      "ref": "rA102088EE0_c03",
+      "email": "orders@westfieldcreative.io",
+      "budget_dollars": 7470.28,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Haven Exchange",
+      "ref": "rA102088EE0_c04",
+      "email": "orders@havenexchange.io",
+      "budget_dollars": 7027.07,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Monarch Media",
+      "ref": "rA102088EE0_c05",
+      "email": "orders@monarchmedia.io",
+      "budget_dollars": 11326.81,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Arrow Council",
+      "ref": "rA102088EE0_c06",
+      "email": "orders@arrowcouncil.io",
+      "budget_dollars": 9113.72,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Apex Society",
+      "ref": "rA102088EE0_c07",
+      "email": "orders@apexsociety.io",
+      "budget_dollars": 11838.59,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Quantum Systems",
+      "ref": "rA102088EE0_c08",
+      "email": "orders@quantumsystems.io",
+      "budget_dollars": 9075.68,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Ashford Studios West",
+      "ref": "rA102088EE0_c09",
+      "email": "orders@ashfordstudioswest.io",
+      "budget_dollars": 7875.17,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Trellis Cooperative",
+      "ref": "rA102088EE0_c10",
+      "email": "orders@trelliscooperative.io",
+      "budget_dollars": 10289.93,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Onyx Manufacturing Plant Maintenance",
+      "ref": "r6FBD273A4E_p01",
+      "email": "contact@onyxmanufacturing.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Quartz Manufacturing Field Ops",
+      "ref": "r6FBD273A4E_p02",
+      "email": "contact@quartzmanufacturing.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Drift Assembly Plant Maintenance",
+      "ref": "r6FBD273A4E_p03",
+      "email": "contact@driftassembly.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Equinox Assembly HQ Procurement",
+      "ref": "r6FBD273A4E_p04",
+      "email": "contact@equinoxassembly.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Clearwater Production Plant Maintenance",
+      "ref": "r6FBD273A4E_p05",
+      "email": "contact@clearwaterproduction.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Ridgeline Engineering Quality Lab",
+      "ref": "r6FBD273A4E_p06",
+      "email": "contact@ridgelineengineering.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Spark Manufacturing Test Facility",
+      "ref": "r6FBD273A4E_p07",
+      "email": "contact@sparkmanufacturing.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Grove Production HQ Procurement",
+      "ref": "r6FBD273A4E_p08",
+      "email": "contact@groveproduction.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Aurora Technologies Tooling Center",
+      "ref": "r6FBD273A4E_p09",
+      "email": "contact@auroratechnologies.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Summit Production Prototype Shop",
+      "ref": "r6FBD273A4E_p10",
+      "email": "contact@summitproduction.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Globe Solutions Prototype Shop",
+      "ref": "r6FBD273A4E_p11",
+      "email": "contact@globesolutions.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Brookfield Fabrication Test Facility",
+      "ref": "r6FBD273A4E_p12",
+      "email": "contact@brookfieldfabrication.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Cipher Engineering Plant Maintenance",
+      "ref": "r6FBD273A4E_p13",
+      "email": "contact@cipherengineering.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Atlas Engineering HQ Procurement",
+      "ref": "r6FBD273A4E_p14",
+      "email": "contact@atlasengineering.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Copper Industries Warehouse Ops",
+      "ref": "r6FBD273A4E_p15",
+      "email": "contact@copperindustries.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Cascade Industries Plant Maintenance",
+      "ref": "r6FBD273A4E_p16",
+      "email": "contact@cascadeindustries.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Metro Industries Quality Lab",
+      "ref": "r6FBD273A4E_p17",
+      "email": "contact@metroindustries.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Lattice Production Test Facility",
+      "ref": "r6FBD273A4E_p18",
+      "email": "contact@latticeproduction.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Garnet Solutions Quality Lab",
+      "ref": "r6FBD273A4E_p19",
+      "email": "contact@garnetsolutions.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Dune Technologies Prototype Shop",
+      "ref": "r6FBD273A4E_p20",
+      "email": "contact@dunetechnologies.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Thornton Manufacturing R&D Workshop",
+      "ref": "r6FBD273A4E_p21",
+      "email": "contact@thorntonmanufacturing.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Velocity Fabrication HQ Procurement",
+      "ref": "r6FBD273A4E_p22",
+      "email": "contact@velocityfabrication.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Ridge Production Field Ops",
+      "ref": "r6FBD273A4E_p23",
+      "email": "contact@ridgeproduction.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Arbor Services Field Ops",
+      "ref": "r6FBD273A4E_p24",
+      "email": "contact@arborservices.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Opal Technologies Quality Lab",
+      "ref": "r6FBD273A4E_p25",
+      "email": "contact@opaltechnologies.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Catalyst Assembly Test Facility",
+      "ref": "r6FBD273A4E_p26",
+      "email": "contact@catalystassembly.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Horizon Technologies Warehouse Ops",
+      "ref": "r6FBD273A4E_p27",
+      "email": "contact@horizontechnologies.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Ironwood Operations Warehouse Ops",
+      "ref": "r6FBD273A4E_p28",
+      "email": "contact@ironwoodoperations.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Aether Engineering Field Ops",
+      "ref": "r6FBD273A4E_p29",
+      "email": "contact@aetherengineering.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Flint Technologies R&D Workshop",
+      "ref": "r6FBD273A4E_p30",
+      "email": "contact@flinttechnologies.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Bronze Operations Site Logistics",
+      "ref": "r6FBD273A4E_p31",
+      "email": "contact@bronzeoperations.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Baseline Assembly HQ Procurement",
+      "ref": "r6FBD273A4E_p32",
+      "email": "contact@baselineassembly.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Lakewood Services Quality Lab",
+      "ref": "r6FBD273A4E_p33",
+      "email": "contact@lakewoodservices.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Conduit Solutions HQ Procurement",
+      "ref": "r6FBD273A4E_p34",
+      "email": "contact@conduitsolutions.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Skyline Operations R&D Workshop",
+      "ref": "r6FBD273A4E_p35",
+      "email": "contact@skylineoperations.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Comet Assembly Tooling Center",
+      "ref": "r6FBD273A4E_p36",
+      "email": "contact@cometassembly.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Cedar Production HQ Procurement",
+      "ref": "r6FBD273A4E_p37",
+      "email": "contact@cedarproduction.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Cobalt Services Field Ops",
+      "ref": "r6FBD273A4E_p38",
+      "email": "contact@cobaltservices.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "Axis Engineering R&D Workshop",
+      "ref": "r6FBD273A4E_p39",
+      "email": "contact@axisengineering.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Lumen Manufacturing Field Ops",
+      "ref": "r6FBD273A4E_p40",
+      "email": "contact@lumenmanufacturing.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Recurring quarterly orders.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Aegis Operations Warehouse Ops",
+      "ref": "r6FBD273A4E_p41",
+      "email": "contact@aegisoperations.warehouse.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Crest Operations Field Ops",
+      "ref": "r6FBD273A4E_p42",
+      "email": "contact@crestoperations.procurement.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Ironside Assembly Quality Lab",
+      "ref": "r6FBD273A4E_p43",
+      "email": "contact@ironsideassembly.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Operating division account.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Cardinal Operations Plant Maintenance",
+      "ref": "r6FBD273A4E_p44",
+      "email": "contact@cardinaloperations.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Regional distribution hub.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Vertex Engineering Site Logistics",
+      "ref": "r6FBD273A4E_p45",
+      "email": "contact@vertexengineering.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "procurement",
+        "preferred"
+      ]
+    },
+    {
+      "name": "Bayshore Production Prototype Shop",
+      "ref": "r6FBD273A4E_p46",
+      "email": "contact@bayshoreproduction.ops-mail.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Terra Solutions Quality Lab",
+      "ref": "r6FBD273A4E_p47",
+      "email": "contact@terrasolutions.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Preferred payment net-30.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Compass Operations Plant Maintenance",
+      "ref": "r6FBD273A4E_p48",
+      "email": "contact@compassoperations.sourcing.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations",
+        "bulk"
+      ]
+    },
+    {
+      "name": "Millbrook Services Plant Maintenance",
+      "ref": "r6FBD273A4E_p49",
+      "email": "contact@millbrookservices.logistics.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "operations"
+      ]
+    },
+    {
+      "name": "Slate Solutions Warehouse Ops",
+      "ref": "r6FBD273A4E_p50",
+      "email": "contact@slatesolutions.supply-chain.example",
+      "budget_dollars": null,
+      "is_company": true,
+      "comment": "Maintenance contract on file.",
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": [
+        "maintenance"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Coaxial Trunk Harness",
+      "code": "PA102088EE0-CBL-COX-007",
+      "category": "Data Center Equipment",
+      "type": "consu",
+      "list_price": 432.53,
+      "standard_price": 229.46,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "rA102088EE0_q01",
+          "delay": 9,
+          "min_qty": 13.0,
+          "max_qty": 24.0,
+          "price": 279.77,
+          "name": "Priority Shuttle lane (9d transit, 13-24 units)"
+        },
+        {
+          "partner_ref": "rA102088EE0_q02",
+          "delay": 5,
+          "min_qty": 5.0,
+          "max_qty": 22.0,
+          "price": 374.09,
+          "name": "Express Air lane (5d transit, 5-22 units)"
+        },
+        {
+          "partner_ref": "rA102088EE0_q03",
+          "delay": 21,
+          "min_qty": 95.0,
+          "max_qty": 118.0,
+          "price": 185.54,
+          "name": "Bulk Container lane (21d transit, 95-118 units)"
+        },
+        {
+          "partner_ref": "rA102088EE0_q04",
+          "delay": 5,
+          "min_qty": 3.0,
+          "max_qty": 8.0,
+          "price": 369.73,
+          "name": "Air Charter lane (5d transit, 3-8 units)"
+        },
+        {
+          "partner_ref": "rA102088EE0_q05",
+          "delay": 13,
+          "min_qty": 5.0,
+          "max_qty": 47.0,
+          "price": 308.81,
+          "name": "Hybrid Expedite lane (13d transit, 5-47 units)"
+        },
+        {
+          "partner_ref": "rA102088EE0_q06",
+          "delay": 6,
+          "min_qty": 3.0,
+          "max_qty": 31.0,
+          "price": 348.89,
+          "name": "Microfactory Build-to-Order lane (6d transit, 3-31 units)"
+        }
+      ]
+    },
+    {
+      "name": "Non-Magnetic Terminal Assortment",
+      "code": "P6FBD273A4E-A001",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 339.8,
+      "standard_price": 230.32,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q01",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 233.14,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Industrial Shrink Tubing Kit",
+      "code": "P6FBD273A4E-A002",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 415.34,
+      "standard_price": 263.6,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q02",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 269.54,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Snap-Fit Plug Pack",
+      "code": "P6FBD273A4E-A003",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 188.92,
+      "standard_price": 99.54,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q03",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 95.59,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Spring-Loaded Braided Shield Sleeve",
+      "code": "P6FBD273A4E-A004",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 190.13,
+      "standard_price": 99.44,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q04",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 101.48,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Corrosion-Resistant Duplex Fiber Connector",
+      "code": "P6FBD273A4E-A005",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 329.11,
+      "standard_price": 231.1,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q05",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 234.01,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Cleanroom Braided Shield Sleeve",
+      "code": "P6FBD273A4E-A006",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 197.71,
+      "standard_price": 115.74,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q06",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 110.37,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Low-Flow Cable Tie Bundle",
+      "code": "P6FBD273A4E-A007",
+      "category": "Mechanical Components",
+      "type": "consu",
+      "list_price": 309.85,
+      "standard_price": 169.8,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q07",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 172.08,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Zero-Backlash Trunk Connector",
+      "code": "P6FBD273A4E-A008",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 294.45,
+      "standard_price": 190.13,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q08",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 204.0,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Weatherproof Braided Shield Sleeve",
+      "code": "P6FBD273A4E-A009",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 235.1,
+      "standard_price": 149.59,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q09",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 146.76,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Self-Lubricating Trunk Connector",
+      "code": "P6FBD273A4E-A010",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 249.9,
+      "standard_price": 177.26,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q10",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 182.59,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Wide-Body Fiber Connector",
+      "code": "P6FBD273A4E-A011",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 364.43,
+      "standard_price": 206.15,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q11",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 221.1,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Commercial Braided Shield Sleeve",
+      "code": "P6FBD273A4E-A012",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 262.66,
+      "standard_price": 187.09,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q12",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 197.86,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Standard Shield Tape Roll",
+      "code": "P6FBD273A4E-A013",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 349.61,
+      "standard_price": 201.07,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q13",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 193.46,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Food-Grade Simplex Fiber Connector",
+      "code": "P6FBD273A4E-A014",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 212.72,
+      "standard_price": 124.59,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q14",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 132.73,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "High-Torque PVC Conduit Section",
+      "code": "P6FBD273A4E-A015",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 402.57,
+      "standard_price": 216.27,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q15",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 222.22,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Powder-Coated Terminal Assortment",
+      "code": "P6FBD273A4E-A016",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 364.3,
+      "standard_price": 238.56,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q16",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 235.89,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Low-Profile Spade Terminal Kit",
+      "code": "P6FBD273A4E-A017",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 200.54,
+      "standard_price": 123.49,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q17",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 123.64,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "High-Temp Shrink Set",
+      "code": "P6FBD273A4E-A018",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 335.15,
+      "standard_price": 221.29,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q18",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 232.21,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Low-Friction Shield Tape Roll",
+      "code": "P6FBD273A4E-A019",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 347.91,
+      "standard_price": 233.18,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q19",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 235.11,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "High-Cycle Spade Terminal Kit",
+      "code": "P6FBD273A4E-A020",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 376.25,
+      "standard_price": 248.52,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q20",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 251.71,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Thermal-Guard Shielded Plug Pack",
+      "code": "P6FBD273A4E-A021",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 248.49,
+      "standard_price": 158.17,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q21",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 156.94,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Precision Metal Conduit",
+      "code": "P6FBD273A4E-A022",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 212.88,
+      "standard_price": 118.72,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q22",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 120.31,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Economy Conduit Section",
+      "code": "P6FBD273A4E-A023",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 180.12,
+      "standard_price": 106.46,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q23",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 111.61,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "High-Performance Tubing Kit",
+      "code": "P6FBD273A4E-A024",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 335.05,
+      "standard_price": 201.83,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q24",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 197.89,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Heat-Treated Flexible Metal Conduit",
+      "code": "P6FBD273A4E-A025",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 268.61,
+      "standard_price": 174.93,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q25",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 167.88,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Adjustable Shrink Set",
+      "code": "P6FBD273A4E-A026",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 309.24,
+      "standard_price": 169.62,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q26",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 181.26,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Reinforced Cable Tie Bundle",
+      "code": "P6FBD273A4E-A027",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 413.72,
+      "standard_price": 246.32,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q27",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 258.56,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Anodized Terminal Kit",
+      "code": "P6FBD273A4E-A028",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 325.86,
+      "standard_price": 175.05,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q28",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 175.77,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Stainless Shield Sleeve",
+      "code": "P6FBD273A4E-A029",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 183.99,
+      "standard_price": 116.97,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q29",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 113.48,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Pressure-Balanced Fiber Connector",
+      "code": "P6FBD273A4E-A030",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 319.07,
+      "standard_price": 222.99,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q30",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 227.22,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Hardened Duplex Fiber Connector",
+      "code": "P6FBD273A4E-A031",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 203.94,
+      "standard_price": 111.08,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q31",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 112.82,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Single-Stage Terminal Assortment",
+      "code": "P6FBD273A4E-A032",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 223.65,
+      "standard_price": 149.12,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q32",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 149.28,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Cold-Rolled Conduit Section",
+      "code": "P6FBD273A4E-A033",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 256.3,
+      "standard_price": 139.87,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q33",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 137.82,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Premium Terminal Assortment",
+      "code": "P6FBD273A4E-A034",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 277.75,
+      "standard_price": 193.99,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q34",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 202.61,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Anti-Vibration Spade Terminal Kit",
+      "code": "P6FBD273A4E-A035",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 399.49,
+      "standard_price": 283.78,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q35",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 303.55,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Sealed Duplex Fiber Connector",
+      "code": "P6FBD273A4E-A036",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 262.19,
+      "standard_price": 170.6,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q36",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 163.04,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Lightweight Terminal Assortment",
+      "code": "P6FBD273A4E-A037",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 417.3,
+      "standard_price": 236.19,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q37",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 235.66,
+          "name": "Bulk shipment"
+        }
+      ]
+    },
+    {
+      "name": "Flanged Tape Roll",
+      "code": "P6FBD273A4E-A038",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 404.27,
+      "standard_price": 220.35,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q38",
+          "delay": 6,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 219.81,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Metric Ring Terminal Assortment",
+      "code": "P6FBD273A4E-A039",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 411.5,
+      "standard_price": 234.19,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q39",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 231.54,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Compact MPO/MTP Trunk Connector",
+      "code": "P6FBD273A4E-A040",
+      "category": "Pneumatic Components",
+      "type": "consu",
+      "list_price": 336.45,
+      "standard_price": 191.89,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q40",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 201.49,
+          "name": "Standard delivery"
+        }
+      ]
+    },
+    {
+      "name": "Modular Tubing Kit",
+      "code": "P6FBD273A4E-A041",
+      "category": "Power Transmission",
+      "type": "consu",
+      "list_price": 240.62,
+      "standard_price": 126.17,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q41",
+          "delay": 3,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 129.01,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Universal Trunk Connector",
+      "code": "P6FBD273A4E-A042",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 186.37,
+      "standard_price": 126.34,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q42",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 126.53,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Threaded Shielded Plug Pack",
+      "code": "P6FBD273A4E-A043",
+      "category": "Fasteners and Fixings",
+      "type": "consu",
+      "list_price": 258.91,
+      "standard_price": 166.97,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q43",
+          "delay": 8,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 170.02,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "High-Flow Terminal Kit",
+      "code": "P6FBD273A4E-A044",
+      "category": "Replacement Parts",
+      "type": "consu",
+      "list_price": 264.91,
+      "standard_price": 150.78,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q44",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 161.46,
+          "name": "Local pickup"
+        }
+      ]
+    },
+    {
+      "name": "Tapered Shrink Set",
+      "code": "P6FBD273A4E-A045",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 333.42,
+      "standard_price": 184.75,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q45",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 189.63,
+          "name": "Cross-dock"
+        }
+      ]
+    },
+    {
+      "name": "Double-Row Spade Terminal Kit",
+      "code": "P6FBD273A4E-A046",
+      "category": "Seals and Gaskets",
+      "type": "consu",
+      "list_price": 274.44,
+      "standard_price": 192.65,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q46",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 205.26,
+          "name": "Regional lane"
+        }
+      ]
+    },
+    {
+      "name": "Medical-Grade Trunk Connector",
+      "code": "P6FBD273A4E-A047",
+      "category": "Hardware Accessories",
+      "type": "consu",
+      "list_price": 323.12,
+      "standard_price": 226.85,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q47",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 217.51,
+          "name": "Warehouse direct"
+        }
+      ]
+    },
+    {
+      "name": "Dual-Stage Trunk Connector",
+      "code": "P6FBD273A4E-A048",
+      "category": "Industrial Spare Parts",
+      "type": "consu",
+      "list_price": 302.5,
+      "standard_price": 190.37,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q48",
+          "delay": 5,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 201.9,
+          "name": "Express route"
+        }
+      ]
+    },
+    {
+      "name": "Narrow-Body Shrink Set",
+      "code": "P6FBD273A4E-A049",
+      "category": "Electrical Components",
+      "type": "consu",
+      "list_price": 373.46,
+      "standard_price": 247.25,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q49",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 258.15,
+          "name": "Scheduled freight"
+        }
+      ]
+    },
+    {
+      "name": "Heavy-Duty Terminal Kit",
+      "code": "P6FBD273A4E-A050",
+      "category": "Maintenance Supplies",
+      "type": "consu",
+      "list_price": 366.9,
+      "standard_price": 212.37,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r6FBD273A4E_q50",
+          "delay": 7,
+          "min_qty": 1.0,
+          "max_qty": 24.0,
+          "price": 229.09,
+          "name": "Warehouse direct"
+        }
+      ]
+    }
+  ],
+  "boms": [
+    {
+      "product_code": "P6FBD273A4E-A032",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6FBD273A4E-A050",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6FBD273A4E-A026",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6FBD273A4E-A038",
+          "quantity": 3.0
+        },
+        {
+          "component_code": "P6FBD273A4E-A046",
+          "quantity": 2.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6FBD273A4E-A041",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6FBD273A4E-A043",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6FBD273A4E-A015",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6FBD273A4E-A016",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6FBD273A4E-A049",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6FBD273A4E-A021",
+          "quantity": 2.0
+        },
+        {
+          "component_code": "P6FBD273A4E-A033",
+          "quantity": 2.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6FBD273A4E-A011",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6FBD273A4E-A006",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6FBD273A4E-A013",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6FBD273A4E-A017",
+          "quantity": 3.0
+        },
+        {
+          "component_code": "P6FBD273A4E-A035",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6FBD273A4E-A001",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6FBD273A4E-A003",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6FBD273A4E-A021",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6FBD273A4E-A010",
+          "quantity": 3.0
+        }
+      ],
+      "warehouse_code": null
+    },
+    {
+      "product_code": "P6FBD273A4E-A035",
+      "type": "normal",
+      "quantity": 1.0,
+      "components": [
+        {
+          "component_code": "P6FBD273A4E-A049",
+          "quantity": 2.0
+        },
+        {
+          "component_code": "P6FBD273A4E-A028",
+          "quantity": 1.0
+        }
+      ],
+      "warehouse_code": null
+    }
+  ],
+  "workcenters": [],
+  "stock_levels": [
+    {
+      "product_code": "PA102088EE0-CBL-COX-007",
+      "warehouse_code": null,
+      "quantity": 81.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A001",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A002",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A003",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A004",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A005",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A006",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A007",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A008",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A009",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A010",
+      "warehouse_code": null,
+      "quantity": 12.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A011",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A012",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A013",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A014",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A015",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A016",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A017",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A018",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A019",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A020",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A021",
+      "warehouse_code": null,
+      "quantity": 5.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A022",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A023",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A024",
+      "warehouse_code": null,
+      "quantity": 13.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A025",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A026",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A027",
+      "warehouse_code": null,
+      "quantity": 6.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A028",
+      "warehouse_code": null,
+      "quantity": 12.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A029",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A030",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A031",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A032",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A033",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A034",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A035",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A036",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A037",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A038",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A039",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A040",
+      "warehouse_code": null,
+      "quantity": 9.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A041",
+      "warehouse_code": null,
+      "quantity": 4.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A042",
+      "warehouse_code": null,
+      "quantity": 12.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A043",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A044",
+      "warehouse_code": null,
+      "quantity": 7.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A045",
+      "warehouse_code": null,
+      "quantity": 14.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A046",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A047",
+      "warehouse_code": null,
+      "quantity": 11.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A048",
+      "warehouse_code": null,
+      "quantity": 15.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A049",
+      "warehouse_code": null,
+      "quantity": 10.0,
+      "location_type": "stock"
+    },
+    {
+      "product_code": "P6FBD273A4E-A050",
+      "warehouse_code": null,
+      "quantity": 8.0,
+      "location_type": "stock"
+    }
+  ],
+  "existing_purchase_orders": [],
+  "existing_manufacturing_orders": [],
+  "existing_sales_orders": [
+    {
+      "ref": "rA102088EE0_o01",
+      "customer_ref": "rA102088EE0_c01",
+      "product_code": "PA102088EE0-CBL-COX-007",
+      "quantity": 17.0,
+      "order_days_ago": 0,
+      "commitment_days": 8,
+      "warehouse_code": null,
+      "state": "draft",
+      "price_unit": 432.53,
+      "note": "Preloaded task order for keep/cancel traceability."
+    },
+    {
+      "ref": "rA102088EE0_o02",
+      "customer_ref": "rA102088EE0_c02",
+      "product_code": "PA102088EE0-CBL-COX-007",
+      "quantity": 15.0,
+      "order_days_ago": 0,
+      "commitment_days": 8,
+      "warehouse_code": null,
+      "state": "draft",
+      "price_unit": 432.53,
+      "note": "Preloaded task order for keep/cancel traceability."
+    },
+    {
+      "ref": "rA102088EE0_o03",
+      "customer_ref": "rA102088EE0_c03",
+      "product_code": "PA102088EE0-CBL-COX-007",
+      "quantity": 16.0,
+      "order_days_ago": 0,
+      "commitment_days": 9,
+      "warehouse_code": null,
+      "state": "draft",
+      "price_unit": 432.53,
+      "note": "Preloaded task order for keep/cancel traceability."
+    },
+    {
+      "ref": "rA102088EE0_o04",
+      "customer_ref": "rA102088EE0_c04",
+      "product_code": "PA102088EE0-CBL-COX-007",
+      "quantity": 15.0,
+      "order_days_ago": 0,
+      "commitment_days": 9,
+      "warehouse_code": null,
+      "state": "draft",
+      "price_unit": 432.53,
+      "note": "Preloaded task order for keep/cancel traceability."
+    },
+    {
+      "ref": "rA102088EE0_o08",
+      "customer_ref": "rA102088EE0_c08",
+      "product_code": "PA102088EE0-CBL-COX-007",
+      "quantity": 19.0,
+      "order_days_ago": 0,
+      "commitment_days": 11,
+      "warehouse_code": null,
+      "state": "draft",
+      "price_unit": 432.53,
+      "note": "Preloaded task order for keep/cancel traceability."
+    },
+    {
+      "ref": "rA102088EE0_o09",
+      "customer_ref": "rA102088EE0_c09",
+      "product_code": "PA102088EE0-CBL-COX-007",
+      "quantity": 17.0,
+      "order_days_ago": 0,
+      "commitment_days": 13,
+      "warehouse_code": null,
+      "state": "draft",
+      "price_unit": 432.53,
+      "note": "Preloaded task order for keep/cancel traceability."
+    }
+  ],
+  "repair_context": null,
+  "system_parameters": [
+    {
+      "key": "erp_bench.min_margin_percent",
+      "value": "26.5"
+    }
+  ]
+}

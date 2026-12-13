@@ -1,0 +1,155 @@
+{
+  "scenario_number": 2360,
+  "name": "Conference Pod Enclosure",
+  "instruction": "All orders below for Conference Pod Enclosure need confirmed supply coverage and scheduling.\n\n- Evergreen Hub: 10 units due in 6 days (pretax budget cap $8,704)\n- Horizon Architects: 2 units due in 6 days (pretax budget cap $1,757)\n- Canton Academy: 12 units due in 6 days (pretax budget cap $10,598)\n- Atlas Dynamics: 12 units due in 9 days (pretax budget cap $9,866)\n\nCurrent finished-goods stock is 30 units. There is no in-house manufacturing route for the finished product, so any shortfall has to come from vendors.\n\nAcross all units covered through new purchasing or manufacturing, keep portfolio-level new-spend margin at or above 28.3% at selling price. After fulfillment, create and post the required linked customer invoices. Use 30 Days terms on retained sales orders and all linked customer invoices.",
+  "seed": 8403265832073636131,
+  "background_and_policy": "* Fulfill all orders while minimizing new spending on procurement and manufacturing.\n* The combined units covered through new purchasing or manufacturing must clear at least 28.3% portfolio-level new-spend margin at selling price.\n* Finance considers the existing stock as sunk cost.\n* After confirming each retained sales order, create and post exactly one linked customer invoice.\n* Use 30 Days terms on retained sales orders and all linked customer invoices.\n* You must create and confirm the necessary sales orders and purchase orders.\n* Customer budgets are pre-tax amounts.\n* Link Sales Orders to the related Purchase Orders for traceability.\n* For finished goods POs, put the SO reference(s) (e.g. S00030 or S00030, S00031) into the origin field ('Source' in the UI).\n* In the end, the lineage must be SO -> PO.\n* You must sell this product at List Price.\n* On sales orders, set the commitment date.\n* On purchase orders, you must set the delivery date.\n* Review Internal Notes/comments on stock, customers, and vendors before you confirm entries in the ERP.\n\nCapacity constraints:\n- No in-house manufacturing capacity is available.\n- For each finished-goods supplier offer, respect min/max quantities as horizon-wide totals.\n- Use one consolidated PO per supplier offer (do not split a single offer across multiple POs).\n- Check each vendor's Internal Notes in Odoo for maximum order quantity limits.",
+  "invoicing_policy": {
+    "invoice_required": true,
+    "payment_term": "net_30",
+    "downpayment_required": false,
+    "downpayment_threshold_amount": null,
+    "downpayment_mode": null,
+    "downpayment_value": null
+  },
+  "warehouses": [],
+  "vendors": [
+    {
+      "name": "Marble Movers",
+      "ref": "r4EE3A4C533_q01",
+      "supplier_rank": 1,
+      "comment": null
+    },
+    {
+      "name": "Spire Fabrication",
+      "ref": "r4EE3A4C533_q02",
+      "supplier_rank": 2,
+      "comment": null
+    },
+    {
+      "name": "Iron Operations",
+      "ref": "r4EE3A4C533_q03",
+      "supplier_rank": 3,
+      "comment": null
+    },
+    {
+      "name": "Clearwater Commodities",
+      "ref": "r4EE3A4C533_q04",
+      "supplier_rank": 4,
+      "comment": null
+    }
+  ],
+  "customers": [
+    {
+      "name": "Evergreen Hub",
+      "ref": "r4EE3A4C533_c01",
+      "email": "orders@evergreenhub.io",
+      "budget_dollars": 8703.83,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Horizon Architects",
+      "ref": "r4EE3A4C533_c02",
+      "email": "orders@horizonarchitects.io",
+      "budget_dollars": 1757.03,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Canton Academy",
+      "ref": "r4EE3A4C533_c03",
+      "email": "orders@cantonacademy.io",
+      "budget_dollars": 10597.98,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    },
+    {
+      "name": "Atlas Dynamics",
+      "ref": "r4EE3A4C533_c04",
+      "email": "orders@atlasdynamics.io",
+      "budget_dollars": 9866.24,
+      "is_company": true,
+      "comment": null,
+      "credit_limit": null,
+      "payment_term": null,
+      "tags": []
+    }
+  ],
+  "products": [
+    {
+      "name": "Conference Pod Enclosure",
+      "code": "P4EE3A4C533-SPP-CPE-006",
+      "category": "Office Systems",
+      "type": "consu",
+      "list_price": 797.36,
+      "standard_price": 465.86,
+      "routes": [
+        "buy"
+      ],
+      "vendor_info": [
+        {
+          "partner_ref": "r4EE3A4C533_q01",
+          "delay": 7,
+          "min_qty": 6.0,
+          "max_qty": 6.0,
+          "price": 451.55,
+          "name": "Priority Shuttle lane (7d transit, 6-6 units)"
+        },
+        {
+          "partner_ref": "r4EE3A4C533_q02",
+          "delay": 4,
+          "min_qty": 1.0,
+          "max_qty": 33.0,
+          "price": 653.39,
+          "name": "Express Air lane (4d transit, 1-33 units)"
+        },
+        {
+          "partner_ref": "r4EE3A4C533_q03",
+          "delay": 18,
+          "min_qty": 18.0,
+          "max_qty": 35.0,
+          "price": 266.53,
+          "name": "Bulk Container lane (18d transit, 18-35 units)"
+        },
+        {
+          "partner_ref": "r4EE3A4C533_q04",
+          "delay": 16,
+          "min_qty": 22.0,
+          "max_qty": 28.0,
+          "price": 238.92,
+          "name": "Bulk Container lane (16d transit, 22-28 units)"
+        }
+      ]
+    }
+  ],
+  "boms": [],
+  "workcenters": [],
+  "stock_levels": [
+    {
+      "product_code": "P4EE3A4C533-SPP-CPE-006",
+      "warehouse_code": null,
+      "quantity": 30.0,
+      "location_type": "stock"
+    }
+  ],
+  "existing_purchase_orders": [],
+  "existing_manufacturing_orders": [],
+  "existing_sales_orders": [],
+  "repair_context": null,
+  "system_parameters": [
+    {
+      "key": "erp_bench.min_margin_percent",
+      "value": "28.3"
+    }
+  ]
+}
